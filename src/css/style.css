@@ -1,31 +1,15 @@
 /* =========================================
    FONTES
 ========================================= */
-
-@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lora:wght@400;500;600;700&display=swap");
-
-@font-face {
-    font-family: "Beauty Salon";
-    src: url("../fonts/beautysalon-sans-regular.ttf") format("truetype");
-    font-weight: 400;
-    font-style: normal;
-    font-display: swap;
+@font-palette-values {
+    "Sailor" {
+        base-palette: 1;
+        override-colors: 0, 1, 2, 3, 4, 5, 6, 7;
+    }
 }
-
 @font-face {
-    font-family: "Sailor";
-    src: url("../fonts/sailor-regular.otf") format("opentype");
-    font-weight: 400;
-    font-style: normal;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: "A Day Without Sun";
-    src: url("../fonts/a-day-without-sun-regular.otf") format("opentype");
-    font-weight: 400;
-    font-style: normal;
-    font-display: swap;
+    font-family: "Impact";
+    src: local("Impact");
 }
 
 /* CONFIGURAÇÕES GERAIS */
@@ -47,14 +31,14 @@
 body {
     background-color: var(--fundo);
     color: var(--texto);
-    font-family: "Lora", serif;
+    font-family:monospace, sans-serif;
     line-height: 1.5;
 }
 
 .container {
     width: 92%;
     max-width: 1250px;
-    margin: 0 auto;
+    margin: 10px auto;
 }
 
 /* CABEÇALHO */
@@ -77,9 +61,9 @@ body {
 }
 
 .logo img {
-    display: block;
-    width: 230px;
-    max-height: 115px;
+    display:flexbox;
+    width: 350px;
+    max-height: 200px;
     object-fit: contain;
 }
 
@@ -87,16 +71,16 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 22px;
+    gap: 25px;
 }
 
 .menu a {
-    font-family: "Sailor", sans-serif;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     font-size: 15px;
-    font-weight: 400;
+    font-weight: 550;
     color: #111111;
     text-decoration: none;
-    white-space: nowrap;
+    white-space: break-spaces;
     transition: color 0.2s ease;
 }
 
@@ -106,15 +90,15 @@ body {
 
 .botao-chat {
     display: inline-block;
-    padding: 8px 20px;
+    padding: 20px 20px;
     background-color: #173b25;
     color: #ffffff;
-    font-family: "Sailor", sans-serif;
+    font-family:sans-serif;
     font-size: 15px;
     font-weight: 400;
     text-decoration: none;
-    border-radius: 4px;
-    white-space: nowrap;
+    border-radius: 25px;
+    white-space: var(--borda);
     text-align: center;
 }
 
@@ -124,26 +108,26 @@ body {
 
 /* FALE CONOSCO */
 .contato {
-    padding: 38px 0 30px;
+    padding: 60px 0 60px;
 }
 
 .contato h1 {
     margin-left: 48px;
     margin-bottom: 20px;
-    font-family: "Beauty Salon", sans-serif;
-    font-size: 40px;
-    font-weight: 400;
-    line-height: 1.2;
+    font-family:'Courier New', Courier, monospace;
+    font-size: 45px;
+    font-weight: 600;
+    line-height: 1.5;
     color: #202020;
 }
 
 .descricao {
-    max-width: 850px;
-    margin-bottom: 35px;
-    font-family: "Cormorant Garamond", serif;
-    font-size: 33px;
-    font-weight: 700;
-    line-height: 1.15;
+    max-width: 1500px;
+    margin-bottom: 30px;
+    font-family:'Courier New', Courier, monospace;
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 1.50;
     color: #171717;
 }
 
@@ -159,31 +143,26 @@ body {
     display: flex;
     flex-direction: column;
     padding: 20px;
-    border: 2px solid var(--borda);
+    border: 1px solid #777d70;
     border-radius: 10px;
-    background-color: transparent;
+    background-color: #eaeadd;
 }
 
 .formulario-contato label {
     display: block;
     margin: 7px 0 5px;
-    font-family: "Lora", serif;
-    font-size: 14px;
-    font-weight: 400;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 15px;
+    font-weight: 500;
     color: #222222;
 }
 
 .formulario-contato input,
 .formulario-contato textarea {
     width: 100%;
-    padding: 11px;
-    border: 1px solid #aaa99e;
-    border-radius: 6px;
-    background-color: transparent;
-    color: var(--texto);
-    font-family: "Lora", serif;
-    font-size: 14px;
-    outline: none;
+    padding: 15px;
+    border: none;
+    background-color: #ffffff;
 }
 
 .formulario-contato input {
@@ -207,7 +186,7 @@ body {
     border: none;
     border-radius: 25px;
     background-color: var(--verde);
-    color: #ffffff;
+    color: #eaeadd;
     font-family: "Sailor", sans-serif;
     font-size: 15px;
     cursor: pointer;
@@ -234,9 +213,8 @@ body {
 
 .newsletter {
     padding: 20px;
-    background-color: #fffdf5;
-    border: 1px solid #f1eee3;
-    border-radius: 8px;
+    background-color:  #eaeadd;
+    border-radius: 4px;
 }
 
 .newsletter h2 {
@@ -256,46 +234,46 @@ body {
 .newsletter label {
     font-family: "Lora", serif;
     font-size: 12px;
-    color: var(--texto);
+    color: #0e2613;
 }
 
 .newsletter input {
     width: 100%;
     height: 37px;
     padding: 10px;
-    border: 1px solid #c9cbbb;
+    border: 1px solid #21220f;
     border-radius: 4px;
-    background-color: transparent;
-    font-family: "Lora", serif;
+    background-color:#f7f7f6;
+    font-family:#f8f8f8;
     font-size: 13px;
-    outline: none;
+    outline: #192f1d;
 }
 
 .newsletter input:focus {
-    border-color: var(--verde);
+    border-color: #07170c;
 }
 
 .newsletter button {
     width: 100%;
-    margin-top: 25px;
+    margin-top: 3px;
     padding: 7px 15px;
-    border: none;
-    border-radius: 6px;
-    background-color: var(--claro);
-    color: var(--verde-escuro);
+    border: 1px solid #020e05;
+    border-radius: 1px;
+    background-color:#f9f9f9;
+    color:#112d10;
     font-family: "Lora", serif;
     font-size: 13px;
     cursor: pointer;
 }
 
 .newsletter button:hover {
-    background-color: #d9d6c7;
+    background-color:  #ffffff;
 }
 
 .newsletter small {
     display: block;
     margin-top: 8px;
-    color: #77776e;
+    color: #0f3016;
     font-size: 9px;
     text-align: center;
 }
@@ -314,15 +292,15 @@ body {
 /* FÓRUM COMUNITÁRIO */
 .forum {
     padding: 40px 0 55px;
-    border-top: 1px solid #e4e1d5;
+    border-top: 1px solid #22290c;
 }
 
 .forum h2 {
-    margin-bottom: 10px;
-    color: var(--verde-escuro);
-    font-family: "Cormorant Garamond", serif;
+    margin-bottom: 12px;
+    color:  #77776e;
+    font-family: 'Courier New', Courier, monospace;
     font-size: 32px;
-    font-weight: 700;
+    font-weight: 550;
 }
 
 .forum > p {
@@ -338,26 +316,26 @@ body {
 
 #mensagens:empty::before {
     content: "Ainda não existem mensagens. Seja a primeira pessoa a participar!";
-    display: block;
+    display:var(--borda);
     padding: 20px;
-    border: 1px solid #d5d8c9;
+    border: 1px solid #2a3012;
     border-radius: 8px;
-    color: #747c70;
+    color:  #77776e;
     font-size: 14px;
-    text-align: center;
+    text-align:var(--borda);
 }
 
 .mensagem-forum {
     padding: 18px;
-    border: 1px solid #c9cbbb;
+    border: 2px solid #1c1c1b;
     border-radius: 8px;
-    background-color: #ffffff;
+    background-color:  #77776e;
 }
 
 .mensagem-forum h3 {
     margin-bottom: 7px;
     color: var(--verde-escuro);
-    font-family: "Cormorant Garamond", serif;
+    font-family:'Courier New', Courier, monospace;
     font-size: 22px;
 }
 
@@ -380,17 +358,13 @@ body {
 .acoes-mensagem button,
 #form-mensagem button[type="button"] {
     padding: 5px 12px;
-    border: 1px solid var(--verde);
-    border-radius: 4px;
-    background: transparent;
-    color: var(--verde-escuro);
-    cursor: pointer;
+    border: 1px solid #181a0b;
 }
 
 /* RODAPÉ */
 footer {
     padding: 15px 0;
-    border-top: 1px solid #e4e1d5;
+    border-top: 1px solid #219119;
     color: #555b52;
     text-align: right;
 }

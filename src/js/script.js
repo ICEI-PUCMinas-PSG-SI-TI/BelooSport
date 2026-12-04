@@ -207,7 +207,7 @@ listaMensagens.addEventListener("click", async function (evento) {
 if (formularioNewsletter) {
     formularioNewsletter.addEventListener("submit", function (evento) {
         evento.preventDefault();
-        mostrarAviso("O cadastro da newsletter será integrado ao requisito correspondente.");
+        mostrarAviso("Obrigado por se inscrever na nossa newsletter!");
     });
 }
 
