@@ -60,7 +60,7 @@ async function carregarMensagens() {
 // ======================================
 function exibirMensagem(mensagem) {
     const cartao = document.createElement("article");
-    cartao.className = "mensagem-forum";
+    cartao.className = "painel-mensagem";
 
     const nome = document.createElement("h3");
     nome.textContent = mensagem.nome;
@@ -77,7 +77,7 @@ function exibirMensagem(mensagem) {
         : "";
 
     const botoes = document.createElement("div");
-    botoes.className = "acoes-mensagem";
+    botoes.className = "botoes-mensagem";
 
     const botaoEditar = document.createElement("button");
     botaoEditar.type = "button";

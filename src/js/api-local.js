@@ -139,10 +139,10 @@ async function apiFetch(url, opcoes) {
 
 // Aviso discreto sobre o modo em uso (útil na avaliação)
 async function mostrarAvisoModo(url) {
-    const modo = await detectarModoApi(url);
-    const aviso = document.getElementById("aviso-modo-api");
+    const modo = await detectarModoApi(url.split("/mensagens_forum")[0] + "/mensagens_forum");
+    const aviso = document.getElementById("aviso-api");
     if (!aviso) return;
     aviso.textContent = modo === "real"
-        ? "Conectado à API REST (JSON Server) em localhost:3000."
+        ? "Conectado à API REST (JSON Server) em execução."
         : "Modo local: as mensagens são salvas neste navegador, sem necessidade de servidor.";
 }
