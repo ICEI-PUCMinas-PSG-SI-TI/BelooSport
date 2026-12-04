@@ -4,9 +4,6 @@
 
 @import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lora:wght@400;500;600;700&display=swap");
 
-
-/* Beauty Salon Sans */
-
 @font-face {
     font-family: "Beauty Salon";
     src: url("../fonts/beautysalon-sans-regular.ttf") format("truetype");
@@ -14,9 +11,6 @@
     font-style: normal;
     font-display: swap;
 }
-
-
-/* Sailor */
 
 @font-face {
     font-family: "Sailor";
@@ -26,9 +20,6 @@
     font-display: swap;
 }
 
-
-/* A Day Without Sun */
-
 @font-face {
     font-family: "A Day Without Sun";
     src: url("../fonts/a-day-without-sun-regular.otf") format("opentype");
@@ -37,11 +28,7 @@
     font-display: swap;
 }
 
-
-/* =========================================
-   CONFIGURAÇÕES GERAIS
-========================================= */
-
+/* CONFIGURAÇÕES GERAIS */
 * {
     margin: 0;
     padding: 0;
@@ -70,11 +57,7 @@ body {
     margin: 0 auto;
 }
 
-
-/* =========================================
-   CABEÇALHO
-========================================= */
-
+/* CABEÇALHO */
 .cabecalho {
     width: 100%;
     padding: 20px 0;
@@ -88,9 +71,6 @@ body {
     gap: 25px;
 }
 
-
-/* Logo */
-
 .logo {
     display: inline-flex;
     align-items: center;
@@ -102,9 +82,6 @@ body {
     max-height: 115px;
     object-fit: contain;
 }
-
-
-/* Menu */
 
 .menu {
     display: flex;
@@ -127,9 +104,6 @@ body {
     color: #82916c;
 }
 
-
-/* Botão CHAT */
-
 .botao-chat {
     display: inline-block;
     padding: 8px 20px;
@@ -148,17 +122,10 @@ body {
     background-color: var(--verde);
 }
 
-
-/* =========================================
-   SEÇÃO FALE CONOSCO
-========================================= */
-
+/* FALE CONOSCO */
 .contato {
     padding: 38px 0 30px;
 }
-
-
-/* Título */
 
 .contato h1 {
     margin-left: 48px;
@@ -170,9 +137,6 @@ body {
     color: #202020;
 }
 
-
-/* Descrição */
-
 .descricao {
     max-width: 850px;
     margin-bottom: 35px;
@@ -183,20 +147,13 @@ body {
     color: #171717;
 }
 
-
-/* =========================================
-   FORMULÁRIO E NEWSLETTER
-========================================= */
-
+/* FORMULÁRIO E NEWSLETTER */
 .conteudo-principal {
     display: grid;
-    grid-template-columns: 1.2fr 0.9fr;
+    grid-template-columns: 1.2fr 1fr;
     align-items: start;
-    gap: 45px;
+    gap: 40px;
 }
-
-
-/* Formulário de contato */
 
 .formulario-contato {
     display: flex;
@@ -243,9 +200,6 @@ body {
     border-color: var(--verde);
 }
 
-
-/* Botão do formulário */
-
 .formulario-contato button {
     width: 100%;
     margin-top: 20px;
@@ -263,9 +217,6 @@ body {
     background-color: var(--verde-escuro);
 }
 
-
-/* Texto informativo */
-
 .formulario-contato small {
     display: block;
     margin-top: 8px;
@@ -274,22 +225,15 @@ body {
     text-align: center;
 }
 
-
-/* =========================================
-   NEWSLETTER
-========================================= */
-
+/* NEWSLETTER */
 .coluna-newsletter {
     display: flex;
     flex-direction: column;
     gap: 25px;
 }
 
-
-/* Quadro da newsletter */
-
 .newsletter {
-    padding: 22px;
+    padding: 20px;
     background-color: #fffdf5;
     border: 1px solid #f1eee3;
     border-radius: 8px;
@@ -331,9 +275,6 @@ body {
     border-color: var(--verde);
 }
 
-
-/* Botão newsletter */
-
 .newsletter button {
     width: 100%;
     margin-top: 25px;
@@ -351,8 +292,13 @@ body {
     background-color: #d9d6c7;
 }
 
-
-/* Frase abaixo da newsletter */
+.newsletter small {
+    display: block;
+    margin-top: 8px;
+    color: #77776e;
+    font-size: 9px;
+    text-align: center;
+}
 
 .frase-newsletter {
     margin: 0;
@@ -365,11 +311,7 @@ body {
     text-align: center;
 }
 
-
-/* =========================================
-   FÓRUM COMUNITÁRIO
-========================================= */
-
+/* FÓRUM COMUNITÁRIO */
 .forum {
     padding: 40px 0 55px;
     border-top: 1px solid #e4e1d5;
@@ -395,7 +337,7 @@ body {
 }
 
 #mensagens:empty::before {
-    content: "Ainda não há mensagens. Seja a primeira pessoa a participar!";
+    content: "Ainda não existem mensagens. Seja a primeira pessoa a participar!";
     display: block;
     padding: 20px;
     border: 1px solid #d5d8c9;
@@ -404,9 +346,6 @@ body {
     font-size: 14px;
     text-align: center;
 }
-
-
-/* Cartões de mensagens */
 
 .mensagem-forum {
     padding: 18px;
@@ -432,11 +371,23 @@ body {
     font-size: 12px;
 }
 
+.acoes-mensagem {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
 
-/* =========================================
-   RODAPÉ
-========================================= */
+.acoes-mensagem button,
+#form-mensagem button[type="button"] {
+    padding: 5px 12px;
+    border: 1px solid var(--verde);
+    border-radius: 4px;
+    background: transparent;
+    color: var(--verde-escuro);
+    cursor: pointer;
+}
 
+/* RODAPÉ */
 footer {
     padding: 15px 0;
     border-top: 1px solid #e4e1d5;
@@ -449,24 +400,19 @@ footer p {
     font-size: 11px;
 }
 
-
-/* =========================================
-   TABLETS
-========================================= */
-
+/* TABLETS */
 @media (max-width: 1000px) {
-
     .cabecalho-conteudo {
         grid-template-columns: 180px 1fr auto;
         gap: 15px;
     }
 
     .logo img {
-        width: 245px;
+        width: 175px;
     }
 
     .menu {
-        gap: 24px;
+        gap: 12px;
     }
 
     .menu a {
@@ -476,16 +422,10 @@ footer p {
     .conteudo-principal {
         gap: 25px;
     }
-
 }
 
-
-/* =========================================
-   CELULARES
-========================================= */
-
+/* CELULARES */
 @media (max-width: 700px) {
-
     .container {
         width: 90%;
     }
@@ -542,11 +482,79 @@ footer p {
     footer {
         text-align: center;
     }
+}
 
-} .newsletter small {
-    display: block;
-    margin-top: 8px;
-    color: #77776e;
-    font-size: 9px;
+/* Aviso do modo da API (local ou JSON Server) */
+.aviso-modo-api {
+    font-size: 0.85rem;
+    opacity: 0.75;
+    margin: 0 0 12px;
+}
+
+/* Avisos e confirmação na página */
+.aviso-flutuante {
+    position: fixed;
+    left: 50%;
+    bottom: 24px;
+    transform: translate(-50%, 20px);
+    background: #2f5748;
+    color: #fff;
+    padding: 12px 22px;
+    border-radius: 10px;
+    font-family: "Lora", serif;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s, transform 0.25s;
+    z-index: 1000;
+    max-width: 90vw;
     text-align: center;
+}
+.aviso-flutuante.visivel {
+    opacity: 1;
+    transform: translate(-50%, 0);
+}
+.aviso-flutuante.erro {
+    background: #9b2c2c;
+}
+.confirmacao-fundo {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1001;
+    padding: 16px;
+}
+.confirmacao-caixa {
+    background: #fffdf5;
+    border-radius: 12px;
+    padding: 24px;
+    max-width: 380px;
+    width: 100%;
+    font-family: "Lora", serif;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+.confirmacao-caixa p {
+    margin: 0 0 18px;
+}
+.confirmacao-botoes {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+.confirmacao-botoes button {
+    font-family: "Lora", serif;
+    padding: 8px 18px;
+    border-radius: 8px;
+    border: 1px solid #2f5748;
+    background: transparent;
+    color: #2f5748;
+    cursor: pointer;
+}
+.confirmacao-botoes .confirmacao-sim {
+    background: #9b2c2c;
+    border-color: #9b2c2c;
+    color: #fff;
 }

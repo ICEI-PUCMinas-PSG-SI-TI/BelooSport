@@ -1,26 +1,11 @@
 {
-  "name": "belosport",
+  "name": "belosport-sprint1-carolina",
   "version": "1.0.0",
-  "description": "`TÍTULO DO PROJETO`",
-  "main": "index.js",
-  "directories": {
-    "doc": "docs"
-  },
+  "private": true,
+  "description": "Entrega individual Sprint 1 - Fórum Comunitário BelôSport",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "api": "json-server --watch db.json --port 3000"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/ICEI-PUCMinas-PSG-SI-TI/BeloSport.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/ICEI-PUCMinas-PSG-SI-TI/BeloSport/issues"
-  },
-  "homepage": "https://github.com/ICEI-PUCMinas-PSG-SI-TI/BeloSport#readme",
   "devDependencies": {
     "json-server": "^0.17.4"
   }
