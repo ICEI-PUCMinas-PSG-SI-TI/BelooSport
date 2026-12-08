@@ -1,19 +1,19 @@
 # Informações do Projeto
-`TÍTULO DO PROJETO`  
+`BelooSport`  
 
 Trabalho Interdisciplinar - Aplicacões Web
 
-`CURSO`
+`Análise e Desenvolvimento de Sistemas/ Sistemas de Informação`
 
-`SEMESTRE`
+`02/2026`
 
 ## Participantes
 
 Os membros do grupo são: 
-- Fulano da Silva
-- Ciclano Albuquerque
-
-> Inclua a lista dos membros da equipe com seus nomes completos.
+- Carolina Bras
+- Clarissa Teixeira da Silva
+- João Marcus Repolês de Moraes
+- Pedro Augusto Nogueira Oliveira
 
 # Estrutura do Projeto
 
@@ -26,26 +26,10 @@ Os membros do grupo são:
 7. [Apresentação do trabalho](./docs/apresentacao/README.md) 
 
 
+## Pasta `docs`
 
-## Pasta docs
+Esta pasta reúne a documentação do projeto ao longo das etapas e *sprints*. Na pasta `docs`, a subpasta `images` armazena as imagens e capturas utilizadas na documentação.
 
-Esta pasta arquiva a documentação dos projetos.
+## Pasta `src`
 
-
-Na pasta `docs`, há uma subpasta `images` que deve arquivar todas as
-imagens utilizadas para a elaboração do documento.
-
-
-## Pasta src
-
-Este diretório armazena o código fonte do projeto e adota uma hierarquia
-básica de projetos Web simples, que utilizam as tecnologias HTML, CSS e
-JavaScript.
-
-### Links Úteis:
-
-Aprenda Markdown e use-o para documentar o projeto  
-
-> [Sintaxe básica de gravação e formatação no GitHub](https://guides.github.com/features/mastering-markdown/)
-
-> [Suporte Github](https://help.github.com/pt/github/writing-on-github/getting-started-with-writing-and-formatting-on-github)
+Este diretório armazena o código-fonte da aplicação web do **Portal BelôSport**, organizado em módulos e páginas (como `src/equipes/`) utilizando HTML5, CSS3, Bootstrap, JavaScript, `LocalStorage` e `json-server` para simulação de dados.
