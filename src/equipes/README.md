@@ -1,6 +1,6 @@
 # Portal BelôSport – Cadastro e Interface das Equipes
 
-Projeto do Trabalho Interdisciplinar – Aplicações Web (PUC Minas), Sprint 1.
+Projeto do Trabalho Interdisciplinar – Aplicações Web (PUC Minas), Sprint 3.
 **Equipe:** BelôSport (T1-03) · **Aluna:** Clarissa Teixeira da Silva · **Requisito 6:** Cadastro e Interface das Equipes (CI – CRUD)
 
 O BelôSport é uma plataforma web para divulgar modalidades esportivas não convencionais em Belo Horizonte. Esta entrega permite que equipes amadoras **cadastrem, visualizem, editem e excluam** seus dados, com armazenamento permanente no **JSONServer**.
@@ -25,7 +25,7 @@ HTML5, CSS3, JavaScript (DOM + Fetch API), Bootstrap 5.3 (via CDN) e JSONServer 
 ## Estrutura de pastas
 
 ```
-belosport/
+belosport/src/equipes
 ├── db.json              banco de dados (JSONServer)
 ├── package.json         script "npm start"
 ├── index.html           redireciona para html/equipes.html
@@ -59,12 +59,85 @@ Se abrir os arquivos HTML pelo Live Server do VS Code, mantenha também o `npm s
       "responsavel": "Marcos Almeida",
       "instagram": "@exemplo_ultimatebh",
       "whatsapp": "(31) 91234-5678",
-      "donoId": "dono-1793755744583-7ijqt2pi",
-      "criadoEm": "2026-10-20T14:00:00.000Z"
+      "donoId": "dono-exemplo-1",
+      "criadoEm": "2026-10-20T14:00:00.000Z",
+      "localRegiao": "Parque Municipal (Centro-Sul) - Ambiente aberto",
+      "perfilIniciante": "Aula experimental sáb 9h · Intensidade moderada / Médio impacto · Empresta discos",
+      "gratuidadeRegras": "Gratuito · Jogo de disco sem contato · Potencial de apoio local",
+      "tipoPratica": "Prática esportiva em equipe, com foco em habilidades de lançamento e recepção de disco.",
+      "faixaEtaria": "A partir de 16 anos",
+      "frequenciaHobby": "Precisa de prática regular, com treinos semanais e participação em campeonatos locais.",
+      "aceitaIniciantes": "Sim, iniciantes são bem-vindos e há aulas introdutórias disponíveis.",
+      "custosEquipamentos": "Não há custos de inscrição, mas recomenda-se trazer roupas confortáveis e tênis adequado para esportes.",
+      "selecaoEquipe": "A equipe realiza seletivas anuais para novos membros, geralmente no início da temporada."
+    },
+    {
+      "id": 2,
+      "nome": "Peteca Pampulha",
+      "modalidade": "Peteca",
+      "responsavel": "Juliana Ribeiro",
+      "instagram": "@petecapampulha",
+      "whatsapp": "(31) 98765-4321",
+      "donoId": "dono-exemplo-2",
+      "criadoEm": "2026-10-21T18:30:00.000Z",
+      "localRegiao": "Praia da Pampulha (Região Norte) - Ambiente aberto",
+      "perfilIniciante": "Aula experimental dom 10h · Intensidade leve / Baixo impacto · Fornece petecas",
+      "gratuidadeRegras": "Gratuito · Jogo de peteca sem contato · Potencial de apoio local",
+      "tipoPratica": "Prática esportiva individual e em dupla, com foco em habilidades de lançamento e recepção da peteca.",
+      "faixaEtaria": "A partir de 12 anos",
+      "frequenciaHobby": "Precisa de prática regular, com treinos semanais e participação em torneios locais.",
+      "aceitaIniciantes": "Sim, iniciantes são bem-vindos e há aulas introdutórias disponíveis.",
+      "custosEquipamentos": "Não há custos de inscrição, mas recomenda-se trazer roupas confortáveis e tênis adequado para esportes.",
+      "selecaoEquipe": "A equipe realiza seletivas anuais para novos membros, geralmente no início da temporada."
+    },
+    {
+      "id": 3,
+      "nome": "Slackline Mineiro",
+      "modalidade": "Slackline",
+      "responsavel": "Rafael Duarte",
+      "instagram": "@exemplo_slacklinemg",
+      "whatsapp": "(31) 99876-5432",
+      "donoId": "dono-exemplo-3",
+      "criadoEm": "2026-10-22T10:15:00.000Z",
+      "localRegiao": "Centro de São João (Região Sul) - Ambiente aberto",
+      "perfilIniciante": "Aula experimental dom 10h · Intensidade leve / Baixo impacto · Fornece slacklines",
+      "gratuidadeRegras": "Gratuito · Prática em slackline sem contato · Potencial de apoio local",
+      "tipoPratica": "Prática esportiva individual e em dupla, com foco em habilidades de equilíbrio e controle da slackline.",
+      "faixaEtaria": "A partir de 12 anos",
+      "frequenciaHobby": "Precisa de prática regular, com treinos semanais e participação em competições locais.",    
+      "aceitaIniciantes": "Sim, iniciantes são bem-vindos e há aulas introdutórias disponíveis.",
+      "custosEquipamentos": "Não há custos de inscrição, mas recomenda-se trazer roupas confortáveis e tênis adequado para esportes.",
+      "selecaoEquipe": "A equipe realiza seletivas anuais para novos membros, geralmente no início da temporada." 
+      
+    },
+    {
+      "id": 4,
+      "nome": "feluma",
+      "modalidade": "football",
+      "responsavel": "clarissa",
+      "instagram": "@kl_clara4",
+      "whatsapp": "(31) 98949-8038",
+      "donoId": "dono-1793757427798-jwspemnc",
+      "criadoEm": "2026-11-04T02:02:39.678Z",
+      "localRegiao": "Campo do bairro São João Batista (Região Norte) - Ambiente aberto",
+      "custosEquipamentos": "Não há custos de inscrição, mas recomenda-se trazer roupas confortáveis e tênis adequado para esportes.",
+      "aceitaIniciantes": "Sim, iniciantes são bem-vindos e há aulas introdutórias disponíveis.",
+      "selecaoEquipe": "A equipe realiza seletivas anuais para novos membros, geralmente no início da temporada.",
+      "seletivasIniciativas": "A equipe realiza seletivas anuais para novos membros, geralmente no início da temporada.",
+      "faixaEtaria": "A partir de 12 anos",
+      "frequenciaHobby": "Precisa de prática regular, com treinos semanais e participação em competições locais.",
+      "perfilIniciante": "Aula experimental dom 10h · Intensidade leve / Baixo impacto · Fornece equipamentos",
+      "gratuidadeRegras": "Gratuito · Prática em football sem contato · Potencial de apoio local",
+      "tipoPratica": "Prática esportiva individual e em equipe, com foco em habilidades de corrida, passe e recepção da bola."
     }
+ 
   ],
   "newsletter": [
-    { "id": 1, "email": "nome@email.com", "dataInscricao": "2026-11-03T22:00:00.000Z" }
+    {
+      "email": "claratds.so@gmail.com",
+      "dataInscricao": "2026-11-04T01:56:56.331Z",
+      "id": 1
+    }
   ]
 }
 ```
