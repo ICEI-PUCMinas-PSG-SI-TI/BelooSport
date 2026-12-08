@@ -1,45 +1,102 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BelôSport - Mapa de Locais</title>
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BelôSport — Mapa de Práticas Esportivas</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background-color: #F8F7F2;
+      color: #18181B;
+      padding: 32px 20px;
+    }
+
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 20px;
+    }
+
+    header h1 {
+      color: #133820;
+      font-size: 1.8rem;
+      margin-bottom: 6px;
+    }
+
+    header p {
+      color: #52525B;
+      font-size: 0.95rem;
+    }
+
+    .filtros-mapa {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .btn-filtro-mapa {
+      background-color: #E9ECF0;
+      color: #18181B;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.2s, color 0.2s;
+    }
+
+    .btn-filtro-mapa:hover {
+      background-color: #D5DBE3;
+    }
+
+    .btn-filtro-mapa.ativo {
+      background-color: #133820;
+      color: #FFFFFF;
+    }
+
+    #mapa {
+      width: 100%;
+      height: 520px;
+      border-radius: 14px;
+      border: 1px solid #DCDAD0;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    }
+  </style>
 </head>
 <body>
+
+  <main class="container">
     <header>
-        <h1>Portal BelôSport</h1>
-        <nav>
-            <ul>
-                <li><a href="../../index.html">Início</a></li>
-                <li><a href="../favoritos/esportes.html">Esportes</a></li>
-
-                <!--HYPERLINK PRINCIPAL-->
-                <li><a href="../favoritos/favoritos.html">Favoritos</a></li>
-
-                <li><a href="mapa.html">Mapa</a></li>
-            </ul>
-        </nav>
+      <h1>Mapa de Práticas Esportivas — BH e Região Metropolitana</h1>
+      <p>Visualize todos os locais de treino por modalidade e clique nos marcadores para ver os endereços.</p>
     </header>
 
-    <main>
-        <section class="apresentacao">
-            <h2>Mapa de Práticas Esportivas em BH e RM</h2>
-            <p>Encontre os locais exatos onde as modalidades não convencionais são praticadas.</p>
-        </section>
+    <div class="filtros-mapa">
+      <button class="btn-filtro-mapa ativo" data-categoria="todos">Todos os Esportes (11)</button>
+      <button class="btn-filtro-mapa" data-categoria="flag">Flag Football</button>
+      <button class="btn-filtro-mapa" data-categoria="futebol-americano">Futebol Americano</button>
+      <button class="btn-filtro-mapa" data-categoria="escalada">Escalada</button>
+      <button class="btn-filtro-mapa" data-categoria="esgrima">Esgrima</button>
+      <button class="btn-filtro-mapa" data-categoria="frisbee">Ultimate Frisbee</button>
+    </div>
 
-        <!-- Container reservado para o mapa -->
-        <section>
-            <div id="mapa" style="width: 100%; height: 400px;"></div>
-        </section>
-    </main>
+    <div id="mapa"></div>
+  </main>
 
-    <footer>
-        <p>&copy; 2026 BelôSport</p>
-    </footer>
-
-    <!-- Script da biblioteca Leaflet -->
-    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-    <script src="mapa.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="mapa.js"></script>
 </body>
 </html>
