@@ -5,14 +5,13 @@ Em Belo Horizonte e região metropolitana, pessoas interessadas em sair da rotin
 
 ## Objetivos
 
-> Aqui você deve descrever os objetivos do trabalho indicando que o
-> objetivo geral é desenvolver um software para solucionar o problema
-> apresentado acima. Apresente também alguns (pelo menos 2) objetivos
-> específicos dependendo de onde você vai querer concentrar a sua
-> prática investigativa, ou como você vai aprofundar no seu trabalho.
-> 
-> **Links Úteis**:
-> - [Objetivo geral e objetivo específico: como fazer e quais verbos utilizar](https://blog.mettzer.com/diferenca-entre-objetivo-geral-e-objetivo-especifico/)
+### Objetivo geral: 
+Desenvolver uma plataforma web centralizada (Portal BelôSport) para conectar praticantes a esportes distintos, eventos esportivos, equipes amadoras e locais de prática em Belo Horizonte e região.  
+
+### Objetivos específicos: 
+Facilitar a descoberta de modalidades, eventos e equipes por meio de catálogos, filtros e mapeamento local.   
+Reduzir barreiras de entrada para iniciantes com informações claras sobre regras, níveis de dificuldade/intensidade, custos e acesso por transporte público.   
+Dar visibilidade e centralizar o cadastro de equipes amadoras, atléticas e espaços/eventos esportivos na cidade. 
 
 ## Justificativa
 
