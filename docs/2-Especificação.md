@@ -4,7 +4,7 @@ Esta seção detalha a transição do espaço do problema (levantado na document
 
 ### Nesta parte do documento serão abordados:
 
-O levantamento e a síntese das necessidades e dores dos envolvidos no ecossistema esportivo de Belo Horizonte.   
+O levantamento e a síntese das necessidades e obstáculos dos envolvidos no ecossistema esportivo de Belo Horizonte.   
 A tradução dessas necessidades em perfis de usuários, histórias de usuários e proposta de valor.   
 A definição do escopo funcional e não funcional da plataforma web.   
 
