@@ -22,7 +22,7 @@ Os membros do grupo são:
 3. [Projeto da Interface](./docs/3-Interface.md)
 4. [Planejamento do Projeto](./docs/4-Planejamento-Projeto.md)
 5. [Implementação](./docs/5-Implementação.md)
-6. [Referências](./docs/6-Referências.md)
+6. [Referências](7-Referências.md)
 7. [Apresentação do trabalho](./docs/apresentacao/README.md) 
 
 
