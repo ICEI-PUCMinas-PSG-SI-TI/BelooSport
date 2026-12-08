@@ -12,7 +12,7 @@ A definição do escopo funcional e não funcional da plataforma web.
 
 ### Persona 1
 
-
+![Texto alternativo](BelooSport/docs/)
 
 > Enumere e detalhe as personas da sua solução. Para
 > tanto, baseie-se tanto nos documentos disponibilizados na disciplina
