@@ -1,6 +1,6 @@
 # Introdução
 
-Problema
+## Problema
 Em Belo Horizonte e região metropolitana, pessoas interessadas em sair da rotina de academias tradicionais enfrentam dificuldade para encontrar modalidades esportivas alternativas ou não convencionais (como flag football, rugby, ultimate frisbee, escalada, patins, tiro com arco ou badminton) de forma centralizada. As informações sobre onde praticar, horários de treino, nível de exigência, custos/empréstimo de equipamentos e facilidade de acesso por transporte público ficam dispersas ou pouco divulgadas, gerando insegurança e receio de iniciar em grupos por falta de condicionamento ou conhecimento das regras.
 
 ## Objetivos
