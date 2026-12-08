@@ -14,20 +14,21 @@ A definição do escopo funcional e não funcional da plataforma web.
 
 ![Persona 1](Persona1.jpeg)
 
-> Enumere e detalhe as personas da sua solução. Para
-> tanto, baseie-se tanto nos documentos disponibilizados na disciplina
-> e/ou nos seguintes links:
->
-> **Links Úteis**:
-> - [Rock Content](https://rockcontent.com/blog/personas/)
-> - [Hotmart](https://blog.hotmart.com/pt-br/como-criar-persona-negocio/)
-> - [O que é persona?](https://resultadosdigitais.com.br/blog/persona-o-que-e/)
-> - [Persona x Público-alvo](https://flammo.com.br/blog/persona-e-publico-alvo-qual-a-diferenca/)
-> - [Mapa de Empatia](https://resultadosdigitais.com.br/blog/mapa-da-empatia/)
-> - [Mapa de Stalkeholders](https://www.racecomunicacao.com.br/blog/como-fazer-o-mapeamento-de-stakeholders/)
->
-> Lembre-se que você deve ser enumerar e descrever precisamente e
-> personalizada todos os clientes ideais que sua solução almeja.
+### Persona 2
+
+![Persona 1](Persona2.jpeg)
+
+### Persona 3
+
+![Persona 1](Persona3.jpeg)
+
+### Persona 4
+
+![Persona 1](Persona4.jpeg)
+
+### Persona 5
+
+![Persona 1](Persona5.jpeg)
 
 ## Histórias de Usuários
 
