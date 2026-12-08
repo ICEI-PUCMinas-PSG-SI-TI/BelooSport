@@ -1,70 +1,52 @@
-# Planejamento do Projeto
 
-> Aqui será feito o gerenciamento das tarefas de implementação do projeto.
+> - ## Planejamento do Projeto
 
-## Divisão de Papéis
+O gerenciamento das atividades do **Portal BelôSport** (equipe **T1-03**) foi organizado em ciclos (*sprints*) ao longo do semestre, acompanhando a evolução desde a descoberta e especificação até a implementação das funcionalidades da aplicação web.
 
-> Apresente a divisão de papéis entre os membros do grupo em cada sprint. O desejável é que, em cada sprint, o aluno assuma papéis diferentes na disciplina. Siga o modelo do exemplo abaixo:
+### Divisão de Papéis
 
-### Sprint 1
-- _Scrum master_: AlunaX
-- Protótipos: AlunoY
-- Testes: AlunoK
-- Documentação: AlunaZ
+A equipe é composta por **Carolina Bras**, **Clarissa Teixeira da Silva**, **Eduardo Santos de Rezende**, **João Marcus Moraes (Repolês)** e **Pedro Augusto Nogueira Oliveira**, com alternância e colaboração entre papéis conforme as etapas do projeto:
 
-### Sprint 2
-- _Scrum master_: AlunaY
-- Desenvolvedor _front-end_: AlunoX
-- Desenvolvedor _back-end_: AlunoK
-- Testes: AlunaZ
+* **Sprint 1 (Estratégia / Discovery / Design):**
+  * Coordenação e organização das entregas: João Marcus Moraes / Pedro Augusto Nogueira Oliveira.
+  * *Product Discovery* (Matriz CSD, Mapa de Stakeholders, Personas e Histórias de Usuários): Carolina Bras, Clarissa Teixeira da Silva,  João Marcus Moraes e Pedro Augusto Nogueira Oliveira.
+  * Proposta de Valor e Projeto de Interface (esboços/telas): Carolina Bras, Clarissa Teixeira da Silva, João Marcus Moraes e Pedro Augusto Nogueira Oliveira
+* **Sprint 2 / Sprint 3 (Implementação e Documentação):**
+  * *Home Page*, apresentação de destaques, mural de eventos e catálogo de esportes: Pedro Augusto Nogueira Oliveira (com apoio da equipe nos detalhes de modalidade)
+  * Mural de eventos: Eduardo Santos de Rezende.
+  * Mapa de locais e locomoção + Favoritos (*Meus Eventos*): João Marcus Moraes (Repolês).
+  * Cadastro e Interface das Equipes, Fale Conosco e *Newsletter*: (CRUD): Clarissa Teixeira da Silva.
+  * Fórum comunitário (*Chat*): Carolina Bras.
 
-## Quadro de tarefas
+### Quadro de tarefas
 
-> Apresente a divisão de tarefas entre os membros do grupo e o acompanhamento da execução, conforme exemplo abaixo.
+Atualizado em: 08/12/2026
 
-## Sprint 1
+| Responsável | Tarefa/Requisito | Iniciado em | Prazo | Status | Terminado em |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Equipe T1-03 | Matriz CSD, Mapa de Stakeholders, Personas e Histórias de Usuários | - | - | ✔️ | - |
+| Equipe T1-03 | Proposta de Valor e Projeto de Interface | - | - | ✔️ | - |
+| Pedro Augusto Nogueira | Home Page, Catálogo de Esportes e Mural de Eventos | - | - | ✔️ | - |
+| Todos os integrantes | Detalhes Dinâmicos da Modalidade | - | - | ✔️ | - |
+| João Marcus Repolês | Mapa de Locais/Locomoção e Favoritos (Meus Eventos) | - | - | ✔️ | - |
+| Clarissa Teixeira da Silva | Cadastro e Interface das Equipes (CRUD) Fale Conosco / Newsletter | - | - | ✔️ | - |
+| Carolina Bras | Fórum Comunitário (Chat) | - | - | ✔️ | - |
+| Equipe T1-03 | Documentação Final (PDF) e Entrega da Sprint 3 | - | 09/12/2026 | ✔️ | - |
 
-Atualizado em: 21/04/2024
-
-| Responsável   | Tarefa/Requisito | Iniciado em    | Prazo      | Status | Terminado em    |
-| :----         |    :----         |      :----:    | :----:     | :----: | :----:          |
-| AlunaX        | Introdução | 01/02/2024     | 07/02/2024 | ✔️    | 05/01/2005      |
-| AlunaZ        | Objetivos    | 03/02/2024     | 10/02/2024 | 📝    |                 |
-| AlunoY        | Histórias de usuário  | 01/01/2024     | 07/01/2005 | ⌛     |                 |
-| AlunoK        | Personas 1  |    01/01/2024        | 12/02/2005 | ❌    |       |
-
-## Sprint 2
-
-Atualizado em: 21/04/2024
-
-| Responsável   | Tarefa/Requisito | Iniciado em    | Prazo      | Status | Terminado em    |
-| :----         |    :----         |      :----:    | :----:     | :----: | :----:          |
-| AlunaX        | Home-Page        | 01/02/2024     | 07/03/2024 | ✔️    | 05/01/2005      |
-| AlunaZ        | CSS Unificado    | 03/02/2024     | 10/03/2024 | 📝    |                 |
-| AlunoY        | Página de login  | 01/02/2024     | 07/03/2024 | ⌛     |                 |
-| AlunoK        | Script de login  |  01/01/2024    | 12/03/2024 | ❌    |       |
+**Legenda:**
+* ✔️: terminado
+* 📝: em execução
+* ⌛: atrasado
+* ❌: não iniciado
 
 
-Legenda:
-- ✔️: terminado
-- 📝: em execução
-- ⌛: atrasado
-- ❌: não iniciado
-
-## Ferramentas
-
-> Liste quais ferramentas foram empregadas no desenvolvimento do  projeto, justificando a escolha de cada uma delas. Use o formato abaixo como exemplo.
+### Ferramentas
 
 As ferramentas empregadas no projeto são:
 
-- Editor de código.
-- Ferramentas de diagramação.
-- Frameworks 
-- Outras ferramentas externas
-
-
-## Links Úteis
-> - [11 Passos Essenciais para Implantar Scrum no seu Projeto](https://mindmaster.com.br/scrum-11-passos/)
-> - [Scrum em 9 minutos](https://www.youtube.com/watch?v=XfvQWnRgxG0)
+* **Editor de código:** Visual Studio Code, escolhido pela leveza, suporte a extensões para desenvolvimento web (*HTML*, *CSS*, *JavaScript*) e integração prática com o fluxo de trabalho local.
+* **Ferramentas de diagramação e prototipação:** ferramentas visuais utilizadas para construir a Matriz CSD, Mapa de Stakeholders, Personas, Proposta de Valor e telas/protótipos do portal.
+* ***Frameworks* e bibliotecas:** Bootstrap para *layout* e componentes responsivos, além de bibliotecas/serviços de apoio como Leaflet para o mapa interativo e `json-server` para simular dados localmente.
+* **Outras ferramentas externas:** Git e GitHub para versionamento de código e hospedagem da documentação, além de ferramentas de gestão de tarefas/comunicação da equipe.
 
 
