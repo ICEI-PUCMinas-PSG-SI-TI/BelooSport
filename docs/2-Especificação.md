@@ -1,10 +1,12 @@
 # Especificações Do Projeto
 
-<span style="color:red">Pré-requisitos: <a href="1-Contexto.md"> Documentação de Contexto</a></span>
+Esta seção detalha a transição do espaço do problema (levantado na documentação de contexto) para a definição concreta da proposta de solução do Portal BelôSport (equipe T1-03), alinhando necessidades dos usuários, regras do sistema e estrutura de navegação antes da implementação.
 
-> Apresente uma visão geral do que será abordado nesta parte do
-> documento, enumerando as técnicas e/ou ferramentas utilizadas para
-> realizar a especificações do projeto
+### Nesta parte do documento serão abordados:
+
+O levantamento e a síntese das necessidades e dores dos envolvidos no ecossistema esportivo de Belo Horizonte.   
+A tradução dessas necessidades em perfis de usuários, histórias de usuários e proposta de valor.   
+A definição do escopo funcional e não funcional da plataforma web.   
 
 ## Personas
 
