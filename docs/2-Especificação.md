@@ -32,7 +32,7 @@ A definição do escopo funcional e não funcional da plataforma web.
 
 ## Histórias de Usuários
 
-![Usuario1](usuario1.jpg)![Usuario2](usuario2.jpg)![Usuario3](usuario3.jpg)![Usuario4](usuario1.4pg)![Usuario5](usuario5.jpg)![Usuario6](usuario6.jpg)![Usuario7](usuario7.jpg)![Usuario1]
+![Usuario1](usuario1.jpg)![Usuario2](usuario2.jpg)![Usuario3](usuario3.jpg)![Usuario4](usuario4.jpg)![Usuario5](usuario5.jpg)![Usuario6](usuario6.jpg)![Usuario7](usuario7.jpg)
 
 
 ### Requisitos Funcionais
