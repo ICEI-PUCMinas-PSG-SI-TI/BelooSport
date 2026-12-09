@@ -5,25 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Esgrima | BelôSport</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <link rel="stylesheet" href="modalidade.css">
 </head>
 <body>
 
-  
   <nav class="navbar">
     <div class="nav-container">
       <a href="index.html" class="nav-logo">
-        <img src="img/logo.png" alt="Logo BelôSport">
+        <img src="../docs/images/LogoBelo.png" alt="Portal BelôSport">
       </a>
       <ul class="nav-links">
         <li><a href="index.html">Início</a></li>
         <li><a href="index.html#esportes" class="active">Esportes</a></li>
         <li><a href="eventos.html">Eventos</a></li>
         <li><a href="mapa.html">Mapa</a></li>
+        <li><a href="atleticas.html">Atléticas</a></li>
         <li><a href="sobre.html">Sobre</a></li>
-        <li><a href="informacoes.html">Informações</a></li>
       </ul>
       <a href="cadastre-equipe.html" class="btn-cadastrar">Cadastre Equipe</a>
     </div>
@@ -34,7 +34,7 @@
     <div class="container hero-grid">
       <div>
         <nav class="breadcrumb">
-          <a href="index.html">Início</a> &gt; <a href="index.html#esportes">Esportes</a> &gt; Esgrima
+          <a href="index.html">Início</a> &rsaquo; <a href="index.html#esportes">Esportes</a> &rsaquo; <span class="breadcrumb-current">Esgrima</span>
         </nav>
         <span class="sport-tag">Individual • Precisão</span>
         <h1 class="display-title hero-title">Esgrima</h1>
@@ -165,5 +165,6 @@
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="mapa.js"></script>
+  <script src="auth.js"></script>
 </body>
 </html>

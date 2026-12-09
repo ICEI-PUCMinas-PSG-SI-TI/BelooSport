@@ -1,11 +1,11 @@
 document.addEventListener('DOMContentLoaded', () => {
   const atleticas = [
-    // ==================== PUC MINAS (13) ====================
+    // ==================== PUC (13) ====================
     {
       id: 1,
       nome: "AAD",
       sigla: "AAD",
-      faculdade: "PUC Minas",
+      faculdade: "PUC",
       cursos: "Direito",
       instagram: "@aadpucminas",
       url: "https://www.instagram.com/aadpucminas/",
@@ -18,11 +18,11 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 2,
       nome: "Touros",
       sigla: "TOUROS",
-      faculdade: "PUC Minas",
+      faculdade: "PUC",
       cursos: "Educação Física (AAAEFB)",
       instagram: "@tourospuc",
       url: "https://www.instagram.com/tourospuc/",
-      imagem: null,
+      imagem: "../docs/images/TourosPuc.jpg",
       banner: "linear-gradient(120deg, #7F1D1D 0%, #B91C1C 100%)",
       bg: "#7F1D1D",
       fg: "#FDE047"
@@ -31,11 +31,11 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 3,
       nome: "Atlética de Medicina",
       sigla: "MED",
-      faculdade: "PUC Minas",
+      faculdade: "PUC",
       cursos: "Medicina",
       instagram: "@atleticamedpucminas",
       url: "https://www.instagram.com/atleticamedpucminas/",
-      imagem: null,
+      imagem: "../docs/images/MedicinaPuc.jpg",
       banner: "linear-gradient(120deg, #14532D 0%, #C2410C 100%)",
       bg: "#14532D",
       fg: "#FB923C"
@@ -44,11 +44,11 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 4,
       nome: "Vikings",
       sigla: "VIKINGS",
-      faculdade: "PUC Minas",
+      faculdade: "PUC",
       cursos: "Ciências Gerenciais (Administração, Ciências Contábeis, Economia)",
       instagram: "@vikings.puc",
       url: "https://www.instagram.com/vikings.puc/",
-      imagem: null,
+      imagem: "../docs/images/VikingsPuc.png",
       banner: "linear-gradient(120deg, #1E293B 0%, #EA580C 100%)",
       bg: "#1E293B",
       fg: "#FB923C"
@@ -57,7 +57,7 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 5,
       nome: "AAAE",
       sigla: "AAAE",
-      faculdade: "PUC Minas",
+      faculdade: "PUC",
       cursos: "Engenharias e Arquitetura e Urbanismo",
       instagram: "@aaaepucminas",
       url: "https://www.instagram.com/aaaepucminas/",
@@ -70,7 +70,7 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 6,
       nome: "AJAC",
       sigla: "AJAC",
-      faculdade: "PUC Minas",
+      faculdade: "PUC",
       cursos: "Comunicação Social, Publicidade e Propaganda, Jornalismo e Artes",
       instagram: "@goajac",
       url: "https://www.instagram.com/goajac/",
@@ -83,7 +83,7 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 7,
       nome: "Pinguins",
       sigla: "ICEI",
-      faculdade: "PUC Minas",
+      faculdade: "PUC",
       cursos: "Tecnologia da Informação e Exatas (ADS, Ciência da Computação, Eng. de Software, SI)",
       instagram: "@pinguinspuc",
       url: "https://www.instagram.com/pinguinspuc/",
@@ -96,7 +96,7 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 8,
       nome: "Atlética Alfa",
       sigla: "ALFA",
-      faculdade: "PUC Minas",
+      faculdade: "PUC",
       cursos: "Psicologia (AAPSI)",
       instagram: "@aapsipuc",
       url: "https://www.instagram.com/aapsipuc/",
@@ -109,11 +109,11 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 9,
       nome: "Manada",
       sigla: "AAO",
-      faculdade: "PUC Minas",
+      faculdade: "PUC",
       cursos: "Odontologia",
       instagram: "@aaopucmg",
       url: "https://www.instagram.com/aaopucmg/",
-      imagem: null,
+      imagem: "../docs/images/ManadaPuc.jpg",
       banner: "linear-gradient(120deg, #374151 0%, #6B7280 100%)",
       bg: "#374151",
       fg: "#F3F4F6"
@@ -122,7 +122,7 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 10,
       nome: "Vikings AARI",
       sigla: "AARI",
-      faculdade: "PUC Minas",
+      faculdade: "PUC",
       cursos: "Relações Internacionais, Ciências Sociais e Serviço Social",
       instagram: "@vikingsaari",
       url: "https://www.instagram.com/vikingsaari/",
@@ -135,7 +135,7 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 11,
       nome: "Ursal",
       sigla: "ICH",
-      faculdade: "PUC Minas",
+      faculdade: "PUC",
       cursos: "Instituto de Ciências Humanas (História, Geografia, Letras, Pedagogia, Filosofia)",
       instagram: "@ich.atletica",
       url: "https://www.instagram.com/ich.atletica/",
@@ -148,7 +148,7 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 12,
       nome: "Raptors",
       sigla: "RAPTORS",
-      faculdade: "PUC Minas",
+      faculdade: "PUC",
       cursos: "Farmácia, Fonoaudiologia, Nutrição, Ciências Biológicas e Enfermagem",
       instagram: "@raptorspuc",
       url: "https://www.instagram.com/raptorspuc/",
@@ -161,7 +161,7 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 13,
       nome: "Tigrão",
       sigla: "AAMV",
-      faculdade: "PUC Minas",
+      faculdade: "PUC",
       cursos: "Medicina Veterinária",
       instagram: "@aamvpucminas",
       url: "https://www.instagram.com/aamvpucminas/",
@@ -172,6 +172,7 @@ document.addEventListener('DOMContentLoaded', () => {
     },
 
     // ==================== UFMG (14) ====================
+  
     {
       id: 14,
       nome: "Hércules",
@@ -180,11 +181,12 @@ document.addEventListener('DOMContentLoaded', () => {
       cursos: "Escola de Educação Física, Fisioterapia e Terapia Ocupacional",
       instagram: "@eeffto_hercules",
       url: "https://www.instagram.com/eeffto_hercules/",
-      imagem: null,
-      banner: "linear-gradient(120deg, #14532D 0%, #15803D 100%)",
-      bg: "#14532D",
-      fg: "#FACC15"
+      imagem: "../docs/images/HerculesUFMG.webp",
+      banner: "linear-gradient(120deg, #CA8A04 0%, #FACC15 100%)",
+      bg: "#CA8A04",
+      fg: "#18181B"
     },
+    
     {
       id: 15,
       nome: "Hermes",
@@ -193,7 +195,7 @@ document.addEventListener('DOMContentLoaded', () => {
       cursos: "Faculdade de Ciências Econômicas (Administração, Ciências Contábeis, Economia)",
       instagram: "@atleticaface",
       url: "https://www.instagram.com/atleticaface/",
-      imagem: null,
+      imagem: "../docs/images/HermesUFMG.jpg",
       banner: "linear-gradient(120deg, #1E3A8A 0%, #1D4ED8 100%)",
       bg: "#1E3A8A",
       fg: "#FDE047"
@@ -206,7 +208,7 @@ document.addEventListener('DOMContentLoaded', () => {
       cursos: "Faculdade de Direito",
       instagram: "@aaafdufmg",
       url: "https://www.instagram.com/aaafdufmg/",
-      imagem: null,
+      imagem: "../docs/images/DireitoUFMG.jpg",
       banner: "linear-gradient(120deg, #7F1D1D 0%, #991B1B 100%)",
       bg: "#7F1D1D",
       fg: "#FFFFFF"
@@ -232,7 +234,7 @@ document.addEventListener('DOMContentLoaded', () => {
       cursos: "Medicina Veterinária e Aquicultura",
       instagram: "@atleticataurus_ufmg",
       url: "https://www.instagram.com/atleticataurus_ufmg/",
-      imagem: null,
+      imagem: "../docs/images/TaurusUFMG.jpg",
       banner: "linear-gradient(120deg, #3F6212 0%, #4D7C0F 100%)",
       bg: "#3F6212",
       fg: "#FEF08A"
@@ -245,11 +247,12 @@ document.addEventListener('DOMContentLoaded', () => {
       cursos: "Enfermagem, Fonoaudiologia, Gestão de Serviços de Saúde, Nutrição e Radiologia",
       instagram: "@aaasufmg",
       url: "https://www.instagram.com/aaasufmg/",
-      imagem: null,
+      imagem: "../docs/images/FenixUFMG.jpg",
       banner: "linear-gradient(120deg, #9A3412 0%, #C2410C 100%)",
       bg: "#9A3412",
       fg: "#FED7AA"
     },
+    
     {
       id: 20,
       nome: "Profeta",
@@ -258,11 +261,12 @@ document.addEventListener('DOMContentLoaded', () => {
       cursos: "Escola de Arquitetura e Design",
       instagram: "@profeta.ufmg",
       url: "https://www.instagram.com/profeta.ufmg/",
-      imagem: null,
-      banner: "linear-gradient(120deg, #18181B 0%, #52525B 100%)",
-      bg: "#18181B",
-      fg: "#E4E4E7"
+      imagem: "../docs/images/ProfetaUFMG.jpg",
+      banner: "linear-gradient(120deg, #EAB308 0%, #881337 100%)",
+      bg: "#881337",
+      fg: "#FACC15"
     },
+    
     {
       id: 21,
       nome: "Grifo",
@@ -271,9 +275,9 @@ document.addEventListener('DOMContentLoaded', () => {
       cursos: "Escola de Engenharia (Todas as Engenharias)",
       instagram: "@grifo_ufmg",
       url: "https://www.instagram.com/grifo_ufmg/",
-      imagem: null,
-      banner: "linear-gradient(120deg, #991B1B 0%, #450A0A 100%)",
-      bg: "#991B1B",
+      imagem: "../docs/images/GrifoUFMG.jpg",
+      banner: "linear-gradient(120deg, #062d88 0%, #e9b92a 100%)",
+      bg: "#3561c6",
       fg: "#FACC15"
     },
     {
@@ -284,7 +288,7 @@ document.addEventListener('DOMContentLoaded', () => {
       cursos: "Farmácia e Biomedicina",
       instagram: "@medusa_ufmg",
       url: "https://www.instagram.com/medusa_ufmg/",
-      imagem: null,
+      imagem: "../docs/images/MedusaUFMG.webp",
       banner: "linear-gradient(120deg, #4C1D95 0%, #6D28D9 100%)",
       bg: "#4C1D95",
       fg: "#DDD6FE"
@@ -336,7 +340,7 @@ document.addEventListener('DOMContentLoaded', () => {
       cursos: "Instituto de Ciências Biológicas (Ciências Biológicas)",
       instagram: "@aaucbufmg",
       url: "https://www.instagram.com/aaucbufmg/",
-      imagem: null,
+      imagem: "../docs/images/GuaráUFMG.jpg",
       banner: "linear-gradient(120deg, #B45309 0%, #D97706 100%)",
       bg: "#B45309",
       fg: "#FEF3C7"
@@ -360,11 +364,11 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 28,
       nome: "Atlética Megalodonto",
       sigla: "AAAO",
-      faculdade: "UniBH",
+      faculdade: "UNIBH",
       cursos: "Odontologia",
       instagram: "@atleticamegalodonto.unibh",
       url: "https://www.instagram.com/atleticamegalodonto.unibh/",
-      imagem: null,
+      imagem: "../docs/images/MegalodontoUNIBH.jpg",
       banner: "linear-gradient(120deg, #0F172A 0%, #4D7C0F 100%)",
       bg: "#0F172A",
       fg: "#A3E635"
@@ -373,11 +377,11 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 29,
       nome: "Monstros ACeD",
       sigla: "ACED",
-      faculdade: "UniBH",
+      faculdade: "UNIBH",
       cursos: "Comunicação Social e Design",
       instagram: "@acedunibh",
       url: "https://www.instagram.com/acedunibh/",
-      imagem: null,
+      imagem: "../docs/images/MonstrosUNIBH.jpg",
       banner: "linear-gradient(120deg, #312E81 0%, #0369A1 100%)",
       bg: "#312E81",
       fg: "#7DD3FC"
@@ -386,11 +390,11 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 30,
       nome: "Atlética Fênix",
       sigla: "FÊNIX",
-      faculdade: "UniBH",
+      faculdade: "UNIBH",
       cursos: "Direito",
       instagram: "@fenix.unibh",
       url: "https://www.instagram.com/fenix.unibh/",
-      imagem: null,
+      imagem: "../docs/images/FenixUNIBH.jpg",
       banner: "linear-gradient(120deg, #581C87 0%, #3B0764 100%)",
       bg: "#581C87",
       fg: "#F3F4F6"
@@ -399,7 +403,7 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 31,
       nome: "Atlética Alcateia",
       sigla: "ALCATEIA",
-      faculdade: "UniBH",
+      faculdade: "UNIBH",
       cursos: "Medicina Veterinária e Agronomia",
       instagram: "@alcateiaunibh",
       url: "https://www.instagram.com/alcateiaunibh/",
@@ -412,11 +416,11 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 32,
       nome: "Atlética Medusa",
       sigla: "MEDUSA",
-      faculdade: "UniBH",
+      faculdade: "UNIBH",
       cursos: "Fisioterapia, Educação Física, Nutrição, Enfermagem e Fonoaudiologia",
       instagram: "@medusa.unibh",
       url: "https://www.instagram.com/medusa.unibh/",
-      imagem: null,
+      imagem: "../docs/images/MedusaUNIBH.jpg",
       banner: "linear-gradient(120deg, #3B0764 0%, #15803D 100%)",
       bg: "#3B0764",
       fg: "#4ADE80"
@@ -425,11 +429,11 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 33,
       nome: "Atlética Esparta",
       sigla: "ESPARTA",
-      faculdade: "UniBH",
+      faculdade: "UNIBH",
       cursos: "Exatas, Arquitetura, Biomedicina e Tecnologia (TI)",
       instagram: "@espartaunibh",
       url: "https://www.instagram.com/espartaunibh/",
-      imagem: null,
+      imagem: "../docs/images/EspartaUNIBH.png",
       banner: "linear-gradient(120deg, #18181B 0%, #991B1B 100%)",
       bg: "#18181B",
       fg: "#FACC15"
@@ -438,11 +442,11 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 34,
       nome: "Atlética Soberana",
       sigla: "AARI",
-      faculdade: "UniBH",
+      faculdade: "UNIBH",
       cursos: "Relações Internacionais",
       instagram: "@soberana.unibh",
       url: "https://www.instagram.com/soberana.unibh/",
-      imagem: null,
+      imagem: "../docs/images/SoberanaUnibh.jpg",
       banner: "linear-gradient(120deg, #09090B 0%, #0369A1 100%)",
       bg: "#09090B",
       fg: "#38BDF8"
@@ -451,11 +455,11 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 35,
       nome: "Atlética Electra",
       sigla: "ELECTRA",
-      faculdade: "UniBH",
+      faculdade: "UNIBH",
       cursos: "Psicologia (AAAEPU)",
       instagram: "@atleticaelectra",
       url: "https://www.instagram.com/atleticaelectra/",
-      imagem: null,
+      imagem: "../docs/images/ElectraUNIBH.jpg",
       banner: "linear-gradient(120deg, #1E3A8A 0%, #B45309 100%)",
       bg: "#1E3A8A",
       fg: "#F59E0B"
@@ -464,26 +468,26 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 36,
       nome: "Atlética de Medicina",
       sigla: "AAAMU",
-      faculdade: "UniBH",
+      faculdade: "UNIBH",
       cursos: "Medicina",
       instagram: "@atletica.medicinaunibh",
       url: "https://www.instagram.com/atletica.medicinaunibh/",
-      imagem: null,
+      imagem: "../docs/images/MedicinaUNIBH.png",
       banner: "linear-gradient(120deg, #EA580C 0%, #18181B 100%)",
       bg: "#EA580C",
       fg: "#18181B"
     },
 
-    // ==================== FAMINAS-BH (5) ====================
+    // ==================== FAMINAS (5) ====================
     {
       id: 37,
       nome: "A.A.A. FAMED",
       sigla: "FAMED",
-      faculdade: "FAMINAS-BH",
+      faculdade: "FAMINAS",
       cursos: "Medicina",
       instagram: "@atleticafamedbh",
       url: "https://www.instagram.com/atleticafamedbh/",
-      imagem: null,
+      imagem: "../docs/images/MedicinaFaminas.jpg",
       banner: "linear-gradient(120deg, #0C4A6E 0%, #1E3A8A 100%)",
       bg: "#0C4A6E",
       fg: "#E0F2FE"
@@ -492,11 +496,11 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 38,
       nome: "Direito Vegas",
       sigla: "AAADV",
-      faculdade: "FAMINAS-BH",
+      faculdade: "FAMINAS",
       cursos: "Direito",
       instagram: "@atleticadireitofaminas",
       url: "https://www.instagram.com/atleticadireitofaminas/",
-      imagem: null,
+      imagem: "../docs/images/DireitoFaminas.jpg",
       banner: "linear-gradient(120deg, #7F1D1D 0%, #18181B 100%)",
       bg: "#7F1D1D",
       fg: "#FACC15"
@@ -505,11 +509,11 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 39,
       nome: "Extratores",
       sigla: "AAAO",
-      faculdade: "FAMINAS-BH",
+      faculdade: "FAMINAS",
       cursos: "Odontologia",
       instagram: "@atleticaodontofaminasbh",
       url: "https://www.instagram.com/atleticaodontofaminasbh/",
-      imagem: null,
+      imagem: "../docs/images/ExtratoresFaminas.jpg",
       banner: "linear-gradient(120deg, #18181B 0%, #991B1B 100%)",
       bg: "#18181B",
       fg: "#F87171"
@@ -518,7 +522,7 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 40,
       nome: "Coelhão",
       sigla: "BIOMED",
-      faculdade: "FAMINAS-BH",
+      faculdade: "FAMINAS",
       cursos: "Biomedicina",
       instagram: "@atleticafabiomedbh",
       url: "https://www.instagram.com/atleticafabiomedbh/",
@@ -531,11 +535,11 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 41,
       nome: "Atlética Kinetikos",
       sigla: "AKFF",
-      faculdade: "FAMINAS-BH",
+      faculdade: "FAMINAS",
       cursos: "Fisioterapia",
       instagram: "@atleticakinetikos",
       url: "https://www.instagram.com/atleticakinetikos/",
-      imagem: null,
+      imagem: "../docs/images/KinetikosFaminas.jpg",
       banner: "linear-gradient(120deg, #14532D 0%, #166534 100%)",
       bg: "#14532D",
       fg: "#FACC15"
@@ -546,11 +550,11 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 42,
       nome: "A.A.A.F. Ciências Médicas",
       sigla: "AAAF",
-      faculdade: "Ciências Médicas",
+      faculdade: "CIÊNCIAS MÉDICAS",
       cursos: "Fisioterapia (FCMMG)",
       instagram: "@atleticafisiocmmg",
       url: "https://www.instagram.com/atleticafisiocmmg/",
-      imagem: null,
+      imagem: "../docs/images/FisioCienciasMédicas.jpg",
       banner: "linear-gradient(120deg, #14532D 0%, #15803D 100%)",
       bg: "#14532D",
       fg: "#FACC15"
@@ -559,11 +563,11 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 43,
       nome: "AAALM Ciências Médicas",
       sigla: "AAALM",
-      faculdade: "Ciências Médicas",
+      faculdade: "CIÊNCIAS MÉDICAS",
       cursos: "Medicina — Associação Atlética Acadêmica Lucas Machado (FCMMG)",
       instagram: "@atleticacienciasmedicas",
       url: "https://www.instagram.com/atleticacienciasmedicas/",
-      imagem: null,
+      imagem: "../docs/images/MedicinaCiênciasMédicas.jpg",
       banner: "linear-gradient(120deg, #166534 0%, #133820 100%)",
       bg: "#166534",
       fg: "#FFFFFF"
@@ -578,7 +582,7 @@ document.addEventListener('DOMContentLoaded', () => {
       cursos: "Atlética Geral — Todos os cursos (Administração, Economia, Direito, Engenharias, Relações Internacionais, Ciência de Dados)",
       instagram: "@atleticaibmecbh",
       url: "https://www.instagram.com/atleticaibmecbh/",
-      imagem: null,
+      imagem: "../docs/images/IBMEC.jpg",
       banner: "linear-gradient(120deg, #002B5C 0%, #1D4ED8 100%)",
       bg: "#002B5C",
       fg: "#F4C430"
@@ -589,11 +593,11 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 45,
       nome: "Atlética Dom Helder",
       sigla: "AAADHC",
-      faculdade: "Dom Helder",
+      faculdade: "DOM HELDER",
       cursos: "Atlética Geral — Todos os cursos (Direito, Engenharias, Arquitetura e Urbanismo, Ciência da Computação)",
       instagram: "@atleticadhc_",
       url: "https://www.instagram.com/atleticadhc_/",
-      imagem: null,
+      imagem: "../docs/images/DomHelder.png",
       banner: "linear-gradient(120deg, #881337 0%, #18181B 100%)",
       bg: "#881337",
       fg: "#FFFFFF"
@@ -605,30 +609,17 @@ document.addEventListener('DOMContentLoaded', () => {
   const formBusca = document.getElementById('form-busca-atleticas');
   const btnLimparInput = document.getElementById('btn-limpar-input');
   const pillsFaculdades = document.querySelectorAll('.pill-faculdade');
-  const contadorResultados = document.getElementById('contador-resultados');
-  const textoFiltroAtivo = document.getElementById('texto-filtro-ativo');
-  const btnResetarTudo = document.getElementById('btn-resetar-tudo');
   const estadoVazio = document.getElementById('estado-vazio');
   const mensagemVazio = document.getElementById('mensagem-vazio');
   const btnRestaurarVazio = document.getElementById('btn-restaurar-vazio');
   const btnMobileMenu = document.getElementById('btn-mobile-menu');
   const mobileMenu = document.getElementById('mobile-menu');
 
-  const modalCadastro = document.getElementById('modal-cadastro');
-  const btnNavCadastrar = document.getElementById('btn-nav-cadastrar');
-  const btnBannerCadastrar = document.getElementById('btn-banner-cadastrar');
-  const btnFecharModal = document.getElementById('btn-fechar-modal');
-  const btnCancelarModal = document.getElementById('btn-cancelar-modal');
-  const formNovaAtletica = document.getElementById('form-nova-atletica');
-  const toastMsg = document.getElementById('toast-msg');
-  const toastTexto = document.getElementById('toast-texto');
-
   let faculdadeSelecionada = 'todas';
   let termoPesquisa = '';
-  let toastTimeout = null;
 
   const instagramSVG = `
-    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
       <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
       <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
       <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
@@ -646,22 +637,13 @@ document.addEventListener('DOMContentLoaded', () => {
   function gerarEscudoSVG(atletica) {
     const fontSize = atletica.sigla.length > 5 ? '13' : '16';
     return `
-      <svg viewBox="0 0 80 88" width="38" height="38" xmlns="http://www.w3.org/2000/svg">
+      <svg viewBox="0 0 80 88" width="54" height="54" xmlns="http://www.w3.org/2000/svg">
         <path d="M40 4 L72 16 V44 C72 64 58 77 40 84 C22 77 8 64 8 44 V16 L40 4 Z" fill="${atletica.bg}" stroke="${atletica.fg}" stroke-width="3.5"/>
         <path d="M40 12 L64 21 V43 C64 59 53 69 40 75 C27 69 16 59 16 43 V21 L40 12 Z" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1.5"/>
         <polygon points="40,18 42.2,23.5 48,24 43.6,27.8 45,33.5 40,30.4 35,33.5 36.4,27.8 32,24 37.8,23.5" fill="${atletica.fg}"/>
         <text x="40" y="54" text-anchor="middle" fill="#FFFFFF" font-family="'Anton', sans-serif" font-size="${fontSize}" letter-spacing="0.8">${atletica.sigla}</text>
       </svg>
     `;
-  }
-
-  function mostrarToast(mensagem) {
-    toastTexto.textContent = mensagem;
-    toastMsg.classList.add('show');
-    if (toastTimeout) clearTimeout(toastTimeout);
-    toastTimeout = setTimeout(() => {
-      toastMsg.classList.remove('show');
-    }, 3500);
   }
 
   function renderizarCards() {
@@ -688,15 +670,11 @@ document.addEventListener('DOMContentLoaded', () => {
     gridAtleticas.innerHTML = '';
 
     if (filtradas.length === 0) {
-      contadorResultados.textContent = '0 atléticas encontradas';
       estadoVazio.classList.add('visible');
       const termoExibido = termoPesquisa.trim() || faculdadeSelecionada;
       mensagemVazio.textContent = `Não encontramos nenhuma atlética cadastrada para "${termoExibido}".`;
     } else {
       estadoVazio.classList.remove('visible');
-      contadorResultados.textContent = filtradas.length === 1
-        ? '1 atlética encontrada'
-        : `${filtradas.length} atléticas encontradas`;
 
       filtradas.forEach(atletica => {
         const cardLink = document.createElement('a');
@@ -727,36 +705,17 @@ document.addEventListener('DOMContentLoaded', () => {
           </div>
 
           <div class="card-footer">
-            <span class="contact-text">Entrar em contato</span>
-            <span class="ig-badge-icon">${instagramSVG}</span>
+            <div class="ig-cta-slot">
+              <span class="contact-text">Visitar perfil no Instagram</span>
+            </div>
+            <div class="ig-slot">
+              <span class="ig-badge-icon">${instagramSVG}</span>
+            </div>
           </div>
         `;
 
         gridAtleticas.appendChild(cardLink);
       });
-    }
-
-    atualizarIndicadorFiltro();
-  }
-
-  function atualizarIndicadorFiltro() {
-    const temFaculdade = faculdadeSelecionada !== 'todas';
-    const temTexto = termoPesquisa.trim().length > 0;
-
-    if (!temFaculdade && !temTexto) {
-      textoFiltroAtivo.textContent = 'Exibindo todas as agremiações cadastradas';
-      btnResetarTudo.classList.remove('visible');
-      return;
-    }
-
-    btnResetarTudo.classList.add('visible');
-
-    if (temFaculdade && temTexto) {
-      textoFiltroAtivo.innerHTML = `Resultados para: <strong>${faculdadeSelecionada}</strong> • "${termoPesquisa.trim()}"`;
-    } else if (temFaculdade) {
-      textoFiltroAtivo.innerHTML = `Resultados para: <strong>${faculdadeSelecionada}</strong>`;
-    } else {
-      textoFiltroAtivo.innerHTML = `Resultados para: <strong>"${termoPesquisa.trim()}"</strong>`;
     }
   }
 
@@ -769,15 +728,6 @@ document.addEventListener('DOMContentLoaded', () => {
       p.classList.toggle('active', p.dataset.faculdade === 'todas');
     });
     renderizarCards();
-  }
-
-  function abrirModal() {
-    modalCadastro.classList.add('open');
-    document.getElementById('nova-nome').focus();
-  }
-
-  function fecharModal() {
-    modalCadastro.classList.remove('open');
   }
 
   inputBusca.addEventListener('input', () => {
@@ -809,65 +759,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  btnResetarTudo.addEventListener('click', limparFiltros);
   btnRestaurarVazio.addEventListener('click', limparFiltros);
-
-  btnNavCadastrar.addEventListener('click', abrirModal);
-  btnBannerCadastrar.addEventListener('click', abrirModal);
-  btnFecharModal.addEventListener('click', fecharModal);
-  btnCancelarModal.addEventListener('click', fecharModal);
-
-  modalCadastro.addEventListener('click', (evento) => {
-    if (evento.target === modalCadastro) fecharModal();
-  });
-
-  document.addEventListener('keydown', (evento) => {
-    if (evento.key === 'Escape' && modalCadastro.classList.contains('open')) {
-      fecharModal();
-    }
-  });
-
-  formNovaAtletica.addEventListener('submit', (evento) => {
-    evento.preventDefault();
-
-    const nomeDigitado = document.getElementById('nova-nome').value.trim();
-    const faculdadeDigitada = document.getElementById('nova-faculdade').value;
-    const cursosDigitados = document.getElementById('nova-cursos').value.trim();
-    let instaDigitado = document.getElementById('nova-instagram').value.trim();
-
-    if (!nomeDigitado || !cursosDigitados || !instaDigitado) return;
-
-    if (!instaDigitado.startsWith('@')) {
-      instaDigitado = '@' + instaDigitado.replace(/^https?:\/\/(www\.)?instagram\.com\//i, '').replace(/\/$/, '');
-    }
-
-    const usuarioLimpo = instaDigitado.replace('@', '');
-    const siglaGerada = nomeDigitado
-      .replace(/^atl[eé]tica\s+/i, '')
-      .split(/\s+/)[0]
-      .substring(0, 7)
-      .toUpperCase();
-
-    const novaAtletica = {
-      id: atleticas.length + 1,
-      nome: nomeDigitado,
-      sigla: siglaGerada || 'ATL',
-      faculdade: faculdadeDigitada,
-      cursos: cursosDigitados,
-      instagram: instaDigitado,
-      url: `https://www.instagram.com/${usuarioLimpo}/`,
-      imagem: null,
-      banner: "linear-gradient(120deg, #133820 0%, #1D4E2E 100%)",
-      bg: '#133820',
-      fg: '#F4C430'
-    };
-
-    atleticas.unshift(novaAtletica);
-    formNovaAtletica.reset();
-    fecharModal();
-    limparFiltros();
-    mostrarToast(`${novaAtletica.nome} adicionada ao mural!`);
-  });
 
   btnMobileMenu.addEventListener('click', () => {
     mobileMenu.classList.toggle('open');

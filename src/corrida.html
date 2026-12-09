@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -6,7 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Clubes de Corrida | BelôSport</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <link rel="stylesheet" href="modalidade.css">
 </head>
 <body>
@@ -14,15 +15,15 @@
   <nav class="navbar">
     <div class="nav-container">
       <a href="index.html" class="nav-logo">
-        <img src="img/logo.png" alt="Logo BelôSport">
+        <img src="../docs/images/LogoBelo.png" alt="Portal BelôSport">
       </a>
       <ul class="nav-links">
         <li><a href="index.html">Início</a></li>
         <li><a href="index.html#esportes" class="active">Esportes</a></li>
         <li><a href="eventos.html">Eventos</a></li>
         <li><a href="mapa.html">Mapa</a></li>
+        <li><a href="atleticas.html">Atléticas</a></li>
         <li><a href="sobre.html">Sobre</a></li>
-        <li><a href="informacoes.html">Informações</a></li>
       </ul>
       <a href="cadastre-equipe.html" class="btn-cadastrar">Cadastre Equipe</a>
     </div>
@@ -38,7 +39,7 @@
         <h1 class="display-title hero-title">Clubes de Corrida</h1>
         <p class="hero-subtitle">Grupos abertos que transformam as ruas e praças de Belo Horizonte em ponto de encontro e saúde.</p>
       </div>
-      <img src="../docs/images/CorridaCapa.webp" alt="Grupo de corrida em Belo Horizonte" class="hero-image">
+      <img src="../docs/images/CapaCorrida2.jpg" alt="Grupo de corrida em Belo Horizonte" class="hero-image">
     </div>
   </header>
 
@@ -62,7 +63,7 @@
       <div class="video-box">
         <h2 class="display-title section-heading">Conheça o Movimento em BH</h2>
         <div class="video-wrapper">
-          <iframe src="https://www.youtube.com/embed/ID_DO_VIDEO_CALMACLIMA" title="Reportagem Clubes de Corrida BH" allowfullscreen></iframe>
+          <iframe src="https://www.youtube.com/embed/NnvbPmBHZWg" title="Reportagem Calma Clima BH" allowfullscreen></iframe>
         </div>
       </div>
     </div>
@@ -77,11 +78,11 @@
 
       <div class="teams-grid teams-grid--four">
         <a href="https://www.instagram.com/caicaranocorre/" target="_blank" rel="noopener" class="team-card">
-          <img src="../docs/images/CaicaraNoCorre.jpg" onerror="this.src='../docs/images/Corrida.jpg'" alt="Caiçara No Corre" class="team-photo">
+          <img src="../docs/images/Caicaranocorre.png" onerror="this.src='../docs/images/Corrida.jpg'" alt="Caiçara No Corre" class="team-photo">
           <div class="team-body">
             <h3 class="team-name">Caiçara No Corre</h3>
             <p class="team-meta">Bairro Caiçara • @caicaranocorre</p>
-            <p class="team-address">Treinos às quartas-feiras (20h) • Ponto de encontro no Instagram</p>
+            <p class="team-address">Treinos às quartas-feiras • Ponto de encontro no Instagram</p>
           </div>
           <div class="team-footer">
             <div class="status-slot">
@@ -96,7 +97,7 @@
         </a>
 
         <a href="https://www.instagram.com/timepiranhas/" target="_blank" rel="noopener" class="team-card">
-          <img src="../docs/images/TimePiranhas.jpg" onerror="this.src='../docs/images/CorridaCapa.webp'" alt="Time Piranhas" class="team-photo">
+          <img src="../docs/images/Piranhas.png" onerror="this.src='../docs/images/CorridaCapa.webp'" alt="Time Piranhas" class="team-photo">
           <div class="team-body">
             <h3 class="team-name">Time Piranhas</h3>
             <p class="team-meta">Belo Horizonte • @timepiranhas</p>
@@ -115,11 +116,11 @@
         </a>
 
         <a href="https://www.instagram.com/correcapivaras/" target="_blank" rel="noopener" class="team-card">
-          <img src="../docs/images/CorreCapivaras.jpg" onerror="this.src='../docs/images/Corrida.jpg'" alt="Corre Capivaras" class="team-photo">
+          <img src="../docs/images/Capivaras.jpg" onerror="this.src='../docs/images/Corrida.jpg'" alt="Corre Capivaras" class="team-photo">
           <div class="team-body">
             <h3 class="team-name">Corre Capivaras</h3>
             <p class="team-meta">Belo Horizonte • @correcapivaras</p>
-            <p class="team-address">Corre gratuito em grupo • Agenda semanal no Instagram</p>
+            <p class="team-address">Agenda semanal no Instagram</p>
           </div>
           <div class="team-footer">
             <div class="status-slot">
@@ -138,7 +139,7 @@
           <div class="team-body">
             <h3 class="team-name">Calma Clima</h3>
             <p class="team-meta">Belo Horizonte • @calmaclima</p>
-            <p class="team-address">Corredores livres • Rotas e horários divulgados no Instagram</p>
+            <p class="team-address">Rotas e horários divulgados no Instagram</p>
           </div>
           <div class="team-footer">
             <div class="status-slot">
@@ -155,6 +156,15 @@
     </div>
   </section>
 
+
+ </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Espaço creme entre as duas faixas verdes -->
+  <div class="cream-divider"></div>
+
   <section class="cta-banner">
     <div class="container cta-banner-inner">
       <div class="cta-banner-text">
@@ -169,3 +179,4 @@
 
 </body>
 </html>
+

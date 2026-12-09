@@ -31,7 +31,7 @@ body {
 }
 
 .container {
-  max-width: 1180px;
+  max-width: 1320px;
   margin: 0 auto;
   padding: 0 24px;
 }
@@ -43,43 +43,31 @@ body {
   line-height: 1.05;
 }
 
-/* ================= NAVBAR FIXA ================= */
+/* ================= NAVBAR FIXA IDÊNTICA ================= */
 .navbar {
   background-color: var(--bg-cream);
   border-bottom: 1px solid rgba(19, 56, 32, 0.1);
   position: sticky;
   top: 0;
   z-index: 1000;
+  padding: 10px 0;
 }
 
 .nav-container {
-  max-width: 1240px;
+  max-width: 1320px;
   margin: 0 auto;
-  padding: 16px 24px;
+  padding: 0 24px;
+  min-height: 100px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 20px;
 }
 
-.nav-logo {
-  font-family: 'Anton', sans-serif;
-  font-size: 1.65rem;
-  letter-spacing: 0.8px;
-  text-transform: uppercase;
-  text-decoration: none;
-  color: var(--green-dark);
-  display: inline-flex;
-  align-items: center;
-  line-height: 1;
-}
-
-.nav-logo span {
-  background-color: var(--accent-yellow);
-  color: var(--green-dark);
-  padding: 2px 7px;
-  margin-left: 3px;
-  border-radius: 5px;
+.logo-navbar {
+  height: 100px;
+  width: auto;
+  display: block;
 }
 
 .nav-links {
@@ -90,9 +78,10 @@ body {
 }
 
 .nav-links a {
-  font-family: 'Anton', sans-serif;
+  font-family: 'Oswald', sans-serif;
+  font-weight: 700;
   font-size: 0.95rem;
-  letter-spacing: 0.6px;
+  letter-spacing: 0.5px;
   text-transform: uppercase;
   text-decoration: none;
   color: var(--text-main);
@@ -116,14 +105,15 @@ body {
 .btn-cadastrar {
   background-color: var(--green-dark);
   color: var(--white);
-  font-family: 'Anton', sans-serif;
+  font-family: 'Oswald', sans-serif;
+  font-weight: 700;
   font-size: 0.9rem;
-  letter-spacing: 0.8px;
+  letter-spacing: 0.6px;
   text-transform: uppercase;
   text-decoration: none;
   border: none;
-  padding: 11px 22px;
-  border-radius: 8px;
+  padding: 10px 22px;
+  border-radius: 6px;
   cursor: pointer;
   transition: background-color 0.2s ease, transform 0.15s ease;
   display: inline-flex;
@@ -168,9 +158,10 @@ body {
 }
 
 .mobile-menu a {
-  font-family: 'Anton', sans-serif;
+  font-family: 'Oswald', sans-serif;
+  font-weight: 700;
   font-size: 1rem;
-  letter-spacing: 0.6px;
+  letter-spacing: 0.5px;
   text-transform: uppercase;
   text-decoration: none;
   color: var(--text-main);
@@ -221,10 +212,10 @@ body {
 
 /* ================= BARRA DE BUSCA CENTRALIZADA ================= */
 .search-box {
-  max-width: 680px;
+  max-width: 640px;
   margin: 0 auto;
   background-color: var(--white);
-  border-radius: 999px;
+  border-radius: 10px;
   padding: 7px 7px 7px 18px;
   display: flex;
   align-items: center;
@@ -269,7 +260,7 @@ body {
   border: none;
   width: 28px;
   height: 28px;
-  border-radius: 999px;
+  border-radius: 6px;
   align-items: center;
   justify-content: center;
   cursor: pointer;
@@ -290,133 +281,65 @@ body {
   background-color: var(--green-dark);
   color: var(--white);
   border: none;
-  border-radius: 999px;
+  border-radius: 6px;
   padding: 12px 26px;
-  font-family: 'Anton', sans-serif;
-  font-size: 0.94rem;
-  letter-spacing: 0.8px;
+  font-family: 'Oswald', sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.6px;
   text-transform: uppercase;
   cursor: pointer;
   flex-shrink: 0;
-  transition: background-color 0.2s ease, transform 0.15s ease;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
 }
 
-.btn-search:hover {
-  background-color: var(--green-mid);
+.btn-search:hover,
+.btn-search:active {
+  background-color: var(--accent-yellow);
+  color: var(--green-dark);
 }
 
 .btn-search:active {
   transform: scale(0.98);
 }
 
-/* ================= FILTROS EM UMA ÚNICA LINHA HORIZONTAL ================= */
-.quick-filters {
-  display: flex;
-  flex-wrap: nowrap;
-  justify-content: center;
-  align-items: center;
-  gap: 6px;
-  margin-top: 22px;
-  width: 100%;
+/* ================= FILTROS POR INSTITUIÇÃO (ÁREA CREME) ================= */
+.results-section {
+  padding: 40px 0 80px;
 }
 
-.quick-filters-label {
-  font-size: 0.82rem;
-  color: rgba(255, 255, 255, 0.85);
-  font-weight: 500;
-  margin-right: 4px;
-  white-space: nowrap;
-  flex-shrink: 0;
+.filters-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 32px;
 }
 
 .pill-faculdade {
-  background-color: rgba(255, 255, 255, 0.12);
-  color: var(--white);
-  border: 1px solid rgba(255, 255, 255, 0.22);
-  padding: 6px 12px;
-  border-radius: 999px;
-  font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 0.78rem;
-  font-weight: 600;
+  background-color: #E9ECEF;
+  color: #495057;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 4px;
+  font-family: 'Oswald', sans-serif;
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
   white-space: nowrap;
-  flex-shrink: 0;
   cursor: pointer;
-  transition: all 0.2s ease;
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 .pill-faculdade:hover {
-  background-color: rgba(255, 255, 255, 0.22);
+  background-color: #DDE2E6;
+  color: var(--green-dark);
 }
 
 .pill-faculdade.active {
-  background-color: var(--accent-yellow);
-  color: var(--green-dark);
-  border-color: var(--accent-yellow);
-  font-weight: 700;
-}
-
-/* ================= SEÇÃO DE RESULTADOS E GRID ================= */
-.results-section {
-  padding: 48px 0 80px;
-}
-
-.results-bar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  padding-bottom: 18px;
-  margin-bottom: 28px;
-  border-bottom: 1px solid var(--border-light);
-}
-
-.results-count {
-  font-family: 'Anton', sans-serif;
-  font-size: 1.45rem;
-  color: var(--green-dark);
-  letter-spacing: 0.4px;
-}
-
-.active-filter-info {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  flex-wrap: wrap;
-}
-
-.filter-label-text {
-  font-size: 0.9rem;
-  color: var(--text-muted);
-  font-weight: 500;
-}
-
-.filter-label-text strong {
-  color: var(--text-main);
-}
-
-.btn-reset-filter {
-  display: none;
-  background-color: var(--gray-pill);
-  color: var(--text-main);
-  border: none;
-  padding: 6px 13px;
-  border-radius: 999px;
-  font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 0.78rem;
-  font-weight: 600;
-  cursor: pointer;
-  align-items: center;
-  gap: 5px;
-  transition: background-color 0.2s ease;
-}
-
-.btn-reset-filter.visible {
-  display: inline-flex;
-}
-
-.btn-reset-filter:hover {
-  background-color: #DCDFE5;
+  background-color: var(--green-dark);
+  color: var(--white);
 }
 
 .atleticas-grid {
@@ -445,35 +368,37 @@ body {
   box-shadow: 0 14px 28px rgba(19, 56, 32, 0.12);
 }
 
-/* Banner superior colorido por atlética com ícone pequeno (42x42px) e pílula */
 .card-top {
-  background-color: var(--card-top-soft);
-  padding: 16px 20px;
-  border-bottom: 1px solid var(--border-light);
+  height: 76px;
+  padding: 14px 18px;
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 14px;
+  align-items: flex-start;
+  justify-content: flex-end;
+  position: relative;
 }
 
 .crest-box {
-  width: 42px;
-  height: 42px;
-  border-radius: 10px;
-  background-color: transparent;
-  border: 1.5px solid rgba(255, 255, 255, 0.35);
-  overflow: hidden;
-  flex-shrink: 0;
+  position: absolute;
+  left: 20px;
+  top: 22px;
+  width: 88px;
+  height: 88px;
+  border-radius: 14px;
+  background-color: var(--white);
+  border: 1px solid var(--border-light);
+  padding: 6px;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.16);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  overflow: hidden;
 }
 
 .crest-box img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  border-radius: 8px;
   display: block;
 }
 
@@ -486,21 +411,21 @@ body {
 }
 
 .institution-pill {
-  background-color: rgba(255, 255, 255, 0.92);
+  background-color: rgba(255, 255, 255, 0.94);
   color: var(--green-dark);
-  font-size: 0.76rem;
+  font-family: 'Oswald', sans-serif;
   font-weight: 700;
-  letter-spacing: 0.3px;
-  padding: 5px 13px;
-  border-radius: 999px;
-  text-align: center;
+  font-size: 0.74rem;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  padding: 4px 11px;
+  border-radius: 6px;
   white-space: nowrap;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
 }
 
-/* Corpo do card (apenas nome, @instagram e curso) */
 .card-body {
-  padding: 20px;
+  padding: 46px 20px 20px;
   display: flex;
   flex-direction: column;
   flex-grow: 1;
@@ -518,7 +443,7 @@ body {
   font-size: 0.82rem;
   font-weight: 500;
   color: var(--text-muted);
-  margin-bottom: 12px;
+  margin-bottom: 10px;
 }
 
 .atletica-courses {
@@ -528,15 +453,11 @@ body {
   line-height: 1.45;
 }
 
-/* Rodapé com "Entrar em contato" à esquerda e ícone do Instagram à direita */
 .card-footer {
-  border-top: 1px solid var(--border-light);
-  min-height: 52px;
-  padding: 10px 20px;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 10px;
+  border-top: 1px solid var(--border-light);
+  min-height: 52px;
   background-color: var(--white);
   transition: background-color 0.2s ease;
 }
@@ -545,22 +466,39 @@ body {
   background-color: #FAFBF9;
 }
 
+.ig-cta-slot {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 12px;
+}
+
 .contact-text {
-  font-size: 0.88rem;
-  font-weight: 700;
-  color: var(--green-dark);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.ig-slot {
+  width: 56px;
+  height: 52px;
+  border-left: 1px solid var(--border-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
 }
 
 .ig-badge-icon {
-  width: 28px;
-  height: 28px;
+  width: 30px;
+  height: 30px;
   border-radius: 8px;
   background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
   display: inline-flex;
   align-items: center;
   justify-content: center;
   color: var(--white);
-  flex-shrink: 0;
   box-shadow: 0 2px 6px rgba(214, 36, 159, 0.24);
   transition: transform 0.18s ease;
 }
@@ -615,10 +553,12 @@ body {
   color: var(--white);
   border: none;
   padding: 12px 24px;
-  border-radius: 999px;
-  font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 0.9rem;
+  border-radius: 6px;
+  font-family: 'Oswald', sans-serif;
   font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
   cursor: pointer;
   transition: background-color 0.2s ease;
 }
@@ -648,7 +588,8 @@ body {
 
 .cta-banner-title {
   font-size: clamp(2rem, 3.8vw, 2.85rem);
-  margin-bottom: 10px;
+  line-height: 1.22;
+  margin-bottom: 12px;
 }
 
 .cta-banner-title span {
@@ -663,12 +604,15 @@ body {
 .btn-cta-yellow {
   background-color: var(--accent-yellow);
   color: var(--green-dark);
+  text-decoration: none;
+  display: inline-block;
   border: none;
-  border-radius: 10px;
+  border-radius: 8px;
   padding: 16px 32px;
-  font-family: 'Anton', sans-serif;
+  font-family: 'Oswald', sans-serif;
+  font-weight: 700;
   font-size: 1.05rem;
-  letter-spacing: 0.8px;
+  letter-spacing: 0.6px;
   text-transform: uppercase;
   cursor: pointer;
   white-space: nowrap;
@@ -682,214 +626,10 @@ body {
   transform: translateY(-2px);
 }
 
-/* ================= MODAL DE CADASTRO DE ATLÉTICA ================= */
-.modal-backdrop {
-  position: fixed;
-  inset: 0;
-  background-color: rgba(15, 23, 42, 0.65);
-  backdrop-filter: blur(4px);
-  display: none;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-  z-index: 2000;
-}
-
-.modal-backdrop.open {
-  display: flex;
-}
-
-.modal-card {
-  background-color: var(--white);
-  border-radius: 20px;
-  width: 100%;
-  max-width: 520px;
-  overflow: hidden;
-  box-shadow: 0 24px 56px rgba(0, 0, 0, 0.28);
-  animation: modalSlideIn 0.22s ease;
-}
-
-@keyframes modalSlideIn {
-  from {
-    opacity: 0;
-    transform: translateY(14px) scale(0.98);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
-}
-
-.modal-header {
-  background-color: var(--green-dark);
-  color: var(--white);
-  padding: 22px 24px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-}
-
-.modal-header h2 {
-  font-family: 'Anton', sans-serif;
-  font-size: 1.55rem;
-  letter-spacing: 0.6px;
-  text-transform: uppercase;
-}
-
-.modal-header h2 span {
-  color: var(--accent-yellow);
-}
-
-.btn-close-modal {
-  background: rgba(255, 255, 255, 0.14);
-  border: none;
-  color: var(--white);
-  width: 34px;
-  height: 34px;
-  border-radius: 999px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  transition: background-color 0.2s ease;
-}
-
-.btn-close-modal:hover {
-  background: rgba(255, 255, 255, 0.25);
-}
-
-.modal-body {
-  padding: 24px;
-}
-
-.form-group {
-  margin-bottom: 16px;
-}
-
-.form-group label {
-  display: block;
-  font-size: 0.85rem;
-  font-weight: 700;
-  color: var(--green-dark);
-  margin-bottom: 6px;
-}
-
-.form-control {
-  width: 100%;
-  padding: 11px 14px;
-  border: 1px solid #D4D4D8;
-  border-radius: 10px;
-  font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 0.94rem;
-  color: var(--text-main);
-  background-color: #FAFAFA;
-  transition: border-color 0.2s ease, background-color 0.2s ease;
-}
-
-.form-control:focus {
-  outline: none;
-  border-color: var(--green-dark);
-  background-color: var(--white);
-}
-
-.form-row {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 14px;
-}
-
-.modal-footer {
-  padding: 16px 24px 22px;
-  display: flex;
-  justify-content: flex-end;
-  gap: 12px;
-  border-top: 1px solid var(--border-light);
-}
-
-.btn-cancel-modal {
-  background-color: var(--gray-pill);
-  color: var(--text-main);
-  border: none;
-  border-radius: 10px;
-  padding: 12px 20px;
-  font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 0.9rem;
-  font-weight: 600;
-  cursor: pointer;
-  transition: background-color 0.2s ease;
-}
-
-.btn-cancel-modal:hover {
-  background-color: #DCDFE5;
-}
-
-.btn-submit-modal {
-  background-color: var(--green-dark);
-  color: var(--white);
-  border: none;
-  border-radius: 10px;
-  padding: 12px 24px;
-  font-family: 'Anton', sans-serif;
-  font-size: 0.95rem;
-  letter-spacing: 0.8px;
-  text-transform: uppercase;
-  cursor: pointer;
-  transition: background-color 0.2s ease;
-}
-
-.btn-submit-modal:hover {
-  background-color: var(--green-mid);
-}
-
-/* ================= NOTIFICAÇÃO TOAST ================= */
-.toast-notification {
-  position: fixed;
-  bottom: 24px;
-  right: 24px;
-  background-color: var(--green-dark);
-  color: var(--white);
-  border-left: 4px solid var(--accent-yellow);
-  padding: 14px 20px;
-  border-radius: 12px;
-  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.25);
-  font-size: 0.92rem;
-  font-weight: 600;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  z-index: 3000;
-  opacity: 0;
-  transform: translateY(16px);
-  pointer-events: none;
-  transition: opacity 0.25s ease, transform 0.25s ease;
-}
-
-.toast-notification.show {
-  opacity: 1;
-  transform: translateY(0);
-}
-
 /* ================= RESPONSIVIDADE ================= */
 @media (max-width: 960px) {
   .atleticas-grid {
     grid-template-columns: repeat(2, 1fr);
-  }
-
-  .quick-filters {
-    overflow-x: auto;
-    justify-content: flex-start;
-    padding-bottom: 6px;
-    -webkit-overflow-scrolling: touch;
-  }
-
-  .quick-filters::-webkit-scrollbar {
-    height: 4px;
-  }
-
-  .quick-filters::-webkit-scrollbar-thumb {
-    background: rgba(255, 255, 255, 0.25);
-    border-radius: 999px;
   }
 }
 
@@ -914,7 +654,7 @@ body {
   }
 
   .search-box {
-    border-radius: 16px;
+    border-radius: 12px;
     flex-direction: column;
     align-items: stretch;
     padding: 10px;
@@ -922,15 +662,11 @@ body {
 
   .btn-search {
     width: 100%;
-    border-radius: 10px;
+    border-radius: 8px;
     padding: 13px 20px;
   }
 
   .atleticas-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .form-row {
     grid-template-columns: 1fr;
   }
 

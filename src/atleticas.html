@@ -6,7 +6,7 @@
   <title>Mural de Atléticas | BelôSport</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="atleticas.css">
 </head>
 <body>
@@ -14,7 +14,9 @@
   <!-- NAVBAR FIXA -->
   <nav class="navbar">
     <div class="nav-container">
-      <a href="index.html" class="nav-logo">BELÔ<span>SPORT</span></a>
+      <a href="index.html" class="nav-logo">
+        <img src="../docs/images/LogoBelo.png" alt="Portal BelôSport" class="logo-navbar">
+      </a>
 
       <ul class="nav-links">
         <li><a href="index.html">Início</a></li>
@@ -26,7 +28,7 @@
       </ul>
 
       <div class="nav-actions">
-        <button type="button" class="btn-cadastrar" id="btn-nav-cadastrar">Cadastre Equipe</button>
+        <a href="cadastre-equipe.html" class="btn-cadastrar">Cadastre Equipe</a>
         <button type="button" class="nav-toggle" id="btn-mobile-menu" aria-label="Abrir menu">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
             <line x1="3" y1="6" x2="21" y2="6"></line>
@@ -70,7 +72,7 @@
             type="text"
             id="input-busca-atletica"
             class="search-input"
-            placeholder="Buscar por faculdade, atlética ou curso (ex: PUC Minas, UFMG, Direito...)"
+            placeholder="Buscar por faculdade, atlética ou curso"
             autocomplete="off"
           >
           <button type="button" class="btn-clear-input" id="btn-limpar-input" aria-label="Limpar busca">
@@ -81,19 +83,6 @@
           </button>
           <button type="submit" class="btn-search">BUSCAR</button>
         </form>
-
-        <!-- Filtros Rápidos por Instituição em Uma Única Linha Horizontal -->
-        <div class="quick-filters" id="filtros-faculdades">
-          <span class="quick-filters-label">Instituições:</span>
-          <button type="button" class="pill-faculdade active" data-faculdade="todas">Todas</button>
-          <button type="button" class="pill-faculdade" data-faculdade="PUC Minas">PUC Minas</button>
-          <button type="button" class="pill-faculdade" data-faculdade="UFMG">UFMG</button>
-          <button type="button" class="pill-faculdade" data-faculdade="UniBH">UniBH</button>
-          <button type="button" class="pill-faculdade" data-faculdade="FAMINAS-BH">FAMINAS-BH</button>
-          <button type="button" class="pill-faculdade" data-faculdade="Ciências Médicas">Ciências Médicas</button>
-          <button type="button" class="pill-faculdade" data-faculdade="IBMEC">IBMEC</button>
-          <button type="button" class="pill-faculdade" data-faculdade="Dom Helder">Dom Helder</button>
-        </div>
       </div>
     </div>
   </header>
@@ -101,19 +90,16 @@
   <!-- LISTAGEM DE RESULTADOS -->
   <main class="results-section">
     <div class="container">
-      <div class="results-bar">
-        <span class="results-count" id="contador-resultados">45 atléticas encontradas</span>
-
-        <div class="active-filter-info">
-          <span class="filter-label-text" id="texto-filtro-ativo">Exibindo todas as agremiações cadastradas</span>
-          <button type="button" class="btn-reset-filter" id="btn-resetar-tudo">
-            <span>Limpar filtro</span>
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
-              <line x1="18" y1="6" x2="6" y2="18"></line>
-              <line x1="6" y1="6" x2="18" y2="18"></line>
-            </svg>
-          </button>
-        </div>
+      <!-- Filtros por Instituição em Caixa Alta na Área Creme -->
+      <div class="filters-bar" id="filtros-faculdades">
+        <button type="button" class="pill-faculdade active" data-faculdade="todas">TODAS</button>
+        <button type="button" class="pill-faculdade" data-faculdade="PUC">PUC</button>
+        <button type="button" class="pill-faculdade" data-faculdade="UFMG">UFMG</button>
+        <button type="button" class="pill-faculdade" data-faculdade="UNIBH">UNIBH</button>
+        <button type="button" class="pill-faculdade" data-faculdade="FAMINAS">FAMINAS</button>
+        <button type="button" class="pill-faculdade" data-faculdade="CIÊNCIAS MÉDICAS">CIÊNCIAS MÉDICAS</button>
+        <button type="button" class="pill-faculdade" data-faculdade="IBMEC">IBMEC</button>
+        <button type="button" class="pill-faculdade" data-faculdade="DOM HELDER">DOM HELDER</button>
       </div>
 
       <!-- Grid de 3 Colunas -->
@@ -143,72 +129,11 @@
           Cadastre a agremiação da sua faculdade gratuitamente para divulgar seletivas, treinos e contatos aos estudantes de BH.
         </p>
       </div>
-      <button type="button" class="btn-cta-yellow" id="btn-banner-cadastrar">CADASTRAR ATLÉTICA</button>
+      <a href="cadastre-equipe.html?tipo=atletica" class="btn-cta-yellow">CADASTRAR ATLÉTICA</a>
     </div>
   </section>
 
-  <!-- MODAL DE CADASTRO DE NOVA ATLÉTICA -->
-  <div class="modal-backdrop" id="modal-cadastro" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
-    <div class="modal-card">
-      <div class="modal-header">
-        <h2 id="modal-titulo">CADASTRAR <span>ATLÉTICA</span></h2>
-        <button type="button" class="btn-close-modal" id="btn-fechar-modal" aria-label="Fechar janela">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
-            <line x1="18" y1="6" x2="6" y2="18"></line>
-            <line x1="6" y1="6" x2="18" y2="18"></line>
-          </svg>
-        </button>
-      </div>
-
-      <form id="form-nova-atletica">
-        <div class="modal-body">
-          <div class="form-row">
-            <div class="form-group">
-              <label for="nova-nome">Nome da Atlética *</label>
-              <input type="text" id="nova-nome" class="form-control" placeholder="Ex: Atlética Titãs" required>
-            </div>
-            <div class="form-group">
-              <label for="nova-faculdade">Instituição de Ensino *</label>
-              <select id="nova-faculdade" class="form-control" required>
-                <option value="PUC Minas">PUC Minas</option>
-                <option value="UFMG">UFMG</option>
-                <option value="UniBH">UniBH</option>
-                <option value="FAMINAS-BH">FAMINAS-BH</option>
-                <option value="Ciências Médicas">Ciências Médicas</option>
-                <option value="IBMEC">IBMEC</option>
-                <option value="Dom Helder">Dom Helder</option>
-              </select>
-            </div>
-          </div>
-
-          <div class="form-row">
-            <div class="form-group">
-              <label for="nova-cursos">Cursos Representados *</label>
-              <input type="text" id="nova-cursos" class="form-control" placeholder="Ex: Engenharia Civil e Produção" required>
-            </div>
-            <div class="form-group">
-              <label for="nova-instagram">Instagram Oficial *</label>
-              <input type="text" id="nova-instagram" class="form-control" placeholder="Ex: @atleticatitas" required>
-            </div>
-          </div>
-        </div>
-
-        <div class="modal-footer">
-          <button type="button" class="btn-cancel-modal" id="btn-cancelar-modal">Cancelar</button>
-          <button type="submit" class="btn-submit-modal">Adicionar ao Mural</button>
-        </div>
-      </form>
-    </div>
-  </div>
-
-  <!-- NOTIFICAÇÃO TOAST -->
-  <div class="toast-notification" id="toast-msg" role="status">
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F4C430" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-      <polyline points="20 6 9 17 4 12"></polyline>
-    </svg>
-    <span id="toast-texto">Atlética cadastrada com sucesso!</span>
-  </div>
-
   <script src="atleticas.js"></script>
+  <script src="auth.js"></script>
 </body>
 </html>

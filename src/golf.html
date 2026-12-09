@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Golf | BelôSport</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <link rel="stylesheet" href="modalidade.css">
 </head>
@@ -14,15 +15,15 @@
   <nav class="navbar">
     <div class="nav-container">
       <a href="index.html" class="nav-logo">
-        <img src="img/logo.png" alt="Logo BelôSport">
+        <img src="../docs/images/LogoBelo.png" alt="Portal BelôSport">
       </a>
       <ul class="nav-links">
         <li><a href="index.html">Início</a></li>
         <li><a href="index.html#esportes" class="active">Esportes</a></li>
         <li><a href="eventos.html">Eventos</a></li>
         <li><a href="mapa.html">Mapa</a></li>
+        <li><a href="atleticas.html">Atléticas</a></li>
         <li><a href="sobre.html">Sobre</a></li>
-        <li><a href="informacoes.html">Informações</a></li>
       </ul>
       <a href="cadastre-equipe.html" class="btn-cadastrar">Cadastre Equipe</a>
     </div>
@@ -38,7 +39,7 @@
         <h1 class="display-title hero-title">Golf</h1>
         <p class="hero-subtitle">Precisão, estratégia e contato com áreas verdes na Região Metropolitana de Belo Horizonte.</p>
       </div>
-      <img src="../docs/images/GolfCapa.jpg" alt="Prática de Golfe" class="hero-image">
+      <img src="../docs/images/Golf2.webp" alt="Prática de Golfe" class="hero-image">
     </div>
   </header>
 
@@ -61,7 +62,7 @@
       <div class="video-box">
         <h2 class="display-title section-heading">Conheça a Modalidade</h2>
         <div class="video-wrapper">
-          <iframe src="https://www.youtube.com/embed/99n7_7P1xL8" title="Vídeo Golf" allowfullscreen></iframe>
+          <iframe src="https://www.youtube.com/embed/V3mj9XsYxCw" title="Vídeo Golf" allowfullscreen></iframe>
         </div>
       </div>
     </div>
@@ -76,7 +77,7 @@
 
       <div class="teams-grid teams-grid--one">
         <a href="https://www.instagram.com/morrodochapeugolfeclube/" target="_blank" rel="noopener" class="team-card">
-          <img src="../docs/images/MorroDoChapeu.jpg" onerror="this.src='../docs/images/GolfCapa.jpg'" alt="Morro do Chapéu Golfe Clube" class="team-photo">
+          <img src="../docs/images/MorroDoChapéu.jpg" onerror="this.src='../docs/images/GolfCapa.jpg'" alt="Morro do Chapéu Golfe Clube" class="team-photo">
           <div class="team-body">
             <h3 class="team-name">Morro do Chapéu Golfe Clube</h3>
             <p class="team-meta">Nova Lima • @morrodochapeugolfeclube</p>
@@ -118,5 +119,6 @@
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="mapa.js"></script>
+  <script src="auth.js"></script>
 </body>
 </html>

@@ -40,16 +40,18 @@ body {
 /* ================= NAVBAR ================= */
 .navbar {
   background-color: var(--bg-cream);
-  border-bottom: 1px solid rgba(19, 56, 32, 0.08);
+  border-bottom: 1px solid rgba(19, 56, 32, 0.1);
   position: sticky;
   top: 0;
   z-index: 1000;
+  padding: 10px 0;
 }
 
 .nav-container {
-  max-width: 1240px;
+  max-width: 1320px;
   margin: 0 auto;
-  padding: 16px 24px;
+  padding: 0 24px;
+  min-height: 100px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -57,7 +59,8 @@ body {
 }
 
 .nav-logo img {
-  height: 38px;
+  height: 100px;
+  width: auto;
   display: block;
 }
 
@@ -69,9 +72,10 @@ body {
 }
 
 .nav-links a {
-  font-family: 'Anton', sans-serif;
+  font-family: 'Oswald', sans-serif;
+  font-weight: 700;
   font-size: 0.95rem;
-  letter-spacing: 0.6px;
+  letter-spacing: 0.5px;
   text-transform: uppercase;
   text-decoration: none;
   color: var(--text-main);
@@ -89,12 +93,13 @@ body {
 .btn-cadastrar {
   background-color: var(--green-dark);
   color: var(--white);
-  font-family: 'Anton', sans-serif;
+  font-family: 'Oswald', sans-serif;
+  font-weight: 700;
   font-size: 0.9rem;
-  letter-spacing: 0.8px;
+  letter-spacing: 0.6px;
   text-transform: uppercase;
   text-decoration: none;
-  padding: 12px 24px;
+  padding: 10px 22px;
   border-radius: 6px;
   transition: background-color 0.2s ease;
 }
@@ -340,9 +345,45 @@ body {
   justify-content: center;
 }
 
+/* Grid para 4 cards em uma única linha (Yoga e Clubes de Corrida) */
 .teams-grid--four {
-  grid-template-columns: repeat(2, minmax(280px, 460px));
-  justify-content: center;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.teams-grid--four .team-photo {
+  height: 175px;
+}
+
+.teams-grid--four .team-body {
+  padding: 16px 14px 14px;
+}
+
+.teams-grid--four .team-name {
+  font-size: 1.05rem;
+}
+
+.teams-grid--four .team-meta {
+  font-size: 0.82rem;
+}
+
+.teams-grid--four .team-address {
+  font-size: 0.76rem;
+}
+
+.teams-grid--four .ig-cta-label {
+  font-size: 0.78rem;
+}
+
+.teams-grid--four .ig-slot {
+  width: 48px;
+}
+
+
+.cream-divider {
+  background-color: var(--bg-cream);
+  height: 100px;
+  width: 100%;
 }
 
 .team-card {

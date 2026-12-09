@@ -1,5 +1,5 @@
 body {
-    background-color: #fbfaf5; 
+    background-color: #F8F7F2; 
     font-family: 'Open Sans', sans-serif;
     overflow-x: hidden;
 }
@@ -8,6 +8,7 @@ body {
     font-family: 'Oswald', sans-serif;
     font-weight: 700;
     font-size: 3.2rem;
+    line-height: 1.15;
     color: #212529;
 }
 
@@ -27,7 +28,7 @@ body {
 
 .texto-icone {
     font-family: 'Oswald', sans-serif;
-    font-size: 0.75rem;
+    font-size: 0.78rem;
     letter-spacing: 0.5px;
     color: #212529;
 }
@@ -37,66 +38,113 @@ body {
     font-weight: 700;
 }
 
-/* ================= NAVBAR FIXA COM LINHA INFERIOR ================= */
+/* ================= NAVBAR IDÊNTICA EM TODO O PROJETO ================= */
 .navbar {
-    background-color: #fbfaf5;
-    border-bottom: 1px solid rgba(19, 56, 32, 0.08);
+    background-color: #F8F7F2;
+    border-bottom: 1px solid rgba(19, 56, 32, 0.1);
     position: sticky;
     top: 0;
     z-index: 1000;
+    padding: 10px 0 !important;
+}
+
+.nav-container-padrao {
+    max-width: 1320px !important;
+    padding-left: 24px !important;
+    padding-right: 24px !important;
+    min-height: 100px;
+}
+
+.navbar-brand {
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.logo-navbar {
+    height: 100px;
+    width: auto;
+    display: block;
+}
+
+.navbar-nav {
+    gap: 28px !important;
 }
 
 .nav-destaque {
     font-family: 'Oswald', sans-serif;
-    font-size: 1rem;
-    color: #000 !important;
-    padding-bottom: 2px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: #18181B !important;
+    padding: 0 0 4px 0 !important;
+    border-bottom: 2px solid transparent;
+    transition: color 0.2s ease, border-color 0.2s ease;
 }
 
+.nav-destaque:hover,
 .nav-destaque.ativo {
-    border-bottom: 3px solid #1a3c20;
+    color: #133820 !important;
+    border-bottom: 2px solid #133820;
 }
 
-.btn-verde-primario {
-    background-color: #1a3c20;
-    border-color: #1a3c20;
-    border-radius: 4px;
-    font-family: 'Open Sans', sans-serif;
-    font-weight: 600;
+.btn-cadastrar-padrao {
+    background-color: #133820;
+    color: #FFFFFF !important;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: 0.9rem;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: 6px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s ease;
 }
 
-.btn-verde-primario:hover {
-    background-color: #112915;
-    border-color: #112915;
+.btn-cadastrar-padrao:hover {
+    background-color: #1D4E2E;
 }
 
-.btn-outline-verde {
+.busca-esportes-wrap {
+    max-width: 240px;
+    border: 1px solid #CED4DA;
+    border-radius: 999px;
+    padding: 2px 12px;
     background-color: transparent;
-    border: 1px solid #1a3c20;
-    color: #1a3c20;
-    border-radius: 4px;
-    font-family: 'Open Sans', sans-serif;
-    font-weight: 600;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
 }
 
-.btn-outline-verde:hover {
-    background-color: #eef3ef;
-    color: #1a3c20;
+.busca-esportes-wrap:focus-within {
+    border-color: #133820;
+    background-color: #FFFFFF;
 }
 
 .btn-filtro {
-    background-color: #e9ecef;
+    background-color: #E9ECEF;
     color: #495057;
     font-family: 'Oswald', sans-serif;
-    font-weight: 600;
+    font-weight: 700;
+    font-size: 0.9rem;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
     border: none;
     border-radius: 4px;
-    padding: 8px 20px;
+    padding: 8px 18px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-filtro:hover {
+    background-color: #DDE2E6;
+    color: #133820;
 }
 
 .btn-filtro.ativo {
-    background-color: #1a3c20;
-    color: #fff;
+    background-color: #133820;
+    color: #FFFFFF;
 }
 
 .area-polaroids {
@@ -217,7 +265,7 @@ body {
     transform: translateY(-2px);
 }
 
-/* ================= BOTÕES E ÍCONES DO INÍCIO ================= */
+/* ================= BOTÕES E DIFERENCIAIS DO INÍCIO ================= */
 .btn-hero-primario {
     background-color: #133820;
     color: #ffffff;

@@ -3,9 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Yoga | BelôSport</title>
+  <title> Yoga | BelôSport</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <link rel="stylesheet" href="modalidade.css">
 </head>
@@ -14,15 +15,15 @@
   <nav class="navbar">
     <div class="nav-container">
       <a href="index.html" class="nav-logo">
-        <img src="img/logo.png" alt="Logo BelôSport">
+        <img src="../docs/images/LogoBelo.png" alt="Portal BelôSport">
       </a>
       <ul class="nav-links">
         <li><a href="index.html">Início</a></li>
         <li><a href="index.html#esportes" class="active">Esportes</a></li>
         <li><a href="eventos.html">Eventos</a></li>
         <li><a href="mapa.html">Mapa</a></li>
+        <li><a href="atleticas.html">Atléticas</a></li>
         <li><a href="sobre.html">Sobre</a></li>
-        <li><a href="informacoes.html">Informações</a></li>
       </ul>
       <a href="cadastre-equipe.html" class="btn-cadastrar">Cadastre Equipe</a>
     </div>
@@ -38,7 +39,7 @@
         <h1 class="display-title hero-title">Yoga</h1>
         <p class="hero-subtitle">Presença, respiração e equilíbrio para desacelerar a mente e cuidar do corpo em Belo Horizonte.</p>
       </div>
-      <img src="../docs/images/YogaCapa.jpg" alt="Prática de Yoga" class="hero-image">
+      <img src="../docs/images/yoga2.jpg" alt="Prática de Yoga" class="hero-image">
     </div>
   </header>
 
@@ -56,40 +57,39 @@
     </div>
   </section>
 
-  <!-- Bloco Editorial substituindo o vídeo -->
+  
+  <!-- Bloco Editorial com fundo gradiente suave -->
   <section class="editorial-section">
     <div class="container">
-      <div class="editorial-box">
-        <div class="editorial-header">
-          <h2 class="display-title section-heading">Seu cansaço tem explicação</h2>
-          <p>Quando a rotina vive em estado de alerta, o corpo acumula tensão e a mente não desacelera.</p>
+      <div class="editorial-header">
+        <h2 class="editorial-title">SEU CANSAÇO TEM EXPLICAÇÃO</h2>
+        <p>Quando o sistema nervoso vive em alerta, o corpo não descansa, não desacelera e a mente vive ansiosa.</p>
+      </div>
+
+      <div class="editorial-grid">
+        <div class="editorial-item">
+          <h3>A PACIÊNCIA QUE ACABA CEDO.</h3>
+          <p>Um corpo sem folga responde no impulso, não na pausa. A prática ativa o modo descanso do organismo, e a diferença aparece em momentos pequenos: a terceira pergunta igual que você responde sem estourar.</p>
         </div>
 
-        <div class="editorial-grid">
-          <div class="editorial-item">
-            <h3>A paciência que acaba cedo</h3>
-            <p>Um corpo sem folga responde no impulso, não na pausa. A prática ativa o modo descanso do organismo e traz mais equilíbrio para o dia a dia.</p>
-          </div>
-
-          <div class="editorial-item">
-            <h3>A cabeça que gira à noite</h3>
-            <p>Desligar a mente antes de desligar o corpo nem sempre funciona. A respiração guiada faz o caminho inverso e avisa ao organismo que ele pode desacelerar.</p>
-          </div>
-
-          <div class="editorial-item">
-            <h3>O cansaço que o fim de semana não cura</h3>
-            <p>Descansar não é o mesmo que sair do estado de alerta. A constância das aulas ensina o corpo a soltar tensões de forma consciente.</p>
-          </div>
-
-          <div class="editorial-item">
-            <h3>Os ombros que vivem tensos</h3>
-            <p>Com movimentos acessíveis e respiração profunda, a postura se reorganiza e o peso acumulado na rotina diminui aula após aula.</p>
-          </div>
+        <div class="editorial-item">
+          <h3>A CABEÇA QUE GIRA À NOITE.</h3>
+          <p>Você já tentou desligar a mente antes de desligar o corpo. A respiração lenta faz o caminho inverso: avisa o organismo de que pode desacelerar.</p>
         </div>
 
-        <div class="editorial-quote-banner">
-          <strong>Você vem para o yoga.</strong> <em>E sai com as emoções mais leves, o corpo mais vivo e a mente mais limpa.</em>
+        <div class="editorial-item">
+          <h3>O CANSAÇO QUE O FIM DE SEMANA NÃO CURA.</h3>
+          <p>Descansar não é o mesmo que sair do estado de alerta. O sofá não faz isso. A prática faz, de propósito, aula após aula.</p>
         </div>
+
+        <div class="editorial-item">
+          <h3>OS OMBROS QUE VIVEM TENSOS.</h3>
+          <p>Na aula, a respiração desacelera e os ombros descem sozinhos.</p>
+        </div>
+      </div>
+
+      <div class="editorial-quote-banner">
+        <strong>Você vem para o yoga</strong> <em> e sai com as emoções<br>mais leves, o corpo mais vivo e a mente mais limpa.</em>
       </div>
     </div>
   </section>
@@ -103,7 +103,7 @@
 
       <div class="teams-grid teams-grid--four">
         <a href="https://www.instagram.com/cjardin_/" target="_blank" rel="noopener" class="team-card">
-          <img src="../docs/images/Cjardin.jpg" onerror="this.src='../docs/images/Yoga.jpg'" alt="CJARDIN Yoga e Bem Estar" class="team-photo">
+          <img src="../docs/images/Yoga3.png" onerror="this.src='../docs/images/Yoga.jpg'" alt="CJARDIN Yoga e Bem Estar" class="team-photo">
           <div class="team-body">
             <h3 class="team-name">CJARDIN | Yoga e Bem Estar</h3>
             <p class="team-meta">Santa Amélia • @cjardin_</p>
@@ -122,7 +122,7 @@
         </a>
 
         <a href="https://www.instagram.com/flowyogabr/" target="_blank" rel="noopener" class="team-card">
-          <img src="../docs/images/FlowYoga.jpg" onerror="this.src='../docs/images/YogaCapa.jpg'" alt="Flow Yoga e Movimento" class="team-photo">
+          <img src="../docs/images/YogaFlow.jpg" onerror="this.src='../docs/images/YogaCapa.jpg'" alt="Flow Yoga e Movimento" class="team-photo">
           <div class="team-body">
             <h3 class="team-name">Flow - Yoga e Movimento</h3>
             <p class="team-meta">Vila da Serra • @flowyogabr</p>
@@ -141,7 +141,7 @@
         </a>
 
         <a href="https://www.instagram.com/yogabhstudio/" target="_blank" rel="noopener" class="team-card">
-          <img src="../docs/images/YogaBHStudio.jpg" onerror="this.src='../docs/images/Yoga.jpg'" alt="Yoga BH Studio" class="team-photo">
+          <img src="../docs/images/YogaBhStudio.jpg" onerror="this.src='../docs/images/Yoga.jpg'" alt="Yoga BH Studio" class="team-photo">
           <div class="team-body">
             <h3 class="team-name">Yoga BH Studio</h3>
             <p class="team-meta">Prado • @yogabhstudio</p>
@@ -160,7 +160,7 @@
         </a>
 
         <a href="https://www.instagram.com/casa_sagarana/" target="_blank" rel="noopener" class="team-card">
-          <img src="../docs/images/CasaSagarana.jpg" onerror="this.src='../docs/images/YogaCapa.jpg'" alt="Casa Sagarana" class="team-photo">
+          <img src="../docs/images/CasaSagarana.webp" onerror="this.src='../docs/images/YogaCapa.jpg'" alt="Casa Sagarana" class="team-photo">
           <div class="team-body">
             <h3 class="team-name">Casa Sagarana</h3>
             <p class="team-meta">São Pedro • @casa_sagarana</p>
