@@ -26,22 +26,29 @@ Permite visualizar as modalidades disponíveis, aplicar buscas/filtros por categ
 ![Tela do catálogo de esportes](esportes3.png)
 
 
-#### Mural de Eventos e Favoritos (*Meus Eventos*)
-Exibe os eventos esportivos gratuitos e pagos com informações de data, local e horário, permitindo também guardar eventos de interesse.
+#### Mural de Eventos 
+Exibe os eventos esportivos gratuitos e pagos com informações do esporte.
 
-![Tela de eventos](images/tela-eventos.png)
+<img width="2539" height="963" alt="image" src="https://github.com/user-attachments/assets/ee9cea3c-39db-425b-ae4c-5b418da989ce" />
 
-#### Mapa Interativo de Locais e Locomoção
+
+#### Mapa Interativo de Locais 
 Apresenta pontos de prática esportiva em Belo Horizonte com marcadores, camadas e informações de localização.
 
-![Tela do mapa interativo](images/tela-mapa.png)
+<img width="2537" height="910" alt="image" src="https://github.com/user-attachments/assets/e4af940f-32c5-48aa-9516-fc5b65686ea1" />
+
 
 #### Cadastro e Interface das Equipes (CRUD)
 Permite cadastrar, listar, editar e remover informações e contactos de equipes amadoras na plataforma.
 
-![Tela de gestão de equipas](images/tela-equipes.png)
+<img width="2537" height="968" alt="image" src="https://github.com/user-attachments/assets/4837877d-0c05-4abe-81f4-9ae913934075" />
+<img width="2063" height="643" alt="image" src="https://github.com/user-attachments/assets/1b6003f3-4521-4796-ad68-8fe5f0ba290f" />
+<img width="2232" height="732" alt="image" src="https://github.com/user-attachments/assets/77fd7d83-c2e3-49b8-9cea-97a63be6c54f" />
+
+
 
 #### Fórum Comunitário (*Chat*) e Contacto (*Fale Conosco / Newsletter*)
 Disponibiliza espaços de interação da comunidade sobre treinos, envio de dúvidas/sugestões e inscrição de e-mail para novidades.
 
-![Tela de contacto e comunidade](images/tela-contato.png)
+<img width="2536" height="963" alt="image" src="https://github.com/user-attachments/assets/0bdc2c92-4fa6-4a3f-858a-d22c8173a2fe" />
+
