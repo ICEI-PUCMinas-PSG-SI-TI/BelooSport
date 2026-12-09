@@ -107,6 +107,94 @@ document.addEventListener('DOMContentLoaded', () => {
       lat: -19.8528040,
       lng: -43.9950000,
       descricao: "Parque Ecológico da Pampulha - Portaria II, Belo Horizonte"
+    },
+
+    // RUGBY
+    {
+      categoria: "rugby",
+      nome: "Belo Horizonte Rugby Clube — CEFET Campus I",
+      esporte: "Rugby",
+      lat: -19.9392000,
+      lng: -43.9995000,
+      descricao: "Av. Amazonas, 5253 - Nova Suíça, Belo Horizonte - MG"
+    },
+    {
+      categoria: "rugby",
+      nome: "Belo Horizonte Rugby Clube — Parque Ecológico da Pampulha",
+      esporte: "Rugby",
+      lat: -19.8528040,
+      lng: -43.9950000,
+      descricao: "Av. Otacílio Negrão de Lima, 7111 - Pampulha, Belo Horizonte - MG"
+    },
+
+    // YOGA
+    {
+      categoria: "yoga",
+      nome: "CJARDIN | Yoga e Bem Estar",
+      esporte: "Yoga",
+      lat: -19.8322000,
+      lng: -43.9725000,
+      descricao: "Av. Guarapari, 319 - Santa Amélia, Belo Horizonte - MG"
+    },
+    {
+      categoria: "yoga",
+      nome: "Flow - Yoga e Movimento",
+      esporte: "Yoga",
+      lat: -19.9788000,
+      lng: -43.9465000,
+      descricao: "Alameda Oscar Niemeyer, 1369A - Vila da Serra, Nova Lima / BH"
+    },
+    {
+      categoria: "yoga",
+      nome: "Yoga BH Studio",
+      esporte: "Yoga",
+      lat: -19.9278000,
+      lng: -43.9632000,
+      descricao: "Rua Turmalina, 242 - Prado, Belo Horizonte - MG"
+    },
+    {
+      categoria: "yoga",
+      nome: "Casa Sagarana",
+      esporte: "Yoga",
+      lat: -19.9442000,
+      lng: -43.9378000,
+      descricao: "Rua Sagarana, 43 - São Pedro, Belo Horizonte - MG"
+    },
+
+    // GOLF
+    {
+      categoria: "golf",
+      nome: "Morro do Chapéu Golfe Clube",
+      esporte: "Golf",
+      lat: -20.0685000,
+      lng: -43.9445000,
+      descricao: "Av. das Azaléias, 265 - Morro do Chapéu, Nova Lima - MG"
+    },
+
+    // TIRO COM ARCO
+    {
+      categoria: "tiro-com-arco",
+      nome: "Instituto Exacto Archery",
+      esporte: "Tiro com Arco",
+      lat: -19.8455000,
+      lng: -43.9612000,
+      descricao: "R. Gumercindo Couto e Silva, 195 - Itapoã, Belo Horizonte - MG"
+    },
+    {
+      categoria: "tiro-com-arco",
+      nome: "AMARA Tiro com Arco",
+      esporte: "Tiro com Arco",
+      lat: -19.8927000,
+      lng: -43.9344000,
+      descricao: "Rua Botucatu, 207 - Nova Floresta, Belo Horizonte - MG"
+    },
+    {
+      categoria: "tiro-com-arco",
+      nome: "Federação Mineira de Arco e Flecha",
+      esporte: "Tiro com Arco",
+      lat: -19.9085000,
+      lng: -43.9648000,
+      descricao: "Rua Francisco de Paula Ferreira - Belo Horizonte - MG"
     }
   ];
 

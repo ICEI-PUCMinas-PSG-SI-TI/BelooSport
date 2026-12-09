@@ -105,16 +105,15 @@ body {
 
 /* Capa da Modalidade */
 .sport-hero {
-    background-color: var(--green-dark);
-    background-image:
+  background-color: var(--green-dark);
+  background-image:
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 340' preserveAspectRatio='xMidYMid slice'%3E%3Ccircle cx='150' cy='430' r='240' fill='none' stroke='rgba(255,255,255,0.11)' stroke-width='1.5'/%3E%3Ccircle cx='1110' cy='60' r='270' fill='none' stroke='rgba(255,255,255,0.11)' stroke-width='1.5'/%3E%3Ccircle cx='1260' cy='20' r='315' fill='none' stroke='rgba(255,255,255,0.11)' stroke-width='1.5'/%3E%3C/svg%3E"),
     linear-gradient(110deg, var(--green-dark) 55%, var(--green-mid) 100%);
-    background-size: cover, cover;
-    background-position: center, center;
-    color: var(--white);
-    padding: 48px 0 56px;
+  background-size: cover, cover;
+  background-position: center, center;
+  color: var(--white);
+  padding: 48px 0 56px;
 }
-
 
 .hero-grid {
   display: grid;
@@ -136,6 +135,11 @@ body {
 
 .breadcrumb a:hover {
   text-decoration: underline;
+}
+
+.breadcrumb-current {
+  color: #F4C430;
+  font-weight: 600;
 }
 
 .sport-tag {
@@ -227,7 +231,79 @@ body {
   border: 0;
 }
 
-/*  Equipes em BH   */
+/* ================= SEÇÃO EDITORIAL (YOGA) ================= */
+.editorial-section {
+  padding: 24px 0 72px;
+}
+
+.editorial-box {
+  background-color: #FFFFFF;
+  border: 1px solid var(--border-light);
+  border-radius: 20px;
+  padding: 52px 44px;
+}
+
+.editorial-header {
+  text-align: center;
+  max-width: 620px;
+  margin: 0 auto 40px;
+}
+
+.editorial-header .section-heading {
+  margin-bottom: 10px;
+}
+
+.editorial-header p {
+  color: var(--text-muted);
+  font-size: 1rem;
+}
+
+.editorial-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px 48px;
+  margin-bottom: 40px;
+}
+
+.editorial-item {
+  border-top: 1px solid #D4D4D8;
+  padding-top: 18px;
+}
+
+.editorial-item h3 {
+  font-family: 'Anton', sans-serif;
+  font-size: 1.05rem;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--green-dark);
+  margin-bottom: 8px;
+}
+
+.editorial-item p {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.editorial-quote-banner {
+  background-color: #DCE8D8;
+  color: var(--green-dark);
+  border-radius: 14px;
+  padding: 26px 32px;
+  text-align: center;
+  font-size: 1.2rem;
+  line-height: 1.5;
+}
+
+.editorial-quote-banner strong {
+  font-weight: 700;
+}
+
+.editorial-quote-banner em {
+  font-style: italic;
+}
+
+/* Equipes em BH */
 .teams-section {
   background-color: var(--green-dark);
   color: var(--white);
@@ -248,22 +324,24 @@ body {
   font-size: 0.95rem;
 }
 
-/* Grid padrão para 3 equipes */
 .teams-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 24px;
 }
 
-
 .teams-grid--two {
   grid-template-columns: repeat(2, minmax(280px, 420px));
   justify-content: center;
 }
 
-
 .teams-grid--one {
   grid-template-columns: minmax(280px, 420px);
+  justify-content: center;
+}
+
+.teams-grid--four {
+  grid-template-columns: repeat(2, minmax(280px, 460px));
   justify-content: center;
 }
 
@@ -389,7 +467,7 @@ body {
   box-shadow: 0 2px 6px rgba(214, 36, 159, 0.25);
 }
 
-/* Mapa  */
+/* Mapa */
 .map-section {
   padding: 72px 0 80px;
 }
@@ -408,21 +486,83 @@ body {
   z-index: 1;
 }
 
+/* ================= BANNER CTA FINAL ================= */
+.cta-banner {
+  background-color: var(--green-dark);
+  background-image: linear-gradient(110deg, var(--green-dark) 60%, var(--green-mid) 100%);
+  color: var(--white);
+  padding: 56px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
 
+.cta-banner-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.cta-banner-text {
+  max-width: 680px;
+}
+
+.cta-banner-title {
+  font-size: clamp(1.85rem, 3.6vw, 2.75rem);
+  margin-bottom: 10px;
+}
+
+.cta-banner-title span {
+  color: #F4C430;
+}
+
+.cta-banner-subtitle {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.btn-cta-yellow {
+  background-color: #F4C430;
+  color: var(--green-dark);
+  text-decoration: none;
+  border-radius: 10px;
+  padding: 16px 32px;
+  font-family: 'Anton', sans-serif;
+  font-size: 1.05rem;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  flex-shrink: 0;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-cta-yellow:hover {
+  background-color: #E5B522;
+  transform: translateY(-2px);
+}
+
+/* ================= RESPONSIVIDADE ================= */
 @media (max-width: 900px) {
   .nav-links {
     display: none;
   }
 
   .hero-grid,
-  .about-grid {
+  .about-grid,
+  .editorial-grid {
     grid-template-columns: 1fr;
     gap: 24px;
   }
 
   .teams-grid,
   .teams-grid--two,
-  .teams-grid--one {
+  .teams-grid--one,
+  .teams-grid--four {
     grid-template-columns: 1fr;
+  }
+
+  .cta-banner-inner {
+    flex-direction: column;
+    text-align: center;
   }
 }
