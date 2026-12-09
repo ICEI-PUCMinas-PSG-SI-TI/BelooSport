@@ -56,7 +56,7 @@ Apresenta pontos de prática esportiva em Belo Horizonte com marcadores, camadas
 ![Tela do mapa interativo](images/tela-mapa.png)
 
 #### Cadastro e Interface das Equipes (CRUD)
-Permite cadastrar, listar, editar e remover informações e contactos de equipas amadoras na plataforma.
+Permite cadastrar, listar, editar e remover informações e contactos de equipes amadoras na plataforma.
 
 ![Tela de gestão de equipas](images/tela-equipes.png)
 
