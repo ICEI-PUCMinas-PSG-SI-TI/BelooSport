@@ -17,20 +17,6 @@ A interface do **Portal BelôSport** foi elaborada para centralizar a descoberta
 * **Requisitos funcionais:** cada tela reflete diretamente as funcionalidades planejadas pela equipe, como navegação a partir da *Home*, filtragem e detalhes de esportes, listagem de eventos e favoritos, visualização no mapa, gestão de equipes via CRUD, interação no *chat* e envio de mensagens/newsletter.
 * **Requisitos não funcionais:** a interface prioriza clareza visual, hierarquia de informações e adaptação a diferentes tamanhos de tela (*layout* responsivo), facilitando a leitura tanto no computador quanto no celular.
 * **Histórias de usuários:** a organização visual busca reduzir os impasses identificados nas personas — como a dispersão de informações, a falta de clareza sobre locais, rotas e condições de participação para iniciantes, e a dificuldade de equipes divulgarem treinos e contatos de forma centralizada.
-* 
-## User Flow
-
-![Exemplo de UserFlow](images/userflow.jpg)
-
-> Fluxo de usuário (User Flow) é uma técnica que permite ao desenvolvedor
-> mapear todo fluxo de telas do site ou app. Essa técnica funciona
-> para alinhar os caminhos e as possíveis ações que o usuário pode
-> fazer junto com os membros de sua equipe.
->
-> **Links Úteis**:
-> - [User Flow: O Quê É e Como Fazer?](https://medium.com/7bits/fluxo-de-usu%C3%A1rio-user-flow-o-que-%C3%A9-como-fazer-79d965872534)
-> - [User Flow vs Site Maps](http://designr.com.br/sitemap-e-user-flow-quais-as-diferencas-e-quando-usar-cada-um/)
-
 
 ## Wireframes
 
