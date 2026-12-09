@@ -99,7 +99,8 @@ document.addEventListener("DOMContentLoaded", async () => {
   const avisoLogin = document.getElementById("aviso-login");
   const boxFormulario = document.getElementById("box-formulario");
   const btnIrLogin = document.getElementById("btn-ir-login");
-  const painelAdmin = document.getElementById("painel-admin-registros");
+  const painelRegistros = document.getElementById("painel-admin-registros");
+  const tituloVitrine = document.getElementById("titulo-vitrine-registros");
 
   if (!usuarioLogado) {
     avisoLogin.style.display = "flex";
@@ -108,16 +109,25 @@ document.addEventListener("DOMContentLoaded", async () => {
     btnIrLogin.href = `login.html?redirect=${destino}`;
   } else {
     document.getElementById("campoResponsavel").value = usuarioLogado.nome;
+    if (painelRegistros) {
+      painelRegistros.style.display = "block";
+      if (tituloVitrine) {
+        tituloVitrine.textContent = ehAdmin
+          ? "REGISTROS CADASTRADOS NO PORTAL (ADMIN)"
+          : "MEUS CADASTROS NO PORTAL";
+      }
+    }
   }
 
-  if (ehAdmin && painelAdmin) {
-    painelAdmin.style.display = "block";
+  function usuarioPodeGerenciar(item) {
+    if (!usuarioLogado || !item) return false;
+    return ehAdmin || item.donoId === usuarioLogado.id;
   }
 
   const configsTipo = {
     equipe: {
       titulo: "CADASTRAR EQUIPE<br>ESPORTIVA",
-      subtitulo: "Cadastre seu time, clube ou projeto esportivo em Belo Horizonte para avaliação e publicação no portal.",
+      subtitulo: "Cadastre sua equipe, clube ou projeto esportivo em Belo Horizonte para avaliação e publicação no portal.",
       labelNome: "Nome da equipe *",
       placeholderNome: "Ex.: Locomotiva Flag",
       labelModalidade: "Esporte / Modalidade *",
@@ -326,10 +336,10 @@ document.addEventListener("DOMContentLoaded", async () => {
         await sincronizarComApi("equipes", "POST", payload);
       }
 
-      mostrarMensagem("Cadastro enviado com sucesso! Nossa equipe fará a validação para publicação no portal.", "sucesso");
-    } else if (ehAdmin) {
+      mostrarMensagem("Cadastro enviado com sucesso! Você já pode visualizar, editar ou excluir seu registro logo abaixo.", "sucesso");
+    } else {
       const idx = listaRegistros.findIndex(r => r.id === idEmEdicao);
-      if (idx !== -1) {
+      if (idx !== -1 && usuarioPodeGerenciar(listaRegistros[idx])) {
         listaRegistros[idx] = { ...listaRegistros[idx], ...payload };
         salvarRegistros(listaRegistros);
 
@@ -338,18 +348,17 @@ document.addEventListener("DOMContentLoaded", async () => {
           await sincronizarComApi("equipes", "PATCH", payload, idEmEdicao);
         }
 
-        mostrarMensagem("Registro atualizado pelo administrador!", "sucesso");
+        mostrarMensagem("Cadastro atualizado com sucesso!", "sucesso");
       }
     }
 
     cancelarEdicao();
-    if (ehAdmin) renderizarVitrine();
+    if (usuarioLogado) renderizarVitrine();
   });
 
   function editarRegistro(id) {
-    if (!ehAdmin) return;
     const item = listaRegistros.find(r => r.id === id);
-    if (!item) return;
+    if (!usuarioPodeGerenciar(item)) return;
 
     aplicarTipoFormulario(item.tipoCadastro || "equipe");
     idEmEdicao = id;
@@ -370,7 +379,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     document.getElementById("campoAceitaIniciantes").value = item.aceitaIniciantes || "";
 
     const selo = document.getElementById("seloModo");
-    selo.textContent = "Modo: Editando (Admin)";
+    selo.textContent = ehAdmin ? "Modo: Editando (Admin)" : "Modo: Editando seu cadastro";
     selo.classList.add("editando");
     document.getElementById("botaoSalvar").textContent = "ATUALIZAR REGISTRO";
     document.getElementById("box-formulario").scrollIntoView({ behavior: "smooth" });
@@ -378,9 +387,8 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   // ==================== DELETE (EXCLUIR) ====================
   async function excluirRegistro(id) {
-    if (!ehAdmin) return;
     const item = listaRegistros.find(r => r.id === id);
-    if (!item) return;
+    if (!usuarioPodeGerenciar(item)) return;
 
     if (!confirm(`Excluir permanentemente "${item.nome}"?`)) return;
 
@@ -393,7 +401,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     }
 
     if (idEmEdicao === id) cancelarEdicao();
-    mostrarMensagem("Registro excluído.", "sucesso");
+    mostrarMensagem("Registro excluído com sucesso.", "sucesso");
     renderizarVitrine();
   }
 
@@ -405,21 +413,36 @@ document.addEventListener("DOMContentLoaded", async () => {
   };
 
   function renderizarVitrine() {
-    if (!ehAdmin) return;
+    if (!usuarioLogado) return;
     const container = document.getElementById("vitrineRegistros");
-    const filtrados = filtroVitrine === "todos"
+
+    const visiveisParaUsuario = ehAdmin
       ? listaRegistros
-      : listaRegistros.filter(r => (r.tipoCadastro || "equipe") === filtroVitrine);
+      : listaRegistros.filter(r => r.donoId === usuarioLogado.id);
+
+    const filtrados = filtroVitrine === "todos"
+      ? visiveisParaUsuario
+      : visiveisParaUsuario.filter(r => (r.tipoCadastro || "equipe") === filtroVitrine);
 
     document.getElementById("contadorRegistros").textContent =
       `${filtrados.length} ${filtrados.length === 1 ? "registro encontrado" : "registros encontrados"}`;
 
     container.innerHTML = "";
 
+    if (filtrados.length === 0) {
+      container.innerHTML = `<p class="sub-secao">Você ainda não possui cadastros nesta categoria.</p>`;
+      return;
+    }
+
     filtrados.forEach(item => {
       const tipoLabel = nomesTipoBadge[item.tipoCadastro || "equipe"] || "Equipe";
+      const ehMeu = item.donoId === usuarioLogado.id;
       const card = document.createElement("article");
-      card.className = "reg-card";
+      card.className = ehMeu ? "reg-card meu-registro" : "reg-card";
+
+      const badgeDono = ehMeu
+        ? `<span class="badge-dono">Seu cadastro</span>`
+        : `<span class="badge-dono">Admin</span>`;
 
       const linkIg = item.instagram
         ? `<a href="https://www.instagram.com/${item.instagram.replace("@", "")}" target="_blank" rel="noopener">${item.instagram}</a>`
@@ -431,7 +454,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       card.innerHTML = `
         <div class="reg-card-top">
           <span class="badge-categoria">${tipoLabel}</span>
-          <span class="badge-dono">Admin</span>
+          ${badgeDono}
         </div>
         <h3>${item.nome}</h3>
         <p class="reg-meta"><strong>${item.modalidade}</strong> • Resp.: ${item.responsavel}</p>
@@ -475,7 +498,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     });
   });
 
-  if (ehAdmin) {
+  if (usuarioLogado) {
     renderizarVitrine();
   }
 });

@@ -8,7 +8,8 @@ document.addEventListener("DOMContentLoaded", async () => {
       nome: "Carolina",
       email: "carolina@belosport.com.br",
       mensagem: "Olá! Gostaria de saber sobre os próximos eventos gratuitos e seletivas abertas em Belo Horizonte.",
-      dataEnvio: "2026-11-03T21:17:46.779Z"
+      dataEnvio: "2026-11-03T21:17:46.779Z",
+      donoId: "seed-carolina-01"
     }
   ];
 
@@ -52,9 +53,19 @@ document.addEventListener("DOMContentLoaded", async () => {
   const containerMsgs = document.getElementById("lista-mensagens-forum");
 
   const usuario = typeof obterUsuarioLogado === "function" ? obterUsuarioLogado() : null;
+  const ehAdmin = typeof usuarioEhAdmin === "function" ? usuarioEhAdmin() : false;
+
   if (usuario) {
     campoNome.value = usuario.nome;
     campoEmail.value = usuario.email;
+  }
+
+  function usuarioPodeGerenciarMensagem(item) {
+    if (!usuario || !item) return false;
+    if (ehAdmin) return true;
+    const mesmoId = item.donoId && item.donoId === usuario.id;
+    const mesmoEmail = item.email && usuario.email && item.email.toLowerCase() === usuario.email.toLowerCase();
+    return Boolean(mesmoId || mesmoEmail);
   }
 
   function mostrarAviso(el, texto, tipo) {
@@ -79,6 +90,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       const card = document.createElement("article");
       card.className = "msg-card";
       const dataFmt = item.dataEnvio ? new Date(item.dataEnvio).toLocaleString("pt-BR") : "";
+      const podeGerenciar = usuarioPodeGerenciarMensagem(item);
 
       card.innerHTML = `
         <div class="msg-card-header">
@@ -88,37 +100,41 @@ document.addEventListener("DOMContentLoaded", async () => {
           </div>
           <span class="msg-data">${dataFmt}</span>
         </div>
-        <p class="msg-corpo">${item.mensagem}</p>
-        <div class="msg-acoes">
-          <button type="button" class="btn-msg-acao" data-editar="${item.id}">Editar</button>
-          <button type="button" class="btn-msg-acao excluir" data-excluir="${item.id}">Excluir</button>
-        </div>
+        <p class="msg-corpo" style="margin-bottom: ${podeGerenciar ? "12px" : "0"};">${item.mensagem}</p>
+        ${podeGerenciar ? `
+          <div class="msg-acoes">
+            <button type="button" class="btn-msg-acao" data-editar="${item.id}">Editar</button>
+            <button type="button" class="btn-msg-acao excluir" data-excluir="${item.id}">Excluir</button>
+          </div>
+        ` : ""}
       `;
 
-      card.querySelector(`[data-editar="${item.id}"]`).addEventListener("click", () => {
-        campoNome.value = item.nome;
-        campoEmail.value = item.email;
-        campoMsg.value = item.mensagem;
-        idEdicao = item.id;
-        btnEnviar.textContent = "SALVAR ALTERAÇÕES";
-        btnCancelar.style.display = "inline-block";
-        formForum.scrollIntoView({ behavior: "smooth" });
-      });
+      if (podeGerenciar) {
+        card.querySelector(`[data-editar="${item.id}"]`).addEventListener("click", () => {
+          campoNome.value = item.nome;
+          campoEmail.value = item.email;
+          campoMsg.value = item.mensagem;
+          idEdicao = item.id;
+          btnEnviar.textContent = "SALVAR ALTERAÇÕES";
+          btnCancelar.style.display = "inline-block";
+          formForum.scrollIntoView({ behavior: "smooth" });
+        });
 
-      card.querySelector(`[data-excluir="${item.id}"]`).addEventListener("click", async () => {
-        if (!confirm("Deseja realmente excluir esta mensagem?")) return;
-        mensagens = mensagens.filter(m => m.id !== item.id);
-        salvarForum(mensagens);
+        card.querySelector(`[data-excluir="${item.id}"]`).addEventListener("click", async () => {
+          if (!confirm("Deseja realmente excluir esta mensagem?")) return;
+          mensagens = mensagens.filter(m => m.id !== item.id);
+          salvarForum(mensagens);
 
-        // Envia DELETE para o json-server (db.json) se estiver ligado
-        if (typeof sincronizarComApi === "function") {
-          await sincronizarComApi("mensagens_forum", "DELETE", null, item.id);
-        }
+          // Envia DELETE para o json-server (db.json) se estiver ligado
+          if (typeof sincronizarComApi === "function") {
+            await sincronizarComApi("mensagens_forum", "DELETE", null, item.id);
+          }
 
-        if (idEdicao === item.id) cancelarEdicao();
-        mostrarAviso(avisoForum, "Mensagem excluída com sucesso.", "sucesso");
-        renderizarMensagens();
-      });
+          if (idEdicao === item.id) cancelarEdicao();
+          mostrarAviso(avisoForum, "Mensagem excluída com sucesso.", "sucesso");
+          renderizarMensagens();
+        });
+      }
 
       containerMsgs.appendChild(card);
     });
@@ -155,7 +171,8 @@ document.addEventListener("DOMContentLoaded", async () => {
         nome,
         email,
         mensagem,
-        dataEnvio: new Date().toISOString()
+        dataEnvio: new Date().toISOString(),
+        donoId: usuario ? usuario.id : null
       };
       mensagens.push(novaMensagem);
       salvarForum(mensagens);
@@ -167,24 +184,24 @@ document.addEventListener("DOMContentLoaded", async () => {
 
       mostrarAviso(avisoForum, "Mensagem publicada no fórum!", "sucesso");
     } else {
-      const dadosAtualizados = {
-        nome,
-        email,
-        mensagem,
-        dataEnvio: new Date().toISOString()
-      };
       const idx = mensagens.findIndex(m => m.id === idEdicao);
-      if (idx !== -1) {
+      if (idx !== -1 && usuarioPodeGerenciarMensagem(mensagens[idx])) {
+        const dadosAtualizados = {
+          nome,
+          email,
+          mensagem,
+          dataEnvio: new Date().toISOString()
+        };
         mensagens[idx] = { ...mensagens[idx], ...dadosAtualizados };
-      }
-      salvarForum(mensagens);
+        salvarForum(mensagens);
 
-      // Envia PATCH para o json-server (db.json) se estiver ligado
-      if (typeof sincronizarComApi === "function") {
-        await sincronizarComApi("mensagens_forum", "PATCH", dadosAtualizados, idEdicao);
-      }
+        // Envia PATCH para o json-server (db.json) se estiver ligado
+        if (typeof sincronizarComApi === "function") {
+          await sincronizarComApi("mensagens_forum", "PATCH", dadosAtualizados, idEdicao);
+        }
 
-      mostrarAviso(avisoForum, "Mensagem atualizada com sucesso!", "sucesso");
+        mostrarAviso(avisoForum, "Mensagem atualizada com sucesso!", "sucesso");
+      }
     }
 
     cancelarEdicao();
