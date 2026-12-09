@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Yoga | BelôSport</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="modalidade.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <img src="../docs/images/LogoBelo.png" alt="Portal BelôSport">
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="index.html#esportes" class="active">Esportes</a></li>
+        <li><a href="eventos.html">Eventos</a></li>
+        <li><a href="mapa.html">Mapa</a></li>
+        <li><a href="atleticas.html">Atléticas</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+      </ul>
+      <a href="cadastre-equipe.html" class="btn-cadastrar">Cadastre Equipe</a>
+    </div>
+  </nav>
+
+  <header class="sport-hero">
+    <div class="container hero-grid">
+      <div>
+        <nav class="breadcrumb">
+          <a href="index.html">Início</a> &rsaquo; <a href="index.html#esportes">Esportes</a> &rsaquo; <span class="breadcrumb-current">Yoga</span>
+        </nav>
+        <span class="sport-tag">Bem-estar • Concentração</span>
+        <h1 class="display-title hero-title">Yoga</h1>
+        <p class="hero-subtitle">Presença, respiração e equilíbrio para desacelerar a mente e cuidar do corpo em Belo Horizonte.</p>
+      </div>
+      <img src="../docs/images/yoga2.jpg" alt="Prática de Yoga" class="hero-image">
+    </div>
+  </header>
+
+  <section class="about-section">
+    <div class="container about-grid">
+      <h2 class="display-title section-heading">O que é a Yoga?</h2>
+      <div class="about-text">
+        <p>
+          Diferente das modalidades competitivas, <strong>a yoga não é um esporte</strong> voltado a placares, recordes ou disputa entre adversários. Trata-se de uma prática milenar que integra posturas físicas (<em>ásanas</em>), respiração consciente e atenção plena com foco no autoconhecimento, na tranquilidade e na saúde integral.
+        </p>
+        <p>
+          Na prática, cada pessoa respeita o próprio ritmo, desenvolvendo mobilidade, força, equilíbrio emocional e clareza mental. Em Belo Horizonte, estúdios e espaços integrativos oferecem turmas para iniciantes e praticantes experientes que buscam uma pausa real da rotina acelerada.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  
+  <!-- Bloco Editorial com fundo gradiente suave -->
+  <section class="editorial-section">
+    <div class="container">
+      <div class="editorial-header">
+        <h2 class="editorial-title">SEU CANSAÇO TEM EXPLICAÇÃO</h2>
+        <p>Quando o sistema nervoso vive em alerta, o corpo não descansa, não desacelera e a mente vive ansiosa.</p>
+      </div>
+
+      <div class="editorial-grid">
+        <div class="editorial-item">
+          <h3>A PACIÊNCIA QUE ACABA CEDO.</h3>
+          <p>Um corpo sem folga responde no impulso, não na pausa. A prática ativa o modo descanso do organismo, e a diferença aparece em momentos pequenos: a terceira pergunta igual que você responde sem estourar.</p>
+        </div>
+
+        <div class="editorial-item">
+          <h3>A CABEÇA QUE GIRA À NOITE.</h3>
+          <p>Você já tentou desligar a mente antes de desligar o corpo. A respiração lenta faz o caminho inverso: avisa o organismo de que pode desacelerar.</p>
+        </div>
+
+        <div class="editorial-item">
+          <h3>O CANSAÇO QUE O FIM DE SEMANA NÃO CURA.</h3>
+          <p>Descansar não é o mesmo que sair do estado de alerta. O sofá não faz isso. A prática faz, de propósito, aula após aula.</p>
+        </div>
+
+        <div class="editorial-item">
+          <h3>OS OMBROS QUE VIVEM TENSOS.</h3>
+          <p>Na aula, a respiração desacelera e os ombros descem sozinhos.</p>
+        </div>
+      </div>
+
+      <div class="editorial-quote-banner">
+        <strong>Você vem para o yoga</strong> <em> e sai com as emoções<br>mais leves, o corpo mais vivo e a mente mais limpa.</em>
+      </div>
+    </div>
+  </section>
+
+  <section class="teams-section">
+    <div class="container">
+      <div class="teams-header">
+        <h2 class="display-title section-heading">Estúdios e Espaços em Belo Horizonte</h2>
+        <p>Clique no card para acessar o Instagram oficial e conferir horários e aulas experimentais.</p>
+      </div>
+
+      <div class="teams-grid teams-grid--four">
+        <a href="https://www.instagram.com/cjardin_/" target="_blank" rel="noopener" class="team-card">
+          <img src="../docs/images/Yoga3.png" onerror="this.src='../docs/images/Yoga.jpg'" alt="CJARDIN Yoga e Bem Estar" class="team-photo">
+          <div class="team-body">
+            <h3 class="team-name">CJARDIN | Yoga e Bem Estar</h3>
+            <p class="team-meta">Santa Amélia • @cjardin_</p>
+            <p class="team-address">Av. Guarapari, 319 - Santa Amélia</p>
+          </div>
+          <div class="team-footer">
+            <div class="status-slot">
+              <span class="ig-cta-label">Visitar perfil no Instagram</span>
+            </div>
+            <div class="ig-slot" title="Abrir Instagram">
+              <span class="ig-badge-icon">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://www.instagram.com/flowyogabr/" target="_blank" rel="noopener" class="team-card">
+          <img src="../docs/images/YogaFlow.jpg" onerror="this.src='../docs/images/YogaCapa.jpg'" alt="Flow Yoga e Movimento" class="team-photo">
+          <div class="team-body">
+            <h3 class="team-name">Flow - Yoga e Movimento</h3>
+            <p class="team-meta">Vila da Serra • @flowyogabr</p>
+            <p class="team-address">Alameda Oscar Niemeyer, 1369A</p>
+          </div>
+          <div class="team-footer">
+            <div class="status-slot">
+              <span class="ig-cta-label">Visitar perfil no Instagram</span>
+            </div>
+            <div class="ig-slot" title="Abrir Instagram">
+              <span class="ig-badge-icon">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://www.instagram.com/yogabhstudio/" target="_blank" rel="noopener" class="team-card">
+          <img src="../docs/images/YogaBhStudio.jpg" onerror="this.src='../docs/images/Yoga.jpg'" alt="Yoga BH Studio" class="team-photo">
+          <div class="team-body">
+            <h3 class="team-name">Yoga BH Studio</h3>
+            <p class="team-meta">Prado • @yogabhstudio</p>
+            <p class="team-address">Rua Turmalina, 242 - Prado</p>
+          </div>
+          <div class="team-footer">
+            <div class="status-slot">
+              <span class="ig-cta-label">Visitar perfil no Instagram</span>
+            </div>
+            <div class="ig-slot" title="Abrir Instagram">
+              <span class="ig-badge-icon">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://www.instagram.com/casa_sagarana/" target="_blank" rel="noopener" class="team-card">
+          <img src="../docs/images/CasaSagarana.webp" onerror="this.src='../docs/images/YogaCapa.jpg'" alt="Casa Sagarana" class="team-photo">
+          <div class="team-body">
+            <h3 class="team-name">Casa Sagarana</h3>
+            <p class="team-meta">São Pedro • @casa_sagarana</p>
+            <p class="team-address">Rua Sagarana, 43 - São Pedro</p>
+          </div>
+          <div class="team-footer">
+            <div class="status-slot">
+              <span class="ig-cta-label">Visitar perfil no Instagram</span>
+            </div>
+            <div class="ig-slot" title="Abrir Instagram">
+              <span class="ig-badge-icon">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              </span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="map-section">
+    <div class="container">
+      <h2 class="display-title section-heading">Locais de Prática</h2>
+      <div class="map-container" id="mapa" data-esporte="yoga"></div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container cta-banner-inner">
+      <div class="cta-banner-text">
+        <h2 class="display-title cta-banner-title">CONHECE OUTRO ESPAÇO OU PROJETO <span>DE YOGA EM BH?</span></h2>
+        <p class="cta-banner-subtitle">
+          Cadastre gratuitamente estúdios, grupos comunitários e projetos de bem-estar no BelôSport.
+        </p>
+      </div>
+      <a href="cadastre-equipe.html" class="btn-cta-yellow">CADASTRAR EQUIPE</a>
+    </div>
+  </section>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="mapa.js"></script>
+</body>
+</html>

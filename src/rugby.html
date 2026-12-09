@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rugby | BelôSport</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="modalidade.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <img src="../docs/images/LogoBelo.png" alt="Portal BelôSport">
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="index.html#esportes" class="active">Esportes</a></li>
+        <li><a href="eventos.html">Eventos</a></li>
+        <li><a href="mapa.html">Mapa</a></li>
+        <li><a href="atleticas.html">Atléticas</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+      </ul>
+      <a href="cadastre-equipe.html" class="btn-cadastrar">Cadastre Equipe</a>
+    </div>
+  </nav>
+
+  <header class="sport-hero">
+    <div class="container hero-grid">
+      <div>
+        <nav class="breadcrumb">
+          <a href="index.html">Início</a> &rsaquo; <a href="index.html#esportes">Esportes</a> &rsaquo; <span class="breadcrumb-current">Rugby</span>
+        </nav>
+        <span class="sport-tag">Coletivo • Intensidade</span>
+        <h1 class="display-title hero-title">Rugby</h1>
+        <p class="hero-subtitle">Intensidade, respeito e espírito de equipe em cada disputa dentro de campo.</p>
+      </div>
+      <img src="../docs/images/RugbyCapa.webp" alt="Partida de Rugby" class="hero-image">
+    </div>
+  </header>
+
+  <section class="about-section">
+    <div class="container about-grid">
+      <h2 class="display-title section-heading">O que é o Rugby?</h2>
+      <div class="about-text">
+        <p>
+          Disputado em versões como o Rugby XV (15 jogadores de cada lado) e o Rugby Sevens (7 contra 7, modalidade olímpica), o rugby combina força física, velocidade e raciocínio tático. A regra central é simples e dinâmica: a bola oval só pode ser passada com as mãos para o lado ou para trás, exigindo apoio constante entre os companheiros para avançar no campo e apoiar a bola na área de gol adversária (o <em>try</em>).
+        </p>
+        <p>
+          Em Belo Horizonte, o <strong>Belo Horizonte Rugby Clube</strong> lidera a prática da modalidade desde 2003, reunindo equipes masculinas, femininas e treinos dedicados a iniciantes. Mesmo quem nunca teve contato com a bola oval encontra orientação técnica desde os primeiros fundamentos em um ambiente pautado pela disciplina e pelo respeito.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="video-section">
+    <div class="container">
+      <div class="video-box">
+        <h2 class="display-title section-heading">Conheça a Modalidade</h2>
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube.com/embed/DPvM_GDi0Kk" title="Vídeo Rugby" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="teams-section">
+    <div class="container">
+      <div class="teams-header">
+        <h2 class="display-title section-heading">Equipe em Belo Horizonte</h2>
+        <p>Clique no card para acessar o Instagram oficial e participar dos treinos da equipe.</p>
+      </div>
+
+      <div class="teams-grid teams-grid--one">
+        <a href="https://www.instagram.com/bhrugby/" target="_blank" rel="noopener" class="team-card">
+          <img src="../docs/images/BHRUGBY.jpeg" alt="Belo Horizonte Rugby Clube" class="team-photo">
+          <div class="team-body">
+            <h3 class="team-name">Belo Horizonte Rugby Clube</h3>
+            <p class="team-meta">Pampulha e Nova Suíça • @bhrugby</p>
+            <p class="team-address">CEFET Campus I — Av. Amazonas, 5253</p>
+            <p class="team-address">Parque Ecológico da Pampulha — Av. Otacílio Negrão de Lima, 7111</p>
+          </div>
+          <div class="team-footer">
+            <div class="status-slot">
+              <span class="ig-cta-label">Visitar perfil no Instagram</span>
+            </div>
+            <div class="ig-slot" title="Abrir Instagram">
+              <span class="ig-badge-icon">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              </span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="map-section">
+    <div class="container">
+      <h2 class="display-title section-heading">Locais de Treino</h2>
+      <div class="map-container" id="mapa" data-esporte="rugby"></div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container cta-banner-inner">
+      <div class="cta-banner-text">
+        <h2 class="display-title cta-banner-title">CONHECE OUTRA EQUIPE OU PROJETO <span>DE RUGBY EM BH?</span></h2>
+        <p class="cta-banner-subtitle">
+          Cadastre gratuitamente equipes, associações e times universitários no BelôSport para encontrar mais detalhes da modalidade.
+        </p>
+      </div>
+      <a href="cadastre-equipe.html" class="btn-cta-yellow">CADASTRAR EQUIPE</a>
+    </div>
+  </section>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="mapa.js"></script>
+  <script src="auth.js"></script>
+</body>
+</html>

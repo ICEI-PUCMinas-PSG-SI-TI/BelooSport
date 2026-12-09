@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mural de Atléticas | BelôSport</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="atleticas.css">
+</head>
+<body>
+
+  <!-- NAVBAR FIXA -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <img src="../docs/images/LogoBelo.png" alt="Portal BelôSport" class="logo-navbar">
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="index.html#esportes">Esportes</a></li>
+        <li><a href="eventos.html">Eventos</a></li>
+        <li><a href="mapa.html">Mapa</a></li>
+        <li><a href="atleticas.html" class="active">Atléticas</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="cadastre-equipe.html" class="btn-cadastrar">Cadastre Equipe</a>
+        <button type="button" class="nav-toggle" id="btn-mobile-menu" aria-label="Abrir menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="index.html#esportes">Esportes</a></li>
+        <li><a href="eventos.html">Eventos</a></li>
+        <li><a href="mapa.html">Mapa</a></li>
+        <li><a href="atleticas.html" class="active">Atléticas</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO CENTRALIZADO -->
+  <header class="hero-atleticas">
+    <div class="container">
+      <div class="hero-content">
+        <h1 class="display-title hero-title">ENCONTRE A SUA <span>ATLÉTICA</span></h1>
+        <p class="hero-subtitle">
+          Você é estudante universitário? Pesquise pela sua faculdade ou curso, descubra as agremiações da sua instituição e comece a treinar hoje mesmo.
+        </p>
+
+        <!-- Barra de Pesquisa Centralizada -->
+        <form class="search-box" id="form-busca-atleticas">
+          <div class="search-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </div>
+          <input
+            type="text"
+            id="input-busca-atletica"
+            class="search-input"
+            placeholder="Buscar por faculdade, atlética ou curso"
+            autocomplete="off"
+          >
+          <button type="button" class="btn-clear-input" id="btn-limpar-input" aria-label="Limpar busca">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+          <button type="submit" class="btn-search">BUSCAR</button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <!-- LISTAGEM DE RESULTADOS -->
+  <main class="results-section">
+    <div class="container">
+      <!-- Filtros por Instituição em Caixa Alta na Área Creme -->
+      <div class="filters-bar" id="filtros-faculdades">
+        <button type="button" class="pill-faculdade active" data-faculdade="todas">TODAS</button>
+        <button type="button" class="pill-faculdade" data-faculdade="PUC">PUC</button>
+        <button type="button" class="pill-faculdade" data-faculdade="UFMG">UFMG</button>
+        <button type="button" class="pill-faculdade" data-faculdade="UNIBH">UNIBH</button>
+        <button type="button" class="pill-faculdade" data-faculdade="FAMINAS">FAMINAS</button>
+        <button type="button" class="pill-faculdade" data-faculdade="CIÊNCIAS MÉDICAS">CIÊNCIAS MÉDICAS</button>
+        <button type="button" class="pill-faculdade" data-faculdade="IBMEC">IBMEC</button>
+        <button type="button" class="pill-faculdade" data-faculdade="DOM HELDER">DOM HELDER</button>
+      </div>
+
+      <!-- Grid de 3 Colunas -->
+      <div class="atleticas-grid" id="grid-atleticas"></div>
+
+      <!-- Estado Vazio -->
+      <div class="empty-state" id="estado-vazio">
+        <div class="empty-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </div>
+        <h3>Nenhuma atlética encontrada</h3>
+        <p id="mensagem-vazio">Não encontramos atléticas correspondentes à sua pesquisa no momento.</p>
+        <button type="button" class="btn-restore" id="btn-restaurar-vazio">Mostrar todas as atléticas</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- BANNER INFERIOR PARA CADASTRO DE ATLÉTICAS -->
+  <section class="cta-banner">
+    <div class="container cta-banner-inner">
+      <div class="cta-banner-text">
+        <h2 class="display-title cta-banner-title">SUA ATLÉTICA AINDA NÃO ESTÁ <span>NO BELÔSPORT?</span></h2>
+        <p class="cta-banner-subtitle">
+          Cadastre a agremiação da sua faculdade gratuitamente para divulgar seletivas, treinos e contatos aos estudantes de BH.
+        </p>
+      </div>
+      <a href="cadastre-equipe.html?tipo=atletica" class="btn-cta-yellow">CADASTRAR ATLÉTICA</a>
+    </div>
+  </section>
+
+  <script src="atleticas.js"></script>
+  <script src="auth.js"></script>
+</body>
+</html>

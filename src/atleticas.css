@@ -1,0 +1,677 @@
+/* ================= VARIÁVEIS DE IDENTIDADE VISUAL ================= */
+:root {
+  --bg-cream: #F8F7F2;
+  --green-dark: #133820;
+  --green-mid: #1D4E2E;
+  --accent-yellow: #F4C430;
+  --accent-yellow-hover: #E5B522;
+  --card-top-soft: #F1F3EF;
+  --gray-pill: #E9ECF0;
+  --text-main: #18181B;
+  --text-muted: #52525B;
+  --white: #FFFFFF;
+  --border-light: #E4E4E7;
+}
+
+/* ================= RESET E BASE ================= */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-cream);
+  color: var(--text-main);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.display-title {
+  font-family: 'Anton', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  line-height: 1.05;
+}
+
+/* ================= NAVBAR FIXA IDÊNTICA ================= */
+.navbar {
+  background-color: var(--bg-cream);
+  border-bottom: 1px solid rgba(19, 56, 32, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  padding: 10px 0;
+}
+
+.nav-container {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 24px;
+  min-height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.logo-navbar {
+  height: 100px;
+  width: auto;
+  display: block;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  list-style: none;
+}
+
+.nav-links a {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--text-main);
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--green-dark);
+  border-bottom-color: var(--green-dark);
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.btn-cadastrar {
+  background-color: var(--green-dark);
+  color: var(--white);
+  font-family: 'Oswald', sans-serif;
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-cadastrar:hover {
+  background-color: var(--green-mid);
+  transform: translateY(-1px);
+}
+
+.nav-toggle {
+  display: none;
+  background: transparent;
+  border: 1px solid var(--border-light);
+  color: var(--green-dark);
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.mobile-menu {
+  display: none;
+  background-color: var(--bg-cream);
+  border-bottom: 1px solid var(--border-light);
+  padding: 16px 24px 20px;
+}
+
+.mobile-menu.open {
+  display: block;
+}
+
+.mobile-menu ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.mobile-menu a {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--text-main);
+  display: block;
+  padding: 6px 0;
+}
+
+.mobile-menu a.active {
+  color: var(--green-dark);
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 2px;
+}
+
+/* ================= HERO CENTRALIZADO COM LINHAS CURVAS ================= */
+.hero-atleticas {
+  background-color: var(--green-dark);
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 420' preserveAspectRatio='xMidYMid slice'%3E%3Ccircle cx='140' cy='430' r='250' fill='none' stroke='rgba(255,255,255,0.11)' stroke-width='1.5'/%3E%3Ccircle cx='1180' cy='50' r='270' fill='none' stroke='rgba(255,255,255,0.11)' stroke-width='1.5'/%3E%3Ccircle cx='1320' cy='20' r='325' fill='none' stroke='rgba(255,255,255,0.11)' stroke-width='1.5'/%3E%3C/svg%3E"),
+    linear-gradient(110deg, var(--green-dark) 55%, var(--green-mid) 100%);
+  background-size: cover, cover;
+  background-position: center, center;
+  color: var(--white);
+  padding: 58px 0 64px;
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.hero-title {
+  font-size: clamp(2.6rem, 5.2vw, 4.2rem);
+  margin-bottom: 14px;
+}
+
+.hero-title span {
+  color: var(--accent-yellow);
+}
+
+.hero-subtitle {
+  color: rgba(255, 255, 255, 0.88);
+  font-size: clamp(0.96rem, 1.6vw, 1.08rem);
+  max-width: 660px;
+  margin: 0 auto 30px;
+}
+
+/* ================= BARRA DE BUSCA CENTRALIZADA ================= */
+.search-box {
+  max-width: 640px;
+  margin: 0 auto;
+  background-color: var(--white);
+  border-radius: 10px;
+  padding: 7px 7px 7px 18px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.24);
+  border: 2px solid transparent;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search-box:focus-within {
+  border-color: var(--accent-yellow);
+  box-shadow: 0 20px 44px rgba(0, 0, 0, 0.3);
+}
+
+.search-icon {
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.search-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.95rem;
+  color: var(--text-main);
+  padding: 10px 6px;
+  min-width: 0;
+}
+
+.search-input::placeholder {
+  color: #71717A;
+}
+
+.btn-clear-input {
+  display: none;
+  background-color: var(--gray-pill);
+  color: var(--text-muted);
+  border: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-clear-input.visible {
+  display: inline-flex;
+}
+
+.btn-clear-input:hover {
+  background-color: #DCDFE5;
+  color: var(--text-main);
+}
+
+.btn-search {
+  background-color: var(--green-dark);
+  color: var(--white);
+  border: none;
+  border-radius: 6px;
+  padding: 12px 26px;
+  font-family: 'Oswald', sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-search:hover,
+.btn-search:active {
+  background-color: var(--accent-yellow);
+  color: var(--green-dark);
+}
+
+.btn-search:active {
+  transform: scale(0.98);
+}
+
+/* ================= FILTROS POR INSTITUIÇÃO (ÁREA CREME) ================= */
+.results-section {
+  padding: 40px 0 80px;
+}
+
+.filters-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.pill-faculdade {
+  background-color: #E9ECEF;
+  color: #495057;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 4px;
+  font-family: 'Oswald', sans-serif;
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.pill-faculdade:hover {
+  background-color: #DDE2E6;
+  color: var(--green-dark);
+}
+
+.pill-faculdade.active {
+  background-color: var(--green-dark);
+  color: var(--white);
+}
+
+.atleticas-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+/* ================= CARD DA ATLÉTICA ================= */
+.atletica-card {
+  background-color: var(--white);
+  border: 1px solid var(--border-light);
+  border-radius: 16px;
+  overflow: hidden;
+  text-decoration: none;
+  color: var(--text-main);
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.03);
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.atletica-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--green-dark);
+  box-shadow: 0 14px 28px rgba(19, 56, 32, 0.12);
+}
+
+.card-top {
+  height: 76px;
+  padding: 14px 18px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+  position: relative;
+}
+
+.crest-box {
+  position: absolute;
+  left: 20px;
+  top: 22px;
+  width: 88px;
+  height: 88px;
+  border-radius: 14px;
+  background-color: var(--white);
+  border: 1px solid var(--border-light);
+  padding: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+}
+
+.crest-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 8px;
+  display: block;
+}
+
+.crest-fallback {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.institution-pill {
+  background-color: rgba(255, 255, 255, 0.94);
+  color: var(--green-dark);
+  font-family: 'Oswald', sans-serif;
+  font-weight: 700;
+  font-size: 0.74rem;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  padding: 4px 11px;
+  border-radius: 6px;
+  white-space: nowrap;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.card-body {
+  padding: 46px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.atletica-name {
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: var(--green-dark);
+  line-height: 1.25;
+  margin-bottom: 2px;
+}
+
+.atletica-handle {
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+}
+
+.atletica-courses {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-main);
+  line-height: 1.45;
+}
+
+.card-footer {
+  display: flex;
+  align-items: center;
+  border-top: 1px solid var(--border-light);
+  min-height: 52px;
+  background-color: var(--white);
+  transition: background-color 0.2s ease;
+}
+
+.atletica-card:hover .card-footer {
+  background-color: #FAFBF9;
+}
+
+.ig-cta-slot {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 12px;
+}
+
+.contact-text {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.ig-slot {
+  width: 56px;
+  height: 52px;
+  border-left: 1px solid var(--border-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ig-badge-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+  box-shadow: 0 2px 6px rgba(214, 36, 159, 0.24);
+  transition: transform 0.18s ease;
+}
+
+.atletica-card:hover .ig-badge-icon {
+  transform: scale(1.08);
+}
+
+/* ================= ESTADO VAZIO ================= */
+.empty-state {
+  display: none;
+  background-color: var(--white);
+  border: 1px dashed #CBD5E1;
+  border-radius: 18px;
+  padding: 56px 24px;
+  text-align: center;
+  max-width: 560px;
+  margin: 12px auto 0;
+}
+
+.empty-state.visible {
+  display: block;
+}
+
+.empty-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 999px;
+  background-color: var(--gray-pill);
+  color: var(--green-dark);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.empty-state h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--green-dark);
+  margin-bottom: 8px;
+}
+
+.empty-state p {
+  font-size: 0.94rem;
+  color: var(--text-muted);
+  margin-bottom: 22px;
+}
+
+.btn-restore {
+  background-color: var(--green-dark);
+  color: var(--white);
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-family: 'Oswald', sans-serif;
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-restore:hover {
+  background-color: var(--green-mid);
+}
+
+/* ================= BANNER CTA INFERIOR ================= */
+.cta-banner {
+  background-color: var(--green-dark);
+  background-image: linear-gradient(110deg, var(--green-dark) 60%, var(--green-mid) 100%);
+  color: var(--white);
+  padding: 56px 0;
+}
+
+.cta-banner-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.cta-banner-text {
+  max-width: 680px;
+}
+
+.cta-banner-title {
+  font-size: clamp(2rem, 3.8vw, 2.85rem);
+  line-height: 1.22;
+  margin-bottom: 12px;
+}
+
+.cta-banner-title span {
+  color: var(--accent-yellow);
+}
+
+.cta-banner-subtitle {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.btn-cta-yellow {
+  background-color: var(--accent-yellow);
+  color: var(--green-dark);
+  text-decoration: none;
+  display: inline-block;
+  border: none;
+  border-radius: 8px;
+  padding: 16px 32px;
+  font-family: 'Oswald', sans-serif;
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-cta-yellow:hover {
+  background-color: var(--accent-yellow-hover);
+  transform: translateY(-2px);
+}
+
+/* ================= RESPONSIVIDADE ================= */
+@media (max-width: 960px) {
+  .atleticas-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 880px) {
+  .nav-links {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  .cta-banner-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-atleticas {
+    padding: 44px 0 52px;
+  }
+
+  .search-box {
+    border-radius: 12px;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 10px;
+  }
+
+  .btn-search {
+    width: 100%;
+    border-radius: 8px;
+    padding: 13px 20px;
+  }
+
+  .atleticas-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .btn-cadastrar {
+    padding: 9px 14px;
+    font-size: 0.82rem;
+  }
+}

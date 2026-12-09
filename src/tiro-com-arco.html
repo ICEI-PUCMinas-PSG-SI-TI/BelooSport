@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tiro com Arco | BelôSport</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="modalidade.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <img src="../docs/images/LogoBelo.png" alt="Portal BelôSport">
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="index.html#esportes" class="active">Esportes</a></li>
+        <li><a href="eventos.html">Eventos</a></li>
+        <li><a href="mapa.html">Mapa</a></li>
+        <li><a href="atleticas.html">Atléticas</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+      </ul>
+      <a href="cadastre-equipe.html" class="btn-cadastrar">Cadastre Equipe</a>
+    </div>
+  </nav>
+
+  <header class="sport-hero">
+    <div class="container hero-grid">
+      <div>
+        <nav class="breadcrumb">
+          <a href="index.html">Início</a> &rsaquo; <a href="index.html#esportes">Esportes</a> &rsaquo; <span class="breadcrumb-current">Tiro com Arco</span>
+        </nav>
+        <span class="sport-tag">Individual • Foco</span>
+        <h1 class="display-title hero-title">Tiro com Arco</h1>
+        <p class="hero-subtitle">Precisão, controle respiratório e concentração em estandes e clubes de Belo Horizonte.</p>
+      </div>
+      <img src="../docs/images/TirocomArco2.jpg" alt="Praticante de Tiro com Arco" class="hero-image">
+    </div>
+  </header>
+
+  <section class="about-section">
+    <div class="container about-grid">
+      <h2 class="display-title section-heading">O que é o Tiro com Arco?</h2>
+      <div class="about-text">
+        <p>
+          Modalidade olímpica que une técnica postural, controle da respiração e foco absoluto, o tiro com arco consiste em disparar flechas com precisão em direção a alvos posicionados a diferentes distâncias, utilizando arcos recurvos, compostos ou tradicionais.
+        </p>
+        <p>
+          Em Belo Horizonte, escolas, clubes e a federação estadual oferecem aulas introdutórias com equipamentos fornecidos durante o aprendizado, permitindo que qualquer pessoa experimente a modalidade com segurança desde o primeiro disparo.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="video-section">
+    <div class="container">
+      <div class="video-box">
+        <h2 class="display-title section-heading">Conheça a Modalidade</h2>
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube.com/embed/lABSYpXa4J4" title="Vídeo Tiro com Arco" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="teams-section">
+    <div class="container">
+      <div class="teams-header">
+        <h2 class="display-title section-heading">Locais e Clubes em Belo Horizonte</h2>
+        <p>Clique no card para acessar o perfil oficial e conferir horários de aulas e treinos.</p>
+      </div>
+
+      <div class="teams-grid">
+        <a href="https://www.instagram.com/exacto.archery/" target="_blank" rel="noopener" class="team-card">
+          <img src="../docs/images/Exacto.png" alt="Instituto Exacto Archery" class="team-photo">
+          <div class="team-body">
+            <h3 class="team-name">Instituto Exacto Archery</h3>
+            <p class="team-meta">Itapoã • @exactoarchery</p>
+            <p class="team-address">R. Gumercindo Couto e Silva, 195 - Itapoã</p>
+          </div>
+          <div class="team-footer">
+            <div class="status-slot">
+              <span class="ig-cta-label">Visitar perfil no Instagram</span>
+            </div>
+            <div class="ig-slot" title="Abrir Instagram">
+              <span class="ig-badge-icon">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://www.instagram.com/amaratirocomarco/" target="_blank" rel="noopener" class="team-card">
+          <img src="../docs/images/Amara.jpg" alt="AMARA Tiro com Arco" class="team-photo">
+          <div class="team-body">
+            <h3 class="team-name">AMARA Tiro com Arco</h3>
+            <p class="team-meta">Nova Floresta • @amaratirocomarco</p>
+            <p class="team-address">Rua Botucatu, 207 - Belo Horizonte</p>
+          </div>
+          <div class="team-footer">
+            <div class="status-slot">
+              <span class="ig-cta-label">Visitar perfil no Instagram</span>
+            </div>
+            <div class="ig-slot" title="Abrir Instagram">
+              <span class="ig-badge-icon">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://www.instagram.com/minas.arcoeflecha/" target="_blank" rel="noopener" class="team-card">
+          <img src="../docs/images/Minas.avif" alt="Federação Mineira de Arco e Flecha" class="team-photo">
+          <div class="team-body">
+            <h3 class="team-name">Federação Mineira de Arco e Flecha</h3>
+            <p class="team-meta">Belo Horizonte • @fmarcoflecha</p>
+            <p class="team-address">Rua Francisco de Paula Ferreira - Belo Horizonte</p>
+          </div>
+          <div class="team-footer">
+            <div class="status-slot">
+              <span class="ig-cta-label">Visitar perfil no Instagram</span>
+            </div>
+            <div class="ig-slot" title="Abrir Instagram">
+              <span class="ig-badge-icon">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              </span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="map-section">
+    <div class="container">
+      <h2 class="display-title section-heading">Locais de Treino</h2>
+      <div class="map-container" id="mapa" data-esporte="tiro-com-arco"></div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container cta-banner-inner">
+      <div class="cta-banner-text">
+        <h2 class="display-title cta-banner-title">CONHECE OUTRA LOCAL OU PROJETO <span>DE TIRO COM ARCO EM BH?</span></h2>
+        <p class="cta-banner-subtitle">
+          Cadastre gratuitamente clubes, associações e projetos esportivos no BelôSport para encontrar mais detalhes da modalidade.
+        </p>
+      </div>
+      <a href="cadastre-equipe.html" class="btn-cta-yellow">CADASTRAR EQUIPE</a>
+    </div>
+  </section>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="mapa.js"></script>
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Central de Cadastros | BelôSport</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="cadastre-equipe.css">
+</head>
+<body>
+
+  <!-- NAVBAR PADRÃO -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html">
+        <img src="../docs/images/LogoBelo.png" alt="Portal BelôSport" class="logo-navbar">
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="index.html#esportes">Esportes</a></li>
+        <li><a href="eventos.html">Eventos</a></li>
+        <li><a href="mapa.html">Mapa</a></li>
+        <li><a href="atleticas.html">Atléticas</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="cadastre-equipe.html" class="btn-cadastrar">Cadastre Equipe</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="main-cadastro">
+    <div class="container">
+      <!-- Cabeçalho Editorial -->
+      <header class="header-cadastro">
+        <div>
+          <h1 class="titulo-principal" id="titulo-pagina">CENTRAL DE CADASTROS<br>BELÔSPORT.</h1>
+          <p class="subtitulo-principal" id="subtitulo-pagina">
+            Cadastre sua equipe esportiva, registre sua atlética universitária, divulgue um evento em BH ou sugira uma nova modalidade para o portal.
+          </p>
+        </div>
+        <span class="selo-modo" id="seloModo">Modo: Novo cadastro</span>
+      </header>
+
+      <!-- Seletor de Tipo de Cadastro (Conecta os botões de Esportes, Eventos e Atléticas!) -->
+      <div class="tipo-selector" id="seletor-tipo">
+        <button type="button" class="btn-tipo active" data-tipo="equipe">CADASTRAR EQUIPE</button>
+        <button type="button" class="btn-tipo" data-tipo="atletica">CADASTRAR ATLÉTICA</button>
+        <button type="button" class="btn-tipo" data-tipo="evento">DIVULGAR EVENTO</button>
+        <button type="button" class="btn-tipo" data-tipo="modalidade">SUGERIR MODALIDADE</button>
+      </div>
+
+      <!-- Aviso de Login Obrigatório (aparece se o usuário estiver deslogado) -->
+      <div class="login-gate-box" id="aviso-login" style="display: none;">
+        <div>
+          <h3>Você precisa estar logado para cadastrar ou editar</h3>
+          <p>Entre na sua conta ou crie um cadastro rápido em segundos para gerenciar suas equipes e divulgações no BelôSport.</p>
+        </div>
+        <a href="login.html?redirect=cadastre-equipe.html" id="btn-ir-login" class="btn-primario-verde">ENTRAR / CRIAR CONTA →</a>
+      </div>
+
+      <!-- FORMULÁRIO PRINCIPAL (ADAPTA OS CAMPOS CONFORME O TIPO ESCOLHIDO) -->
+      <section class="card-form-wrapper" id="box-formulario">
+        <form id="formCadastroUnificado" novalidate>
+          <div class="form-grid">
+            <div class="field-box span-6">
+              <label for="campoNome" id="labelNome">Nome da equipe *</label>
+              <input type="text" id="campoNome" placeholder="Ex.: Locomotiva Flag" maxlength="70">
+            </div>
+
+            <div class="field-box span-6" id="grupoModalidade">
+              <label for="campoModalidade" id="labelModalidade">Esporte / Modalidade *</label>
+              <input type="text" id="campoModalidade" list="listaModalidades" placeholder="Selecione ou digite a modalidade" maxlength="50">
+              <datalist id="listaModalidades">
+                <option value="Flag Football"></option>
+                <option value="Futebol Americano"></option>
+                <option value="Rugby"></option>
+                <option value="Escalada"></option>
+                <option value="Esgrima"></option>
+                <option value="Ultimate Frisbee"></option>
+                <option value="Golfe"></option>
+                <option value="Yoga"></option>
+                <option value="Tiro com Arco"></option>
+                <option value="Clubes de Corrida"></option>
+              </datalist>
+            </div>
+
+            <div class="field-box span-4">
+              <label for="campoResponsavel" id="labelResponsavel">Responsável / Organizador *</label>
+              <input type="text" id="campoResponsavel" placeholder="Nome do responsável" maxlength="60">
+            </div>
+
+            <div class="field-box span-4">
+              <label for="campoInstagram">Instagram</label>
+              <input type="text" id="campoInstagram" placeholder="@perfil_oficial" maxlength="35">
+            </div>
+
+            <div class="field-box span-4">
+              <label for="campoWhatsapp">WhatsApp</label>
+              <input type="text" id="campoWhatsapp" placeholder="(31) 9XXXX-XXXX" maxlength="15" inputmode="numeric">
+            </div>
+
+            <div class="field-box span-6">
+              <label for="campoLocalRegiao" id="labelLocal">Local (parque/praça/campus) e Região de BH *</label>
+              <input type="text" id="campoLocalRegiao" placeholder="Ex.: Parque Municipal (Centro-Sul) - Aberto" maxlength="110">
+            </div>
+
+            <div class="field-box span-6" id="grupoExtra1">
+              <label for="campoPerfilIniciante" id="labelExtra1">Iniciantes, Aula Experimental, Intensidade e Equipamento</label>
+              <input type="text" id="campoPerfilIniciante" placeholder="Ex.: Aula exp. sáb 9h · Leve/Baixo impacto · Empresta kit" maxlength="140">
+            </div>
+
+            <div class="field-box span-6" id="grupoExtra2">
+              <label for="campoGratuidadeRegras" id="labelExtra2">Gratuidade, Regras/Vídeo e Potencial de Apoio</label>
+              <input type="text" id="campoGratuidadeRegras" placeholder="Ex.: Gratuito · Aberto ao público · Sem experiência prévia" maxlength="140">
+            </div>
+
+            <div class="field-box span-6" id="grupoExtra3">
+              <label for="campoSeletivasIniciativas" id="labelExtra3">Seletivas, Datas ou Iniciativas para Divulgar</label>
+              <input type="text" id="campoSeletivasIniciativas" placeholder="Ex.: Seletivas abertas no início do semestre / Projetos sociais" maxlength="140">
+            </div>
+
+            <!-- Campos técnicos específicos de Equipe (ficam visíveis no modo Equipe) -->
+            <div class="field-box span-4 campo-so-equipe">
+              <label for="campoTipoPratica">Formato da prática</label>
+              <select id="campoTipoPratica">
+                <option value="Coletivo">Coletivo</option>
+                <option value="Individual">Individual</option>
+              </select>
+            </div>
+
+            <div class="field-box span-4 campo-so-equipe">
+              <label for="campoFaixaEtaria">Faixa etária dos participantes</label>
+              <input type="text" id="campoFaixaEtaria" placeholder="Ex.: A partir de 16 anos" maxlength="60">
+            </div>
+
+            <div class="field-box span-4 campo-so-equipe">
+              <label for="campoCustoEquipamentos">Custo médio para começar</label>
+              <select id="campoCustoEquipamentos">
+                <option value="Gratuito / Sem custo">Gratuito / Sem custo</option>
+                <option value="Baixo custo">Baixo custo</option>
+                <option value="Médio custo">Médio custo</option>
+                <option value="Alto custo">Alto custo</option>
+              </select>
+            </div>
+
+            <div class="field-box span-6 campo-so-equipe">
+              <label for="campoFrequenciaHobby">Frequência de treino</label>
+              <input type="text" id="campoFrequenciaHobby" placeholder="Ex.: Hobby / Frequência flexível ou Treinos semanais" maxlength="80">
+            </div>
+
+            <div class="field-box span-6 campo-so-equipe">
+              <label for="campoAceitaIniciantes">Recebe iniciantes sem experiência?</label>
+              <input type="text" id="campoAceitaIniciantes" placeholder="Ex.: Sim, recebe iniciantes com aula introdutória" maxlength="80">
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" id="botaoSalvar" class="btn-primario-verde">SALVAR CADASTRO</button>
+            <button type="button" id="botaoCancelar" class="btn-secundario-contorno">LIMPAR / CANCELAR EDIÇÃO</button>
+          </div>
+
+          <div id="mensagemFormulario" class="feedback-banner"></div>
+        </form>
+      </section>
+
+      <!-- VITRINE + TABELA DE GESTÃO (CRUD) -->
+      <section class="secao-registros" id="painel-admin-registros" style="display: none;">
+        <div class="registros-top">
+          <div>
+            <h2 class="titulo-secao">REGISTROS CADASTRADOS NO PORTAL (ADMIN)</h2>
+            <p class="sub-secao" id="contadorRegistros">0 registros</p>
+          </div>
+
+          <div class="filtros-registros">
+            <button type="button" class="pill-reg active" data-filtro-reg="todos">TODOS</button>
+            <button type="button" class="pill-reg" data-filtro-reg="equipe">EQUIPES</button>
+            <button type="button" class="pill-reg" data-filtro-reg="atletica">ATLÉTICAS</button>
+            <button type="button" class="pill-reg" data-filtro-reg="evento">EVENTOS</button>
+            <button type="button" class="pill-reg" data-filtro-reg="modalidade">MODALIDADES</button>
+          </div>
+        </div>
+
+        <div class="cards-vitrine" id="vitrineRegistros"></div>
+      </section>
+    </div>
+  </main>
+  
+  <script src="auth.js"></script>
+  <script src="api.js"></script>
+  <script src="cadastre-equipe.js"></script>
+</body>
+</html>

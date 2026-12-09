@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entrar ou Criar Conta | BelôSport</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-cream: #F8F7F2;
+      --green-dark: #133820;
+      --green-mid: #1D4E2E;
+      --accent-yellow: #F4C430;
+      --text-main: #18181B;
+      --text-muted: #52525B;
+      --white: #FFFFFF;
+      --border-light: #E4E4E7;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background-color: var(--bg-cream);
+      color: var(--text-main);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .navbar {
+      background-color: var(--bg-cream);
+      border-bottom: 1px solid rgba(19, 56, 32, 0.1);
+      padding: 10px 0;
+    }
+
+    .nav-container {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 0 24px;
+      min-height: 100px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo-navbar { height: 100px; width: auto; display: block; }
+
+    .btn-voltar {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 0.92rem;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      color: var(--green-dark);
+      text-decoration: none;
+      border: 1.5px solid var(--green-dark);
+      padding: 9px 18px;
+      border-radius: 6px;
+      transition: all 0.2s ease;
+    }
+
+    .btn-voltar:hover {
+      background-color: var(--green-dark);
+      color: var(--white);
+    }
+
+    .auth-main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    .auth-card {
+      width: 100%;
+      max-width: 440px;
+      background-color: var(--white);
+      border: 1px solid var(--border-light);
+      border-radius: 18px;
+      padding: 36px 32px;
+      box-shadow: 0 14px 36px rgba(19, 56, 32, 0.08);
+    }
+
+    .auth-title {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 2.1rem;
+      line-height: 1.1;
+      color: var(--green-dark);
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+    .auth-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      background-color: #F1F3EF;
+      padding: 5px;
+      border-radius: 8px;
+      margin-bottom: 24px;
+    }
+
+    .auth-tab {
+      border: none;
+      background: transparent;
+      padding: 10px;
+      border-radius: 6px;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 0.92rem;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .auth-tab.active {
+      background-color: var(--green-dark);
+      color: var(--white);
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 6px;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1.5px solid #D4D4D8;
+      border-radius: 8px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.95rem;
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+
+    .form-group input:focus {
+      border-color: var(--green-dark);
+    }
+
+    .btn-submit-auth {
+      width: 100%;
+      margin-top: 8px;
+      background-color: var(--green-dark);
+      color: var(--white);
+      border: none;
+      border-radius: 8px;
+      padding: 14px;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: 0.7px;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .btn-submit-auth:hover {
+      background-color: var(--green-mid);
+      transform: translateY(-1px);
+    }
+
+    .auth-feedback {
+      display: none;
+      margin-top: 16px;
+      padding: 12px 14px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    .auth-feedback.erro {
+      display: block;
+      background-color: #FEE2E2;
+      color: #991B1B;
+    }
+
+    .auth-feedback.sucesso {
+      display: block;
+      background-color: #DCFCE7;
+      color: #166534;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html">
+        <img src="../docs/images/LogoBelo.png" alt="Portal BelôSport" class="logo-navbar">
+      </a>
+      <a href="index.html" class="btn-voltar">← Voltar ao Portal</a>
+    </div>
+  </nav>
+
+  <main class="auth-main">
+    <div class="auth-card">
+      <h1 class="auth-title" id="auth-heading">ENTRE NA SUA CONTA</h1>
+
+      <div class="auth-tabs">
+        <button type="button" class="auth-tab active" id="tab-entrar">Entrar</button>
+        <button type="button" class="auth-tab" id="tab-cadastrar">Criar Conta</button>
+      </div>
+
+      <!-- FORMULÁRIO DE LOGIN -->
+      <form id="form-login">
+        <div class="form-group">
+          <label for="login-email">E-mail</label>
+          <input type="email" id="login-email" placeholder="seuemail@exemplo.com" required>
+        </div>
+        <div class="form-group">
+          <label for="login-senha">Senha</label>
+          <input type="password" id="login-senha" placeholder="Digite sua senha" required>
+        </div>
+        <button type="submit" class="btn-submit-auth">ENTRAR NO BELÔSPORT</button>
+      </form>
+
+      <!-- FORMULÁRIO DE CADASTRO -->
+      <form id="form-registro" style="display: none;">
+        <div class="form-group">
+          <label for="reg-nome">Nome completo</label>
+          <input type="text" id="reg-nome" placeholder="Ex.: Pedro Nogueira" required>
+        </div>
+        <div class="form-group">
+          <label for="reg-email">E-mail</label>
+          <input type="email" id="reg-email" placeholder="seuemail@exemplo.com" required>
+        </div>
+        <div class="form-group">
+          <label for="reg-senha">Senha (mínimo 4 caracteres)</label>
+          <input type="password" id="reg-senha" placeholder="Crie uma senha" required>
+        </div>
+        <button type="submit" class="btn-submit-auth">CRIAR CONTA E CONTINUAR</button>
+      </form>
+
+      <div id="auth-feedback" class="auth-feedback"></div>
+    </div>
+  </main>
+
+  <script src="auth.js"></script>
+  <script>
+    const tabEntrar = document.getElementById("tab-entrar");
+    const tabCadastrar = document.getElementById("tab-cadastrar");
+    const formLogin = document.getElementById("form-login");
+    const formRegistro = document.getElementById("form-registro");
+    const heading = document.getElementById("auth-heading");
+    const feedback = document.getElementById("auth-feedback");
+
+    const params = new URLSearchParams(window.location.search);
+    const destinoRedirect = params.get("redirect") || "cadastre-equipe.html";
+
+    function mostrarFeedback(texto, tipo) {
+      feedback.textContent = texto;
+      feedback.className = "auth-feedback " + tipo;
+    }
+
+    tabEntrar.addEventListener("click", () => {
+      tabEntrar.classList.add("active");
+      tabCadastrar.classList.remove("active");
+      formLogin.style.display = "block";
+      formRegistro.style.display = "none";
+      heading.textContent = "ENTRE NA SUA CONTA";
+      feedback.style.display = "none";
+    });
+
+    tabCadastrar.addEventListener("click", () => {
+      tabCadastrar.classList.add("active");
+      tabEntrar.classList.remove("active");
+      formRegistro.style.display = "block";
+      formLogin.style.display = "none";
+      heading.textContent = "CRIE SUA CONTA";
+      feedback.style.display = "none";
+    });
+
+    formRegistro.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const nome = document.getElementById("reg-nome").value.trim();
+      const email = document.getElementById("reg-email").value.trim().toLowerCase();
+      const senha = document.getElementById("reg-senha").value.trim();
+
+      if (nome.length < 3) {
+        mostrarFeedback("Informe seu nome completo (mínimo 3 letras).", "erro");
+        return;
+      }
+      if (!email.includes("@")) {
+        mostrarFeedback("Digite um e-mail válido.", "erro");
+        return;
+      }
+      if (senha.length < 4) {
+        mostrarFeedback("A senha deve ter pelo menos 4 caracteres.", "erro");
+        return;
+      }
+
+      const usuarios = obterUsuarios();
+      if (usuarios.some(u => u.email === email)) {
+        mostrarFeedback("Este e-mail já está cadastrado. Clique na aba 'Entrar'.", "erro");
+        return;
+      }
+
+      const novoUsuario = {
+        id: "user-" + Date.now(),
+        nome,
+        email,
+        senha,
+        isAdmin: false
+      };
+
+      usuarios.push(novoUsuario);
+      salvarUsuarios(usuarios);
+      iniciarSessao(novoUsuario);
+
+      mostrarFeedback("Conta criada com sucesso! Redirecionando...", "sucesso");
+      setTimeout(() => {
+        window.location.href = destinoRedirect;
+      }, 600);
+    });
+
+    formLogin.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const email = document.getElementById("login-email").value.trim().toLowerCase();
+      const senha = document.getElementById("login-senha").value.trim();
+
+      const usuarios = obterUsuarios();
+      const encontrado = usuarios.find(u => u.email === email && u.senha === senha);
+
+      if (!encontrado) {
+        mostrarFeedback("E-mail ou senha incorretos. Se ainda não tem conta, clique em 'Criar Conta'.", "erro");
+        return;
+      }
+
+      iniciarSessao(encontrado);
+      mostrarFeedback("Login realizado! Redirecionando...", "sucesso");
+      setTimeout(() => {
+        window.location.href = destinoRedirect;
+      }, 500);
+    });
+  </script>
+</body>
+</html>
