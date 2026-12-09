@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre & Comunidade | BelôSport</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-cream: #F8F7F2;
+      --green-dark: #133820;
+      --green-mid: #1D4E2E;
+      --accent-yellow: #F4C430;
+      --text-main: #18181B;
+      --text-muted: #52525B;
+      --white: #FFFFFF;
+      --border-light: #E4E4E7;
+    }
+
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: var(--bg-cream);
+      color: var(--text-main);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    .container {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ================= NAVBAR PADRÃO ================= */
+    .navbar {
+      background-color: var(--bg-cream);
+      border-bottom: 1px solid rgba(19, 56, 32, 0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      padding: 10px 0;
+    }
+
+    .nav-container {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 0 24px;
+      min-height: 100px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo-navbar {
+      height: 100px;
+      width: auto;
+      display: block;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: var(--text-main);
+      padding-bottom: 4px;
+      border-bottom: 2px solid transparent;
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--green-dark);
+      border-bottom-color: var(--green-dark);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn-cadastrar {
+      background-color: var(--green-dark);
+      color: var(--white);
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 0.9rem;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      text-decoration: none;
+      padding: 10px 22px;
+      border-radius: 6px;
+      transition: background-color 0.2s ease;
+    }
+
+    /* ================= SOBRE O PORTAL ================= */
+    .main-sobre {
+      padding: 56px 0 64px;
+    }
+
+    .sobre-bloco {
+      margin-bottom: 56px;
+      padding-bottom: 44px;
+      border-bottom: 1px solid rgba(19, 56, 32, 0.12);
+    }
+
+    .titulo-principal {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 3.2rem;
+      line-height: 1.12;
+      color: #212529;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .titulo-principal span {
+      background-color: #fde876;
+      padding: 0 10px;
+      display: inline-block;
+    }
+
+    .sobre-texto {
+      font-size: 1.08rem;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      max-width: 1040px;
+    }
+
+    /* ================= FÓRUM + NEWSLETTER NO MESMO PADRÃO ================= */
+    .comunidade-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.95fr;
+      gap: 44px;
+      align-items: stretch;
+    }
+
+    .comunidade-coluna {
+      display: flex;
+      flex-direction: column;
+    }
+
+
+
+    .section-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .section-label::before {
+      content: "";
+      width: 5px;
+      height: 26px;
+      background-color: var(--accent-yellow);
+      border-radius: 3px;
+    }
+
+    .section-heading {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 1.85rem;
+      color: var(--green-dark);
+      text-transform: uppercase;
+    }
+
+    .section-sub {
+      font-size: 0.96rem;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+    }
+
+    .card-box {
+      background-color: var(--white);
+      border: 1px solid var(--border-light);
+      border-radius: 16px;
+      padding: 28px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .form-row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .field-group {
+      margin-bottom: 14px;
+    }
+
+    .field-group label {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--green-dark);
+      margin-bottom: 6px;
+    }
+
+    .field-group input,
+    .field-group textarea {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1.5px solid #D4D4D8;
+      border-radius: 8px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.92rem;
+      color: var(--text-main);
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+
+    .field-group textarea {
+      min-height: 105px;
+      resize: vertical;
+    }
+
+    .field-group input:focus,
+    .field-group textarea:focus {
+      border-color: var(--green-dark);
+    }
+
+    .btn-acoes-form {
+      display: flex;
+      gap: 12px;
+      margin-top: 6px;
+    }
+
+    .btn-verde {
+      background-color: var(--green-dark);
+      color: var(--white);
+      border: none;
+      border-radius: 8px;
+      padding: 12px 24px;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .btn-verde:hover {
+      background-color: var(--green-mid);
+      color: var(--accent-yellow);
+    }
+
+    .btn-cancelar-ed {
+      background-color: var(--white);
+      color: var(--green-dark);
+      border: 1.5px solid var(--green-dark);
+      border-radius: 8px;
+      padding: 12px 20px;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+
+    .aviso-inline {
+      display: none;
+      margin-top: 14px;
+      padding: 11px 14px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    .aviso-inline.sucesso {
+      display: block;
+      background-color: #DCFCE7;
+      color: #166534;
+    }
+
+    .aviso-inline.erro {
+      display: block;
+      background-color: #FEE2E2;
+      color: #991B1B;
+    }
+
+    /* Lista de Mensagens do Fórum */
+    .lista-mensagens {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .msg-card {
+      background-color: var(--white);
+      border: 1px solid var(--border-light);
+      border-radius: 14px;
+      padding: 20px 22px;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.03);
+    }
+
+    .msg-card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+
+    .msg-autor {
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--green-dark);
+    }
+
+    .msg-email {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-left: 6px;
+      font-weight: 500;
+    }
+
+    .msg-data {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .msg-corpo {
+      font-size: 0.94rem;
+      color: var(--text-main);
+      margin-bottom: 12px;
+    }
+
+    .msg-acoes {
+      display: flex;
+      gap: 8px;
+    }
+
+    .btn-msg-acao {
+      background-color: var(--bg-cream);
+      border: 1px solid #D4D4D8;
+      color: var(--text-main);
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 0.78rem;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .btn-msg-acao:hover {
+      border-color: var(--green-dark);
+      color: var(--green-dark);
+    }
+
+    .btn-msg-acao.excluir:hover {
+      border-color: #B91C1C;
+      color: #B91C1C;
+    }
+
+    /* Newsletter harmonizada com o card do Fórum */
+    .newsletter-titulo-interno {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--green-dark);
+      margin-bottom: 16px;
+    }
+
+    .nota-newsletter {
+      display: block;
+      margin-top: 12px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      text-align: center;
+    }
+
+    @media (max-width: 960px) {
+      .nav-links { display: none; }
+      .comunidade-grid,
+      .form-row-2 {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR PADRÃO -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html">
+        <img src="../docs/images/LogoBelo.png" alt="Portal BelôSport" class="logo-navbar">
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="index.html#esportes">Esportes</a></li>
+        <li><a href="eventos.html">Eventos</a></li>
+        <li><a href="mapa.html">Mapa</a></li>
+        <li><a href="atleticas.html">Atléticas</a></li>
+        <li><a href="sobre.html" class="active">Sobre</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="cadastre-equipe.html" class="btn-cadastrar">Cadastre Equipe</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="main-sobre">
+    <div class="container">
+      <!-- Bloco Institucional Estendido -->
+      <section class="sobre-bloco">
+        <h1 class="titulo-principal">CONECTANDO PESSOAS AO<br>ESPORTE EM <span>BELO HORIZONTE</span></h1>
+        <p class="sobre-texto">
+          O <strong>Portal BelôSport</strong> nasceu com o propósito de tirar da invisibilidade modalidades esportivas diferentes, equipes independentes, eventos abertos e atléticas universitárias de Belo Horizonte e Região Metropolitana. Muitas vezes, quem quer começar a praticar um esporte fora do circuito tradicional não sabe onde encontrar treinos, quais grupos recebem iniciantes sem experiência prévia ou quanto custa dar o primeiro passo.
+        </p>
+        <p class="sobre-texto">
+          Por isso, reunimos em um só lugar informações práticas sobre cada modalidade, os locais de treino mapeados pela cidade, o calendário de seletivas e corridas de rua e o contato direto com as equipes e as atléticas estudantis de BH — fortalecendo uma cidade mais ativa, diversa e acessível para todos os perfis.
+        </p>
+      </section>
+
+      <!-- Fórum Comunitário + Newsletter no mesmo padrão visual -->
+      <!-- Fórum Comunitário + Newsletter alinhados na mesma altura -->
+      <section class="comunidade-grid">
+        <div class="comunidade-coluna">
+          <div class="section-label">
+            <h2 class="section-heading">Fórum da Comunidade</h2>
+          </div>
+          <p class="section-sub">
+            Tem dúvidas sobre algum esporte, procura parceiros de treino ou quer conversar com a equipe do BelôSport? Deixe sua mensagem abaixo.
+          </p>
+
+          <div class="card-box">
+            <form id="form-forum">
+              <div class="form-row-2">
+                <div class="field-group">
+                  <label for="forum-nome">Seu nome *</label>
+                  <input type="text" id="forum-nome" placeholder="Ex.: Carolina Silva" required>
+                </div>
+                <div class="field-group">
+                  <label for="forum-email">Seu e-mail *</label>
+                  <input type="email" id="forum-email" placeholder="seuemail@exemplo.com" required>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label for="forum-mensagem">Mensagem *</label>
+                <textarea id="forum-mensagem" placeholder="Escreva sua dúvida, sugestão ou recado para a comunidade de BH..." required></textarea>
+              </div>
+
+              <div class="btn-acoes-form">
+                <button type="submit" id="btn-enviar-forum" class="btn-verde">PUBLICAR MENSAGEM</button>
+                <button type="button" id="btn-cancelar-forum" class="btn-cancelar-ed" style="display: none;">CANCELAR EDIÇÃO</button>
+              </div>
+
+              <div id="aviso-forum" class="aviso-inline"></div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Coluna Direita: Newsletter exatamente com a mesma altura -->
+        <aside class="comunidade-coluna">
+          <div class="section-label">
+            <h2 class="section-heading">Fique por dentro das novidades</h2>
+          </div>
+          <p class="section-sub">
+            Receba no seu e-mail avisos de seletivas abertas, aulões gratuitos e novas modalidades em BH.
+          </p>
+
+          <div class="card-box">
+            <div>
+              <h3 class="newsletter-titulo-interno">Assine nossa newsletter</h3>
+              <form id="form-newsletter-sobre" novalidate>
+                <div class="field-group">
+                  <label for="newsletter-email-sobre">Insira seu e-mail *</label>
+                  <input type="email" id="newsletter-email-sobre" placeholder="seuemail@exemplo.com" autocomplete="email" required>
+                </div>
+                <button type="submit" class="btn-verde" style="width: 100%; margin-top: 10px;">ASSINAR NEWSLETTER</button>
+                <div id="aviso-newsletter" class="aviso-inline"></div>
+              </form>
+            </div>
+            <small class="nota-newsletter">
+              Seu e-mail será guardado apenas para o envio de novidades do Portal BelôSport.
+            </small>
+          </div>
+        </aside>
+      </section>
+
+      <!-- Mensagens publicadas no Fórum logo abaixo dos dois cards -->
+      <section style="margin-top: 28px;">
+        <div class="lista-mensagens" id="lista-mensagens-forum"></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="auth.js"></script>
+  <script src="api.js"></script>
+  <script src="sobre.js"></script>
+</body>
+</html>
