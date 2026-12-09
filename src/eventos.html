@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eventos Esportivos em BH | BelôSport</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="eventos.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <img src="../docs/images/LogoBelo.png" alt="Portal BelôSport" class="logo-navbar">
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="index.html#esportes">Esportes</a></li>
+        <li><a href="eventos.html" class="active">Eventos</a></li>
+        <li><a href="mapa.html">Mapa</a></li>
+        <li><a href="atleticas.html">Atléticas</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="cadastre-equipe.html" class="btn-cadastrar">Cadastre Equipe</a>
+        <button type="button" class="nav-toggle" id="btn-mobile-menu" aria-label="Abrir menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="index.html#esportes">Esportes</a></li>
+        <li><a href="eventos.html" class="active">Eventos</a></li>
+        <li><a href="mapa.html">Mapa</a></li>
+        <li><a href="atleticas.html">Atléticas</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <main class="main-eventos">
+    <div class="container">
+      <header class="page-header-esportes">
+        <h1 class="titulo-principal">EVENTOS ESPORTIVOS<br>EM BELO HORIZONTE</h1>
+        <p class="subtitulo-principal">
+          Corridas de rua, seletivas de equipes e competições acontecendo em BH. Escolha o evento e inscreva-se direto na plataforma oficial.
+        </p>
+
+        <!-- Barra de Busca + Filtros -->
+        <div class="controles-esportes">
+          <div class="busca-pill-wrap">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#52525B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              type="text"
+              id="input-busca-evento"
+              class="busca-pill-input"
+              placeholder="Buscar evento"
+              autocomplete="off"
+            >
+            <button type="button" class="btn-clear-input" id="btn-limpar-input" aria-label="Limpar busca">×</button>
+          </div>
+
+          <button type="button" class="btn-filtro active" data-filtro="todos">TODOS</button>
+          <button type="button" class="btn-filtro" data-filtro="gratuito">GRATUITOS</button>
+          <button type="button" class="btn-filtro" data-filtro="pago">PAGOS</button>
+          <button type="button" class="btn-filtro" data-filtro="corrida">CORRIDAS</button>
+          <button type="button" class="btn-filtro" data-filtro="seletiva">SELETIVAS</button>
+
+          <select id="select-ano" class="select-ano" aria-label="Filtrar por ano">
+            <option value="2026" selected>2026</option>
+            <option value="2027">2027</option>
+          </select>
+        </div>
+      </header>
+
+      <!-- CARROSSEL HORIZONTAL COM SETINHAS (DESTAQUES EM BH) -->
+      <section class="carousel-section" id="secao-destaques">
+        <div class="section-top-bar">
+          <div class="section-label">
+            <h2 class="section-heading">Destaques em BH</h2>
+          </div>
+          <div class="carousel-arrows">
+            <button type="button" class="btn-arrow" id="arrow-left" aria-label="Eventos anteriores">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+            <button type="button" class="btn-arrow" id="arrow-right" aria-label="Próximos eventos">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="carousel-track" id="carousel-track"></div>
+      </section>
+
+      <!-- AGENDA COMPLETA POR MÊS -->
+      <section id="agenda-mensal"></section>
+
+      <!-- Estado Vazio -->
+      <div class="empty-state" id="estado-vazio">
+        <h3>Nenhum evento encontrado</h3>
+        <p id="mensagem-vazio">Não encontramos eventos correspondentes à sua pesquisa no momento.</p>
+        <button type="button" class="btn-restore" id="btn-restaurar-vazio">Limpar filtros</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- BANNER INFERIOR PARA DIVULGAÇÃO DE EVENTOS -->
+  <section class="cta-banner">
+    <div class="container cta-banner-inner">
+      <div class="cta-banner-text">
+        <h2 class="display-title cta-banner-title">VAI ORGANIZAR UM EVENTO OU SELETIVA <span>EM BH?</span></h2>
+        <p class="cta-banner-subtitle">
+          Divulgue sua corrida, seletiva ou competição no calendário oficial do BelôSport.
+        </p>
+      </div>
+      <a href="cadastre-equipe.html?tipo=evento" class="btn-cta-yellow">DIVULGAR EVENTO</a>
+    </div>
+  </section>
+
+  <script src="eventos.js"></script>
+  <script src="auth.js"></script>
+</body>
+</html>
