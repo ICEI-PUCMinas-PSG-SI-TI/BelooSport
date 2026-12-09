@@ -8,6 +8,12 @@ O levantamento e a síntese das necessidades e obstáculos dos envolvidos no eco
 A tradução dessas necessidades em perfis de usuários, histórias de usuários e proposta de valor.   
 A definição do escopo funcional e não funcional da plataforma web.   
 
+## Matriz CSD e Mapa de StakeHolders
+
+![Matriz csd](matrizcsd.jpg)
+
+![Mapa](mapa.jpg)
+
 ## Personas
 
 ### Persona 1
