@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mapa de Práticas Esportivas | BelôSport</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <style>
+    :root {
+      --bg-cream: #F8F7F2;
+      --green-dark: #133820;
+      --green-mid: #1D4E2E;
+      --accent-yellow: #F4C430;
+      --accent-yellow-hover: #E5B522;
+      --text-main: #18181B;
+      --text-muted: #52525B;
+      --white: #FFFFFF;
+      --border-light: #E4E4E7;
+    }
+
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: var(--bg-cream);
+      color: var(--text-main);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      line-height: 1.55;
+      overflow-x: hidden;
+    }
+
+    .container {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ================= NAVBAR FIXA IDÊNTICA ================= */
+    .navbar {
+      background-color: var(--bg-cream);
+      border-bottom: 1px solid rgba(19, 56, 32, 0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      padding: 10px 0;
+    }
+
+    .nav-container {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 0 24px;
+      min-height: 100px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo-navbar {
+      height: 100px;
+      width: auto;
+      display: block;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: var(--text-main);
+      padding-bottom: 4px;
+      border-bottom: 2px solid transparent;
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--green-dark);
+      border-bottom-color: var(--green-dark);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn-cadastrar {
+      background-color: var(--green-dark);
+      color: var(--white);
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 0.9rem;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      text-decoration: none;
+      padding: 10px 22px;
+      border-radius: 6px;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn-cadastrar:hover {
+      background-color: var(--green-mid);
+    }
+
+    .nav-toggle {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--border-light);
+      color: var(--green-dark);
+      width: 42px;
+      height: 42px;
+      border-radius: 8px;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .mobile-menu {
+      display: none;
+      background-color: var(--bg-cream);
+      border-bottom: 1px solid var(--border-light);
+      padding: 16px 24px 20px;
+    }
+
+    .mobile-menu.open {
+      display: block;
+    }
+
+    .mobile-menu ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .mobile-menu a {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: var(--text-main);
+    }
+
+    /* ================= CONTEÚDO DO MAPA ================= */
+    .main-mapa {
+      padding: 56px 0 80px;
+    }
+
+    .titulo-principal {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 3.2rem;
+      line-height: 1.15;
+      color: #212529;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .subtitulo-principal {
+      font-size: 1.2rem;
+      color: #6c757d;
+      max-width: 780px;
+      margin-bottom: 32px;
+    }
+
+    .filtros-mapa {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .btn-filtro-mapa {
+      background-color: #E9ECEF;
+      color: #495057;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 0.88rem;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      border: none;
+      border-radius: 4px;
+      padding: 8px 16px;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .btn-filtro-mapa:hover {
+      background-color: #DDE2E6;
+      color: var(--green-dark);
+    }
+
+    .btn-filtro-mapa.ativo {
+      background-color: var(--green-dark);
+      color: var(--white);
+    }
+
+    #mapa {
+      width: 100%;
+      height: 560px;
+      border-radius: 16px;
+      border: 1px solid #DCDAD0;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+      z-index: 1;
+    }
+
+    /* ================= BANNER CTA FINAL ================= */
+    .cta-banner {
+      background: linear-gradient(110deg, var(--green-dark) 60%, var(--green-mid) 100%);
+      color: var(--white);
+      padding: 56px 0;
+    }
+
+    .cta-banner-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+    }
+
+    .cta-banner-title {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: clamp(1.9rem, 3.6vw, 2.75rem);
+      text-transform: uppercase;
+      line-height: 1.18;
+      margin-bottom: 10px;
+    }
+
+    .cta-banner-title span {
+      color: var(--accent-yellow);
+    }
+
+    .cta-banner-subtitle {
+      font-size: 1rem;
+      color: rgba(255, 255, 255, 0.86);
+    }
+
+    .btn-cta-yellow {
+      background-color: var(--accent-yellow);
+      color: var(--green-dark);
+      text-decoration: none;
+      border-radius: 8px;
+      padding: 16px 32px;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      white-space: nowrap;
+      flex-shrink: 0;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.2);
+      transition: background-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .btn-cta-yellow:hover {
+      background-color: var(--accent-yellow-hover);
+      transform: translateY(-2px);
+    }
+
+    @media (max-width: 900px) {
+      .nav-links { display: none; }
+      .nav-toggle { display: inline-flex; }
+      #mapa { height: 440px; }
+      .cta-banner-inner {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR FIXA -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html">
+        <img src="../docs/images/LogoBelo.png" alt="Portal BelôSport" class="logo-navbar">
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="index.html#esportes">Esportes</a></li>
+        <li><a href="eventos.html">Eventos</a></li>
+        <li><a href="mapa.html" class="active">Mapa</a></li>
+        <li><a href="atleticas.html">Atléticas</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="cadastre-equipe.html" class="btn-cadastrar">Cadastre Equipe</a>
+        <button type="button" class="nav-toggle" id="btn-mobile-menu" aria-label="Abrir menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="index.html#esportes">Esportes</a></li>
+        <li><a href="eventos.html">Eventos</a></li>
+        <li><a href="mapa.html" class="active">Mapa</a></li>
+        <li><a href="atleticas.html">Atléticas</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="main-mapa">
+    <div class="container">
+      <h1 class="titulo-principal">ONDE PRATICAR<br>EM BELO HORIZONTE</h1>
+      <p class="subtitulo-principal">
+        Visualize todos os locais de treino por modalidade em BH e Região Metropolitana. Clique nos marcadores do mapa para ver os endereços.
+      </p>
+
+      <!-- Filtros por Modalidade (Todas as 10) -->
+      <div class="filtros-mapa">
+        <button type="button" class="btn-filtro-mapa ativo" data-categoria="todos">TODOS OS ESPORTES</button>
+        <button type="button" class="btn-filtro-mapa" data-categoria="flag">FLAG FOOTBALL</button>
+        <button type="button" class="btn-filtro-mapa" data-categoria="futebol-americano">FUTEBOL AMERICANO</button>
+        <button type="button" class="btn-filtro-mapa" data-categoria="rugby">RUGBY</button>
+        <button type="button" class="btn-filtro-mapa" data-categoria="escalada">ESCALADA</button>
+        <button type="button" class="btn-filtro-mapa" data-categoria="esgrima">ESGRIMA</button>
+        <button type="button" class="btn-filtro-mapa" data-categoria="frisbee">ULTIMATE FRISBEE</button>
+        <button type="button" class="btn-filtro-mapa" data-categoria="golf">GOLF</button>
+        <button type="button" class="btn-filtro-mapa" data-categoria="yoga">YOGA</button>
+        <button type="button" class="btn-filtro-mapa" data-categoria="tiro-com-arco">TIRO COM ARCO</button>
+      </div>
+
+      <div id="mapa" data-esporte="todos"></div>
+    </div>
+  </main>
+
+  <section class="cta-banner">
+    <div class="container cta-banner-inner">
+      <div>
+        <h2 class="cta-banner-title">SEU LOCAL DE TREINO NÃO ESTÁ <span>NO MAPA?</span></h2>
+        <p class="cta-banner-subtitle">Cadastre sua equipe, clube ou espaço esportivo gratuitamente para aparecer no mapa oficial de BH.</p>
+      </div>
+      <a href="cadastre-equipe.html" class="btn-cta-yellow">CADASTRAR LOCAL</a>
+    </div>
+  </section>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="auth.js"></script>
+  <script src="mapageral.js"></script>
+</body>
+</html>
