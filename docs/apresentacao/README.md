@@ -21,4 +21,4 @@ Coloque aqui os slides da apresentação
 
 ## Vídeo
 
-No caso de apresentação gravada, insira aqui o link do vídeo de apresentação.
+[![Assista à demonstração do BeloSport](../capa-belosport.png)](https://photos.app.goo.gl/LtYvNQUpwRnbxYap8)
